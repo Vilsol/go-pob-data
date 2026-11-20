@@ -111,6 +111,10 @@
 		"raw/AdditionalLifeScaling.json.gz": {
 			"sha256": "a100affcf50ef2dc8f600b6a1628037c0c7c1a0e246a1fc0b50b73bf982a99f2"
 		},
+		"raw/AdditionalLifeScaling.min-75f39075.msgpack.br": {
+			"records": 27,
+			"sha256": "881d0bb5b6b2b5b711f9135da36724b5d1b1cb33f01afc87925cbab98cf6614a"
+		},
 		"raw/AdditionalLifeScaling.t-c899fd52.msgpack.br": {
 			"records": 27,
 			"sha256": "97c5e841e74e1a81dfc4b2e4a8cfb6a6a531149fb10e92fe3643620a7cbf32e0"
@@ -158,12 +162,20 @@
 		"raw/AncestralLifeScalingPerLevel.json.gz": {
 			"sha256": "a70b9f231cd20e1d1f8738c8bf0b9e317e62d621ca0db2d1102facb4582b24c0"
 		},
+		"raw/AncestralLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "a34de3526b4d685e6335c44377d63ff92764b81031d2a8e998c983f056f8c218"
+		},
 		"raw/AncestralLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
 			"sha256": "26a8845da12aebaeee2764c44a81dafc45d9834816813e363abd0d587fc64656"
 		},
 		"raw/ArchitectLifeScalingPerLevel.json.gz": {
 			"sha256": "359b50359f6b3c4cd6ab888d6ed6c3bc85ce6eef4cbde04151f03821d58bc303"
+		},
+		"raw/ArchitectLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 43,
+			"sha256": "6f66804183bfdff5550b9853ef9a7c858e8c5f4f6d9437859760a627ec35cd92"
 		},
 		"raw/ArchitectLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 43,
@@ -222,12 +234,20 @@
 		"raw/AtlasUberMonsterLifeScalingPerLevel.json.gz": {
 			"sha256": "b85609e17f06db8640e0184011f0cc7fc3b711399fd6aa875512c76bc8da8449"
 		},
+		"raw/AtlasUberMonsterLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "931862afa17154226e5cd104c7e8b63734747d5b4c5da7e8f78901b7ae73fdbb"
+		},
 		"raw/AtlasUberMonsterLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
 			"sha256": "72bc5081812f0b2bda81af68f68d4de678fc1207bd6c255995c83e84b8b8cdbd"
 		},
 		"raw/AzmeriLifeScalingPerLevel.json.gz": {
 			"sha256": "51741b873d727ab35d914cd428593e0739aa7d41f79f570b375120e30280af6f"
+		},
+		"raw/AzmeriLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "be50e51b1ba32c596bc6bfac91285a0c4d7490a6973311875f678d65451138ed"
 		},
 		"raw/AzmeriLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
@@ -251,12 +271,20 @@
 		"raw/BetrayalTargetLifeScalingPerLevel.json.gz": {
 			"sha256": "a456aaa51c941fccfa0c39bcd93d80ad39df7eb49e20ece198162f6d2715dc0a"
 		},
+		"raw/BetrayalTargetLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 55,
+			"sha256": "8c47d03b9a418e1a9a51ffbb71f151abccd4d6d04c1f395b5faab706129d353c"
+		},
 		"raw/BetrayalTargetLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 55,
 			"sha256": "23196541e972f69801c0368eca5d3c66e6f58c6d76538b4f2607afd78532616a"
 		},
 		"raw/BetrayalWallLifeScalingPerLevel.json.gz": {
 			"sha256": "12a99cb2fbb60340e59c86683d3e9b755b06b036ab823dec9ad8f5cc941d94a5"
+		},
+		"raw/BetrayalWallLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 55,
+			"sha256": "97e2b6052558a49bc338f8fec0432bb4310c00c2960e0dd633c3ec8b634f1873"
 		},
 		"raw/BetrayalWallLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 55,
@@ -265,12 +293,20 @@
 		"raw/BlightBossLifeScalingPerLevel.json.gz": {
 			"sha256": "94cf86901d1c5ebc2933ded3a6d79d5cb5774018c292d742e6b87e08a544a8ad"
 		},
+		"raw/BlightBossLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 84,
+			"sha256": "52747cfd233c4ecfe0c44094ec861c74995dda38259dffa5630ae7ca38bb82cc"
+		},
 		"raw/BlightBossLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 84,
 			"sha256": "b829306189b561f9e8dbb92bbd0d56d2b157902fcbbd77cfc4692f44cddff0c1"
 		},
 		"raw/BuffDefinitions.json.gz": {
 			"sha256": "758fe738e7708b4ff39bf0cb2c844917d8529c7b6e746ea720541f8442771651"
+		},
+		"raw/BuffDefinitions.min-a66ede11.msgpack.br": {
+			"records": 2871,
+			"sha256": "5d2f803f554050c11536460d80d0423ef7a41d731e63872920cfb89d449f0549"
 		},
 		"raw/BuffDefinitions.t-f42afd85.msgpack.br": {
 			"records": 2871,
@@ -279,6 +315,10 @@
 		"raw/BuffTemplates.json.gz": {
 			"sha256": "1b16b42352a1fb27b5abf1be8271d8a7447b9456559af8700c5c0b77ab55502d"
 		},
+		"raw/BuffTemplates.min-89054444.msgpack.br": {
+			"records": 832,
+			"sha256": "0598f55fb75225b4d1367787aaa8f83fb14e120355a8b601c561bbada5395b0f"
+		},
 		"raw/BuffTemplates.t-98dc22bc.msgpack.br": {
 			"records": 832,
 			"sha256": "b81e4857b822ce4b8c80cb73720d8fe9d8db34097e8ab9eaf1eb2a77d35ba05b"
@@ -286,12 +326,20 @@
 		"raw/ChieftainLifeScalingPerLevel.json.gz": {
 			"sha256": "e003e929c208ade8aba8c946d2dc49edf2dbef85983df4a3adc7363eaa5eaf93"
 		},
+		"raw/ChieftainLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "b948738365f5c8bb71224ed4e8e85011b3843b3b329e3b90858e22f16d63d4b0"
+		},
 		"raw/ChieftainLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
 			"sha256": "fa175578975076c68b488bbabc8ae129324b8f4ab43c1c8101e54ed47e79338e"
 		},
 		"raw/ClientStrings.json.gz": {
 			"sha256": "dd010e9a1ee58257d6ec83b4d937ec385eab02ea951aa56129f0df87ced976d8"
+		},
+		"raw/ClientStrings.min-a3012422.msgpack.br": {
+			"records": 8648,
+			"sha256": "fbaad572fe2cd040ece1feeff652012566e3ffc09e0c7099aa61fa6343407b75"
 		},
 		"raw/ClientStrings.t-75378c7d.msgpack.br": {
 			"records": 8648,
@@ -351,6 +399,10 @@
 		"raw/CrucibleLifeScalingPerLevel.json.gz": {
 			"sha256": "6d5abafb20baa3f8c4d350104d824081565dbca6d0245fb128098f165fff0365"
 		},
+		"raw/CrucibleLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "85e05b2afece9247a3122188d2fc602ef7a0f8050340cc6ec9c3fd48c5f400c7"
+		},
 		"raw/CrucibleLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
 			"sha256": "62f9b40ea8536261ed3488652788bac1d5f0b189705c54e72658462e67527b8a"
@@ -358,12 +410,20 @@
 		"raw/CurrencyExchange.json.gz": {
 			"sha256": "9a4fd56737bafc04c2de307bf02ffadd05c2f2ea3771a9a40519cdadf0f3e940"
 		},
+		"raw/CurrencyExchange.min-f65bbe0d.msgpack.br": {
+			"records": 1018,
+			"sha256": "63b96ae21fa60f9f3eb84ae43f16cf16b20c4831e6b68bfcc38faabc13523468"
+		},
 		"raw/CurrencyExchange.t-a9f6e70d.msgpack.br": {
 			"records": 1018,
 			"sha256": "a12c77dfcc89accee24ac5aab23d1e2a55e8aeff1c343bbf663057fe1ec7c06e"
 		},
 		"raw/DefaultMonsterStats.json.gz": {
 			"sha256": "a55e83585036e868c6f712f0d60bdd0153b9753f441791a548e4a22d173dd4a6"
+		},
+		"raw/DefaultMonsterStats.min-4ffeeb59.msgpack.br": {
+			"records": 100,
+			"sha256": "8e5d643c19ebf7dedb8bd014ac94c38b26e71dedd0db63f67fb5b000ad4b9071"
 		},
 		"raw/DefaultMonsterStats.min-9f65a022.msgpack.br": {
 			"records": 100,
@@ -400,6 +460,10 @@
 		},
 		"raw/FaridunLifeScalingPerLevel.json.gz": {
 			"sha256": "1125776d91f0fcec03e4b8badc04ee99d814e3252e39d030ba88931a5eb665ea"
+		},
+		"raw/FaridunLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "be9244825bb6b86b9ade37f8cd3392301a69caf1e12f397def18ed92e2fcaac0"
 		},
 		"raw/FaridunLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
@@ -439,6 +503,10 @@
 		},
 		"raw/GameConstants.json.gz": {
 			"sha256": "d8b319339c500e6e7e695bdf0ca604bb47a02bd1b79d6be56016e6728a89a278"
+		},
+		"raw/GameConstants.min-e00a7f10.msgpack.br": {
+			"records": 42,
+			"sha256": "262f23bcb6625f2fc9596c7a4d4c173c2468f493c3e2742f42e1fc26d06a9931"
 		},
 		"raw/GameConstants.t-b3e5184d.msgpack.br": {
 			"records": 42,
@@ -516,12 +584,20 @@
 		"raw/HarvestLifeScalingPerLevel.json.gz": {
 			"sha256": "a70b9f231cd20e1d1f8738c8bf0b9e317e62d621ca0db2d1102facb4582b24c0"
 		},
+		"raw/HarvestLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "a34de3526b4d685e6335c44377d63ff92764b81031d2a8e998c983f056f8c218"
+		},
 		"raw/HarvestLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
 			"sha256": "26a8845da12aebaeee2764c44a81dafc45d9834816813e363abd0d587fc64656"
 		},
 		"raw/HellscapeLifeScalingPerLevel.json.gz": {
 			"sha256": "7c5a4fdb3a42883f99b120f4f662644d7a6c2388cdbd79737e0181b19156a794"
+		},
+		"raw/HellscapeLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "63dfbec2d9c72af57459d54e07d40701fb0b1e0724fa100ce661f21721316155"
 		},
 		"raw/HellscapeLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
@@ -563,12 +639,20 @@
 		"raw/LakeBossLifeScalingPerLevel.json.gz": {
 			"sha256": "137d71d8dc912948f8f7097764c35546db6837ca88759ce3f595255cfd056bc6"
 		},
+		"raw/LakeBossLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "593f8926619b4199cd3cb26462807b58a6f57d6a6100e32b4d8f0dabe7ac11e8"
+		},
 		"raw/LakeBossLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
 			"sha256": "c17ffbea088b235f33bb878796680be06d729ef8041cb28f2f7b7ed3c3f1642a"
 		},
 		"raw/MapDeviceRecipes.json.gz": {
 			"sha256": "b089615b05f6053f864c9526b87d45a677434d04ed0662aca4afe70656fd26c2"
+		},
+		"raw/MapDeviceRecipes.min-5c228a49.msgpack.br": {
+			"records": 87,
+			"sha256": "70ce0a6dd789d1fa0a8e05218948c97e037869754572f078089264be063c8be2"
 		},
 		"raw/MapDeviceRecipes.t-90b434dc.msgpack.br": {
 			"records": 87,
@@ -577,12 +661,20 @@
 		"raw/MapTiers.json.gz": {
 			"sha256": "a703f4777d337922f6707c9850984f86749d0397fa52a19673ccf2fab62415f5"
 		},
+		"raw/MapTiers.min-a0402ab8.msgpack.br": {
+			"records": 17,
+			"sha256": "fad23d9965c6f89df78a5d6bc252652f249ea2797028a7801cde69e747b957ef"
+		},
 		"raw/MapTiers.t-fee8b80f.msgpack.br": {
 			"records": 17,
 			"sha256": "602901465d186df7c981e6821b76bf7c87dc4e620207daf9c0c41fe5abfd802b"
 		},
 		"raw/Maps.json.gz": {
 			"sha256": "76e327aea2a575589c9ee34f9f9a9ee3e12992d049e03d5082d2133b67809db8"
+		},
+		"raw/Maps.min-c1ce7211.msgpack.br": {
+			"records": 491,
+			"sha256": "3c3f796cc590950b4d26db45694ea664e95c2a4aab7c956e5a3fdd7180bb7894"
 		},
 		"raw/Maps.t-e9bbaf8b.msgpack.br": {
 			"records": 491,
@@ -598,6 +690,10 @@
 		"raw/ModFamily.json.gz": {
 			"sha256": "9e27b1a5cf45d9b5d2b35c985d7b557ed3580a04e213bfc6e86800c0c7bcd104"
 		},
+		"raw/ModFamily.min-1e308ab8.msgpack.br": {
+			"records": 8276,
+			"sha256": "31925f3b7fa73f3bf29c84993af7f4edb11df640cbf79398f8f80b7c3866ca50"
+		},
 		"raw/ModFamily.t-5d22b60c.msgpack.br": {
 			"records": 8276,
 			"sha256": "20ee77eaa5436dc91d08cf940e398f3fbfc0123562065b4333c9ade25e1c0b2a"
@@ -611,6 +707,10 @@
 		},
 		"raw/Mods.json.gz": {
 			"sha256": "0456a15f208115f129e12adcf7ee713a3f9d1875b0d22f192956ee77ad446874"
+		},
+		"raw/Mods.min-133f2466.msgpack.br": {
+			"records": 41324,
+			"sha256": "ef71a10a753629bfab7a54bdf4cd57b36ac91ab18092d8c8e8e001d1b2eab9c6"
 		},
 		"raw/Mods.min-baa33d1a.msgpack.br": {
 			"records": 41324,
@@ -627,6 +727,10 @@
 		"raw/MonsterMapBossDifficulty.json.gz": {
 			"sha256": "e491b900a18f14911c8cd727b84f9bdeb0c391189e71102a76b4d5705ba16ae8"
 		},
+		"raw/MonsterMapBossDifficulty.min-5a3b2253.msgpack.br": {
+			"records": 90,
+			"sha256": "a18f5b69149e1299329fadb0d1e2f2f11627d76de2c951b77a302fe30b1778c3"
+		},
 		"raw/MonsterMapBossDifficulty.min-ea73fd4e.msgpack.br": {
 			"records": 90,
 			"sha256": "b0ac7585e7d2fe07fbbb2e52a9de942df83a8d47feb5d4f075e756d1c0373726"
@@ -637,6 +741,10 @@
 		},
 		"raw/MonsterMapDifficulty.json.gz": {
 			"sha256": "b69cabcd413ecf8f78db83fcd98886db9ab82609f3c545d54e6bf288ff11a1e4"
+		},
+		"raw/MonsterMapDifficulty.min-63f0c246.msgpack.br": {
+			"records": 25,
+			"sha256": "308f6132bc0dc4407c3c4e7594b24555b95e74eb6a9bd93f5e4c4a07cdd2d04f"
 		},
 		"raw/MonsterMapDifficulty.min-c7b02781.msgpack.br": {
 			"records": 25,
@@ -663,6 +771,10 @@
 		"raw/MonsterResistances.json.gz": {
 			"sha256": "b36538e54d3154010671b76ad81d42553898c6d953bdfc3531f5286b9097cf52"
 		},
+		"raw/MonsterResistances.min-659d16d9.msgpack.br": {
+			"records": 50,
+			"sha256": "7e77f93209f4869d373b9b63fb6cb592f5b3b318d1e56431166cef4d590b30f9"
+		},
 		"raw/MonsterResistances.t-3a800cd6.msgpack.br": {
 			"records": 50,
 			"sha256": "f63c0739e2547b0aa5626f24727405eb6b8d8c005a83625b3ca94550bb48adc7"
@@ -670,12 +782,20 @@
 		"raw/MonsterTypes.json.gz": {
 			"sha256": "a63150520603f3b6d93086362e46baadd961bf0367bec575da188ad266534da3"
 		},
+		"raw/MonsterTypes.min-5a15dbdf.msgpack.br": {
+			"records": 3690,
+			"sha256": "09b4a1326706c4501b4a1df3a08a5014041afa112357b84e41ab2de203f1bca8"
+		},
 		"raw/MonsterTypes.t-b6228f47.msgpack.br": {
 			"records": 3690,
 			"sha256": "ff0d2bea058e5458e1a43ae93836f1ee61a93b4ab73511536cc0af4725725cb3"
 		},
 		"raw/MonsterVarieties.json.gz": {
 			"sha256": "e632e01d3a243ff389ce6839748c050c0d6f73df24ee408c3e78e8cc477100f0"
+		},
+		"raw/MonsterVarieties.min-6d087638.msgpack.br": {
+			"records": 11007,
+			"sha256": "b6e9ae0b84498e3556b9614f02e2ccb5b93fe1185aebc3d071206302b0ff7463"
 		},
 		"raw/MonsterVarieties.min-998fa211.msgpack.br": {
 			"records": 11007,
@@ -700,6 +820,10 @@
 			"records": 16,
 			"sha256": "94aaf3ce455fb6539440262756721bc31862ce8cf8345a5961ac42c08a710aa6"
 		},
+		"raw/PantheonPanelLayout.min-b828ee48.msgpack.br": {
+			"records": 16,
+			"sha256": "3f7151c95665422991b8b83df378241d7d32583be61c0aba95bfb67343a26bf7"
+		},
 		"raw/PantheonPanelLayout.t-5be37a93.msgpack.br": {
 			"records": 16,
 			"sha256": "44576f5d0d3f122543bc374e825b97b3e279bdd1918b6d724e61734947b57710"
@@ -714,12 +838,20 @@
 		"raw/PassiveJewelSlots.json.gz": {
 			"sha256": "b5eeb8db4374aa6f312b85e089b713dca29521b9ce46e0bb376901aa3ce1363f"
 		},
+		"raw/PassiveJewelSlots.min-ac7de80d.msgpack.br": {
+			"records": 60,
+			"sha256": "70f0c8d236e258b24bd906b80220567c79f96d5ad26e0d1ca85cca08ccfee79f"
+		},
 		"raw/PassiveJewelSlots.t-3655f337.msgpack.br": {
 			"records": 60,
 			"sha256": "dcb1e5d96c03d5e52917bcdc958af94768eb94baeb3081f0cd7e8a3578830268"
 		},
 		"raw/PassiveOverrideLimits.json.gz": {
 			"sha256": "fa2e09c51912f799a980bce61731b43237ff192c95801c14541270218637590f"
+		},
+		"raw/PassiveOverrideLimits.min-3c52e226.msgpack.br": {
+			"records": 41,
+			"sha256": "280f2a21dc97518e562e0edb9c181d1841266fbc3747b489aeadb43785c3c46f"
 		},
 		"raw/PassiveOverrideLimits.t-a083e284.msgpack.br": {
 			"records": 41,
@@ -728,12 +860,20 @@
 		"raw/PassiveSkillOverrideTypes.json.gz": {
 			"sha256": "266bccaac9d5dba00c65b9160e18b7c7c402f728cccbfdb4c2d986b417e408a0"
 		},
+		"raw/PassiveSkillOverrideTypes.min-a5c2a4ad.msgpack.br": {
+			"records": 24,
+			"sha256": "ceea210d5aa700a93a7dce14a1e608760d713bfe2828b33cdaae38b5ed2b1a0e"
+		},
 		"raw/PassiveSkillOverrideTypes.t-7644c5dd.msgpack.br": {
 			"records": 24,
 			"sha256": "7a42c640b127be805937b4ebf638bc3f702fcd3b1f8fa98872fdbea702e01ab8"
 		},
 		"raw/PassiveSkillOverrides.json.gz": {
 			"sha256": "5b93c48e0193830a06272fbbe07d27ca86fdf7afb25ecc97f4a1c082c3f7c90e"
+		},
+		"raw/PassiveSkillOverrides.min-a706a4b9.msgpack.br": {
+			"records": 343,
+			"sha256": "f69e13265d79d384b15ab98b49f5440c90239f70c188fc67ede74a1fb593ca1b"
 		},
 		"raw/PassiveSkillOverrides.t-ae7e24d9.msgpack.br": {
 			"records": 343,
@@ -742,12 +882,20 @@
 		"raw/PassiveSkillTattooTargetSets.json.gz": {
 			"sha256": "e652dbff98c21ff23844e8171f5237f0c864315c38547d4bb9ce0e6b1b5dfcb5"
 		},
+		"raw/PassiveSkillTattooTargetSets.min-bc518c2c.msgpack.br": {
+			"records": 10,
+			"sha256": "bbbe0712b97ce200454d41c6ad69bdf984a6a745f1311115ca4f96d130e2143b"
+		},
 		"raw/PassiveSkillTattooTargetSets.t-e800c20a.msgpack.br": {
 			"records": 10,
 			"sha256": "17721d58b47a72c06cabbb831b1f7cd7b7d3d180dffedd5f5cf432ea9203b43c"
 		},
 		"raw/PassiveSkillTattoos.json.gz": {
 			"sha256": "630bcef335f8ad1dcb0e521ed7db9bed98a5af446e3a30844ee339399f64df8c"
+		},
+		"raw/PassiveSkillTattoos.min-ad5523ec.msgpack.br": {
+			"records": 136,
+			"sha256": "b0816dc7f9fa0502ae80f03bcfd4eae543a102114692cf6abe535ea3cd433a22"
 		},
 		"raw/PassiveSkillTattoos.t-f49f6420.msgpack.br": {
 			"records": 136,
@@ -770,6 +918,10 @@
 		"raw/PassiveSkills.json.gz": {
 			"sha256": "f6323478ef96ab5d493a9682d53a27ea949bdf850be5de319e929882b35d5548"
 		},
+		"raw/PassiveSkills.min-005794d8.msgpack.br": {
+			"records": 6606,
+			"sha256": "0f803a312acb66aace10ac3f2be0d3b476e5d1039cc0e42bfaa31942a00ee02b"
+		},
 		"raw/PassiveSkills.min-fb028b5b.msgpack.br": {
 			"records": 6606,
 			"sha256": "e22b2253a3f940f88c5f7a38de8809d5c1d7e0c9012d1e338d3159c9a4aa5787"
@@ -780,6 +932,10 @@
 		},
 		"raw/PassiveTreeExpansionJewelSizes.json.gz": {
 			"sha256": "73f00c1ca4c86c9f65ce94b0f4abcf8ab96916f1035be9a16259f9bf12ebfe4e"
+		},
+		"raw/PassiveTreeExpansionJewelSizes.min-dfe23176.msgpack.br": {
+			"records": 3,
+			"sha256": "af5313dcb1ee9fdfea7b592d9b6ad5302b768ff8fb55cde6ca48cbe18fdcf253"
 		},
 		"raw/PassiveTreeExpansionJewelSizes.t-055415f8.msgpack.br": {
 			"records": 3,
@@ -792,6 +948,10 @@
 			"records": 3,
 			"sha256": "5780af25499b9daee1a6d24a2eb59065b5107a7cdcf8380496e042511a5e7ec1"
 		},
+		"raw/PassiveTreeExpansionJewels.min-dfe10a6f.msgpack.br": {
+			"records": 3,
+			"sha256": "8fbcc8314e672dd21e0b137ee657b700e3980b6e52d6bb67cb377dc6d119989f"
+		},
 		"raw/PassiveTreeExpansionJewels.t-7e658285.msgpack.br": {
 			"records": 3,
 			"sha256": "2b19e8770cb071a0b8fb0fcc7707c8a70934a63b4b7148b94b16116a4d023d8d"
@@ -802,6 +962,10 @@
 		"raw/PassiveTreeExpansionSkills.min-85c14627.msgpack.br": {
 			"records": 55,
 			"sha256": "7032cb2dc7a3fd354106da7b117995778719c7fbb88ff6636eb323ed1adae330"
+		},
+		"raw/PassiveTreeExpansionSkills.min-abe3cc09.msgpack.br": {
+			"records": 55,
+			"sha256": "82113814d4b9f1cb5441164e28db751bde7c6729899be52eae874ab44e0489a4"
 		},
 		"raw/PassiveTreeExpansionSkills.t-5c83cda0.msgpack.br": {
 			"records": 55,
@@ -814,12 +978,20 @@
 			"records": 309,
 			"sha256": "b9c9fa17959de197db1622183811e7babe6e24708b6718c59c9d66d2ae5b0d03"
 		},
+		"raw/PassiveTreeExpansionSpecialSkills.min-e9509767.msgpack.br": {
+			"records": 309,
+			"sha256": "c03350371ea8f3d64dbdbd96ef63c221624a020d89993f683ce0b0d6ae87577a"
+		},
 		"raw/PassiveTreeExpansionSpecialSkills.t-afa54769.msgpack.br": {
 			"records": 309,
 			"sha256": "60b1ed782aed36274134bc8820695c0f8ede8374eb3d711926f0d1e5a0441aab"
 		},
 		"raw/PrimordialBossLifeScalingPerLevel.json.gz": {
 			"sha256": "a9915f6d57af4728d7962bcef43c482043c9fabe39dbda3a3269d960e2945683"
+		},
+		"raw/PrimordialBossLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 4,
+			"sha256": "b918223bc35b16bd31d96b108f560dd35de6d2a4f0033fde5a0c793dce5e039e"
 		},
 		"raw/PrimordialBossLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 4,
@@ -828,12 +1000,20 @@
 		"raw/RogueExileLifeScalingPerLevel.json.gz": {
 			"sha256": "12ce579476b35146ecc9250c0d9672416f22b2df237dc72bc83162eaffece5d6"
 		},
+		"raw/RogueExileLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "56e8bc7ce8288b8fe409649bf327859d74d9b79e6e58419b7badb28144680306"
+		},
 		"raw/RogueExileLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
 			"sha256": "4f809e50c604d69da8ffd12c325f9381e80d9096951b4d12fcd80f1affacf2b6"
 		},
 		"raw/SanctumFodderLifeScalingPerLevel.json.gz": {
 			"sha256": "1833c632e4f7f9c4949270bdde56d028dbdf7588e3e34e6ea10bc1462acd0710"
+		},
+		"raw/SanctumFodderLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 91,
+			"sha256": "34901be4750d36cce4f6dd6e965910e17b0ff1ad9f2a723ffd131147fbb06ee3"
 		},
 		"raw/SanctumFodderLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 91,
@@ -842,12 +1022,20 @@
 		"raw/SanctumLifeScalingPerLevel.json.gz": {
 			"sha256": "ae24cba16fbd141a93b5554d4c9282384d927825a1b45b65543d86b2095bea38"
 		},
+		"raw/SanctumLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 55,
+			"sha256": "f1a6f67f28478fa4012f2f51adb5ace8a13a7cc79a72cbbbbd3d71cded064083"
+		},
 		"raw/SanctumLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 55,
 			"sha256": "585791f8341f451b6e34a2f689b36511e7d37a9dad4f741f15cb47e5883257db"
 		},
 		"raw/SettlersLifeScalingPerLevel.json.gz": {
 			"sha256": "1125776d91f0fcec03e4b8badc04ee99d814e3252e39d030ba88931a5eb665ea"
+		},
+		"raw/SettlersLifeScalingPerLevel.min-ff152b42.msgpack.br": {
+			"records": 100,
+			"sha256": "be9244825bb6b86b9ade37f8cd3392301a69caf1e12f397def18ed92e2fcaac0"
 		},
 		"raw/SettlersLifeScalingPerLevel.t-0d52474b.msgpack.br": {
 			"records": 100,
@@ -997,6 +1185,10 @@
 		"raw/WorldAreas.json.gz": {
 			"sha256": "ba127a8dc9811ee92c10c72ab40aff3528892c5371b7867566901b652f0dd74f"
 		},
+		"raw/WorldAreas.min-854b16db.msgpack.br": {
+			"records": 1935,
+			"sha256": "f2d25bb384e12c33c810e307429bf57f42ed26c399c2c419a327124b6792a1a3"
+		},
 		"raw/WorldAreas.t-669d3552.msgpack.br": {
 			"records": 1935,
 			"sha256": "f1ca1e787c2c2bc76dfd421a4f88f343dc5241b6d34219010d0ee380bace8a2f"
@@ -1076,8 +1268,8 @@
 		"stat_translations/en/skill_stat_descriptions.t-c976d1d7.msgpack.br": {
 			"sha256": "b194d59092af232447f899abd173cea44e5accd6eb42d1157c9dae2f58e1650d"
 		},
-		"stat_translations/en/stat_descriptions.min-8936bffe.msgpack.br": {
-			"sha256": "58aef7647f665baebe22dd713e3cc96f62cbebcae84a4a01d486e3ac55e943d6"
+		"stat_translations/en/stat_descriptions.min-eadead19.msgpack.br": {
+			"sha256": "96ef0cfb07d5949ba0a93ce0980443c51354d421c444f727550540d3ae0361fc"
 		},
 		"stat_translations/en/stat_descriptions.t-c976d1d7.msgpack.br": {
 			"sha256": "96ef0cfb07d5949ba0a93ce0980443c51354d421c444f727550540d3ae0361fc"

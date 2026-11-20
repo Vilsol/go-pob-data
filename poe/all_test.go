@@ -87,5 +87,5 @@ func TestInitializeAllReadsMinAssets(t *testing.T) {
 
 	testza.AssertNoError(t, initializeFunctions(ctx, initFunctions, version, FakeCache{}, nil))
 	testza.AssertEqual(t, []string(nil), cdn.Misses())
-	testza.AssertEqual(t, "", Mods[0].ID, "Mods.ID is not listed, so the .min holds zero")
+	testza.AssertEqual(t, 0, Mods[0].MaxLevel, "Mods.MaxLevel is not listed, so the .min holds zero")
 }
