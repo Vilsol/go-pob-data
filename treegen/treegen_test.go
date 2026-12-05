@@ -41,6 +41,9 @@ const (
 	// their file order, while every other pair follows file order. No rule in the live files
 	// reproduces it; PoB's 3.29.1 export has the same order.
 	swappedOrder = "export swaps two adjacent descriptions against the live file order"
+	// staleKeyword: patch 3.30.0.6 made The Agnostic's "Sacrifice" a [Sacrifice] keyword link in
+	// passive_skill_stat_descriptions; the 3.30.0 export predates it.
+	staleKeyword = "export predates the patch that made this text a keyword link"
 )
 
 // knownMismatches are export values the generator doesn't reproduce, by version, keyed by "<field> <id>", with the
@@ -82,6 +85,8 @@ var knownMismatches = map[string]map[string]string{"3.29": {
 	"nodes.stats 30471": swappedOrder,
 	"nodes.stats 19897": swappedOrder,
 	"nodes.stats 40059": swappedOrder,
+
+	"nodes.stats 19732": staleKeyword,
 }}
 
 // exportPath is the frozen skilltree-export data.json of a version; data/<version>/tree now holds our own output.
