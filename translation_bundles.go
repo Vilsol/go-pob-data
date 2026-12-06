@@ -67,6 +67,13 @@ func keptTranslationAssets(versionDir string, names []string) map[string]bool {
 		if variant, ok := fields.MinVariant(version, asset); ok {
 			keep[loader.AssetPath(asset, variant)] = true
 		}
+		// the .min of an earlier field list stays for the consumers that still ask for it
+		older, _ := filepath.Glob(filepath.Join(versionDir, filepath.FromSlash(asset)+".min-*.msgpack.br"))
+		for _, path := range older {
+			if rel, err := filepath.Rel(versionDir, path); err == nil {
+				keep[filepath.ToSlash(rel)] = true
+			}
+		}
 	}
 	return keep
 }

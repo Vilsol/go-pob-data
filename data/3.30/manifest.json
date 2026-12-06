@@ -1268,6 +1268,9 @@
 		"stat_translations/en/skill_stat_descriptions.t-c976d1d7.msgpack.br": {
 			"sha256": "b194d59092af232447f899abd173cea44e5accd6eb42d1157c9dae2f58e1650d"
 		},
+		"stat_translations/en/stat_descriptions.min-8936bffe.msgpack.br": {
+			"sha256": "58aef7647f665baebe22dd713e3cc96f62cbebcae84a4a01d486e3ac55e943d6"
+		},
 		"stat_translations/en/stat_descriptions.min-eadead19.msgpack.br": {
 			"sha256": "96ef0cfb07d5949ba0a93ce0980443c51354d421c444f727550540d3ae0361fc"
 		},
