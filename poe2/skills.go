@@ -104,8 +104,8 @@ type GrantedEffectPerLevel struct {
 	SoulGainPreventionDuration int     `json:"SoulGainPreventionDuration"`
 	AttackSpeedMultiplier      int     `json:"AttackSpeedMultiplier"`
 	AttackTime                 int     `json:"AttackTime"`
-	Reservation                int     `json:"Reservation"`    // SpiritReservation
-	EffectOnPlayer             int     `json:"EffectOnPlayer"` // ReservationMultiplier
+	Reservation                int     `json:"Reservation"` // SpiritReservation
+	EffectOnPlayer             int     `json:"ReservationMultiplier"`
 }
 
 type GrantedEffectStatSet struct {
@@ -119,7 +119,7 @@ type GrantedEffectStatSet struct {
 	IncrementalEffectiveness       float64 `json:"IncrementalEffectiveness"`
 	DamageIncrementalEffectiveness float64 `json:"DamageIncrementalEffectiveness"`
 	Key                            int     `json:"_key"`
-	UseSetAttackMulti              bool    `json:"Var9"`
+	UseSetAttackMulti              bool    `json:"UseSetAttackMulti"`
 }
 
 type GrantedEffectStatSetPerLevel struct {
@@ -165,7 +165,7 @@ type GemEffect struct {
 	SupportName               string `json:"SupportName"` // SecondarySupportName
 	GemTags                   []int  `json:"GemTags"`     // Tags
 	AdditionalGrantedEffects  []int  `json:"AdditionalGrantedEffects"`
-	GrantedEffectDisplayOrder []int  `json:"Var12"`
+	GrantedEffectDisplayOrder []int  `json:"GrantedEffectDisplayOrder"`
 	Key                       int    `json:"_key"`
 	GrantedEffect             int    `json:"GrantedEffect"`
 }

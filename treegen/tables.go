@@ -293,6 +293,18 @@ type tableLoader struct {
 
 var errNoColumn = errors.New("missing column")
 
+// earlierColumns are, by row type and column, the column an earlier schema left the same data in; a table
+// lacking the column decodes it from there.
+var earlierColumns = map[reflect.Type]map[string]string{
+	reflect.TypeFor[passiveSkill2](): {"Var50": "Var51"},
+}
+
+// laterColumns are, by row type and column, the versions whose schema predates the column; their rows
+// read it as zero.
+var laterColumns = map[reflect.Type]map[string][]string{
+	reflect.TypeFor[passiveSkill2](): {"Var69": {"0.5"}},
+}
+
 // loadMasteryGroups reads each mastery group's art from its own columns, or from 3.30 on from the row its Art
 // column names, in the table the schema says it references.
 func loadMasteryGroups(l *tableLoader, dst *[]masteryGroup) {
@@ -400,10 +412,27 @@ func decodeTable[T any](loader fs.FS, game extractor.Game, gameVersion string, n
 		return nil, errors.Wrapf(err, "failed to decode %s columns", name)
 	}
 	rt := reflect.TypeFor[T]()
+	renamed := false
 	for i := range rt.NumField() {
 		column := strings.Split(rt.Field(i).Tag.Get("json"), ",")[0]
-		if _, ok := columns[0][column]; !ok {
+		if _, ok := columns[0][column]; ok {
+			continue
+		}
+		if slices.Contains(laterColumns[rt][column], gameVersion) {
+			continue
+		}
+		earlier, ok := earlierColumns[rt][column]
+		if _, has := columns[0][earlier]; !ok || !has {
 			return nil, fmt.Errorf("table %s has no column %s: %w", name, column, errNoColumn)
+		}
+		for _, row := range columns {
+			row[column] = row[earlier]
+		}
+		renamed = true
+	}
+	if renamed {
+		if b, err = json.Marshal(columns); err != nil {
+			return nil, errors.Wrapf(err, "failed to marshal %s", name)
 		}
 	}
 

@@ -101,7 +101,7 @@ type ItemInherentSkill struct {
 	SkillsGranted []int `json:"SkillsGranted"` // Skill
 	Key           int   `json:"_key"`
 	BaseItemType  int   `json:"BaseItemType"`
-	IsWeapon      bool  `json:"IsWeapon"` // NoReservation
+	IsWeapon      bool  `json:"NoReservation"`
 }
 
 // ItemExperienceType resolves SkillGem.ItemExperienceType.

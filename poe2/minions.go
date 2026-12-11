@@ -56,7 +56,7 @@ type MonsterType struct {
 	EnergyShield                 int    `json:"EnergyShieldFromLife"` // EnergyShield
 	DamageSpread                 int    `json:"DamageSpread"`
 	IsPlayerMinion               bool   `json:"IsSummoned"` // IsPlayerMinion
-	BaseDamageIgnoresAttackSpeed bool   `json:"Var8"`       // BaseDamageIgnoresAttackSpeed
+	BaseDamageIgnoresAttackSpeed bool   `json:"BaseDamageIgnoresAttackSpeed"`
 }
 
 type MonsterResistance struct {

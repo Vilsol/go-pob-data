@@ -25,19 +25,31 @@ import (
 	"github.com/Vilsol/go-pob-data/extractor"
 )
 
-// pobTreePath is PathOfBuilding-PoE2's src/TreeData/<version>/tree.json, frozen without its sprite
-// sheet fields (assets, ddsCoords), which the generator does not produce.
+// pobTreePath is PathOfBuilding-PoE2's src/TreeData/<version>/tree.json (for 1_0, which has only tree.lua,
+// that table as JSON), frozen without its sprite sheet fields (assets, ddsCoords), which the generator does
+// not produce.
 func pobTreePath(short string) string {
 	return filepath.Join("treegen", "testdata", "pob-tree-"+short+".json.gz")
 }
 
-// knownPoE2Mismatches are PoB-PoE2 values the generator doesn't reproduce, keyed by "<field> <id>".
-var knownPoE2Mismatches = map[string]string{
-	// PoB's statdesc.lua ignores the add_one handler the game applies.
-	"nodes.stats 4367": "PoB ignores the add_one index handler",
-	// PoB's statdesc.lua matches gem_quality variants outside gem quality.
-	"nodes.stats 37778": "PoB renders a gem_quality variant",
+// knownPoE2Mismatches are, by version, PoB-PoE2 values the generator doesn't reproduce, keyed by
+// "<field> <id>".
+var knownPoE2Mismatches = map[string]map[string]string{
+	"0.5": {
+		// PoB's statdesc.lua ignores the add_one handler the game applies.
+		"nodes.stats 4367": "PoB ignores the add_one index handler",
+		// PoB's statdesc.lua matches gem_quality variants outside gem quality.
+		"nodes.stats 37778": "PoB renders a gem_quality variant",
+	},
+	"1.0": {
+		// passivetree.lua:684-687 drops a passive without a name; GGG's export keeps this mastery.
+		"nodes 63710": "GGG's export keeps an unnamed mastery",
+	},
 }
+
+// pobNodesOnly are the versions whose PoB-PoE2 tree is GGG's export (passivetree_ggg.lua) rather than one
+// exported from the game data, as the generator's is; only their node sets are compared.
+var pobNodesOnly = map[string]bool{"1.0": true}
 
 func readGzipJSON(t *testing.T, path string) map[string]any {
 	t.Helper()
@@ -228,12 +240,16 @@ func TestPoE2TreeAgainstPoB(t *testing.T) {
 	sortGroupOrbits(got)
 	sortGroupOrbits(want)
 	diffs := diffPoE2Trees(got, want)
+	if pobNodesOnly[short] {
+		diffs = slices.DeleteFunc(diffs, func(d string) bool { return !strings.HasPrefix(d, "nodes ") })
+	}
+	known := knownPoE2Mismatches[short]
 	for _, d := range diffs {
-		if _, ok := knownPoE2Mismatches[d]; !ok {
+		if _, ok := known[d]; !ok {
 			t.Errorf("%s disagrees with PoB-PoE2", d)
 		}
 	}
-	for k := range knownPoE2Mismatches {
+	for k := range known {
 		testza.AssertTrue(t, slices.Contains(diffs, k), "known mismatch %s now agrees", k)
 	}
 
@@ -324,18 +340,19 @@ func TestLineCutterKeepsItsMaskRegion(t *testing.T) {
 // row and right column, which every nested arc of the curves textures crosses, only its own arc
 // may be solid.
 func TestLineSpritesHoldOneArc(t *testing.T) {
+	const version = "0.5"
 	var tree struct {
 		Sprites map[string]map[string]struct {
 			Coords   map[string]Coord `json:"coords"`
 			Filename string           `json:"filename"`
 		} `json:"sprites"`
 	}
-	b, err := json.Marshal(readGzipJSON(t, filepath.Join("data", "0.5", "tree", "data.json.gz")))
+	b, err := json.Marshal(readGzipJSON(t, filepath.Join("data", version, "tree", "data.json.gz")))
 	testza.AssertNoError(t, err)
 	testza.AssertNoError(t, json.Unmarshal(b, &tree))
 	testza.AssertLen(t, tree.Sprites["line"], 1)
 	for _, sp := range tree.Sprites["line"] {
-		f, err := os.Open(filepath.Join("data", "0.5", "tree", "assets", path.Base(sp.Filename)))
+		f, err := os.Open(filepath.Join("data", version, "tree", "assets", path.Base(sp.Filename)))
 		testza.AssertNoError(t, err)
 		decoded, err := png.Decode(f)
 		f.Close()

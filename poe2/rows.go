@@ -7,6 +7,12 @@
 // names, and a nullable one is a pointer.
 package poe2
 
+import (
+	"encoding/json"
+
+	"github.com/pkg/errors"
+)
+
 const (
 	GameConstantsTable              = "GameConstants"
 	PlayerMinionIntrinsicStatsTable = "PlayerMinionIntrinsicStats"
@@ -141,7 +147,7 @@ type AlternatePassiveAddition struct {
 type Stat struct {
 	ID                  string `json:"Id"`
 	Key                 int    `json:"_key"`
-	CannotGrantToMinion bool   `json:"Var13"`
+	CannotGrantToMinion bool   `json:"CannotGrantToMinion"`
 }
 
 // BaseItemType resolves SoulCore.BaseItemType.
@@ -163,4 +169,76 @@ type CharacterMeleeSkill struct {
 	Key       int   `json:"_key"`
 	MainHand  int   `json:"MainHand"` // MainHandItem
 	OffHand   int   `json:"OffHand"`  // OffHandItem
+}
+
+// earlierColumns are, by table and column, the column an earlier schema left the same data in; a row
+// lacking the column decodes it from there.
+var earlierColumns = map[string]map[string]string{
+	StatsTable:                  {"CannotGrantToMinion": "Var13"},
+	GrantedEffectStatSetsTable:  {"UseSetAttackMulti": "Var9"},
+	GemEffectsTable:             {"GrantedEffectDisplayOrder": "Var12"},
+	GrantedEffectsPerLevelTable: {"ReservationMultiplier": "EffectOnPlayer"},
+	MonsterTypesTable:           {"BaseDamageIgnoresAttackSpeed": "Var8"},
+	ItemInherentSkillsTable:     {"NoReservation": "IsWeapon"},
+}
+
+// droppedColumns are, by table, the columns a later schema no longer has, with why reading zero there is
+// right.
+var droppedColumns = map[string]map[string]string{
+	FlasksTable: {"BuffDefinition": "1.0 has GrantedEffect, a GrantedEffectsPerLevel row, there; every 0.5 and 1.0 row is null"},
+}
+
+// unmarshalRenamed decodes a row of table into v, taking each column the row lacks from its earlier name.
+func unmarshalRenamed(table string, b []byte, v any) error {
+	var row map[string]json.RawMessage
+	if err := json.Unmarshal(b, &row); err != nil {
+		return errors.Wrapf(err, "failed to decode a %s row", table)
+	}
+	renamed := false
+	for column, earlier := range earlierColumns[table] {
+		if _, ok := row[column]; ok {
+			continue
+		}
+		if value, ok := row[earlier]; ok {
+			row[column] = value
+			renamed = true
+		}
+	}
+	if renamed {
+		var err error
+		if b, err = json.Marshal(row); err != nil {
+			return errors.Wrapf(err, "failed to encode a %s row", table)
+		}
+	}
+	return errors.Wrapf(json.Unmarshal(b, v), "failed to decode a %s row", table)
+}
+
+func (s *Stat) UnmarshalJSON(b []byte) error {
+	type plain Stat
+	return unmarshalRenamed(StatsTable, b, (*plain)(s))
+}
+
+func (s *GrantedEffectStatSet) UnmarshalJSON(b []byte) error {
+	type plain GrantedEffectStatSet
+	return unmarshalRenamed(GrantedEffectStatSetsTable, b, (*plain)(s))
+}
+
+func (g *GemEffect) UnmarshalJSON(b []byte) error {
+	type plain GemEffect
+	return unmarshalRenamed(GemEffectsTable, b, (*plain)(g))
+}
+
+func (g *GrantedEffectPerLevel) UnmarshalJSON(b []byte) error {
+	type plain GrantedEffectPerLevel
+	return unmarshalRenamed(GrantedEffectsPerLevelTable, b, (*plain)(g))
+}
+
+func (m *MonsterType) UnmarshalJSON(b []byte) error {
+	type plain MonsterType
+	return unmarshalRenamed(MonsterTypesTable, b, (*plain)(m))
+}
+
+func (i *ItemInherentSkill) UnmarshalJSON(b []byte) error {
+	type plain ItemInherentSkill
+	return unmarshalRenamed(ItemInherentSkillsTable, b, (*plain)(i))
 }

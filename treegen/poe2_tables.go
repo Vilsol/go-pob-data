@@ -32,12 +32,13 @@ type passiveSkill2 struct {
 	GrantedSkill           *int   `json:"GrantedSkill"`
 	WeaponPointsGranted    int    `json:"WeaponPointsGranted"`
 	IsFree                 bool   `json:"IsFree"`               // FreeAllocate
-	ApplyToArmour          bool   `json:"Var51"`                // ApplyToArmour?
+	ApplyToArmour          bool   `json:"Var50"`                // ApplyToArmour?
 	UnlockedBy             []int  `json:"UnlockedBy"`           // ConstraintNode
 	VisibleForAscendancy   *int   `json:"VisibleForAscendancy"` // AscendancyUnlock
 	NodeFrameArt           *int   `json:"NodeFrameArt"`         // FrameArt
 	Stat6Value             int    `json:"Stat6Value"`
 	Stat7Value             int    `json:"Stat7Value"`
+	QuestMultiChoice       bool   `json:"Var69"` // QuestMultiChoice
 }
 
 func (p *passiveSkill2) statValues() []int {

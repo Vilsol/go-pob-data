@@ -6,6 +6,8 @@ import (
 	"log/slog"
 	"os"
 	"path/filepath"
+	"reflect"
+	"slices"
 	"strings"
 
 	"github.com/oriath-net/pogo/dat"
@@ -46,6 +48,45 @@ func readSchema(schemaPath string) (*SchemaFile, error) {
 		return nil, errors.Wrap(err, "failed to decode schema")
 	}
 	return s, nil
+}
+
+// SchemaColumnNames are the columns of each of game's tables in the schema at schemaPath, named as the
+// extracted json names them.
+func SchemaColumnNames(schemaPath string, game Game) (map[string][]string, error) {
+	s, err := readSchema(schemaPath)
+	if err != nil {
+		return nil, err
+	}
+	out := map[string][]string{}
+	for name, table := range s.gameTables(game) {
+		for _, f := range table.ToJSONFormat().Fields {
+			out[name] = append(out[name], f.Name)
+		}
+	}
+	return out, nil
+}
+
+// MissingColumns are the columns of rt's json tags that columns lacks, or that it holds under both a
+// column's name and its earlier name.
+func MissingColumns(rt reflect.Type, columns []string, earlier map[string]string) []string {
+	var out []string
+	for i := range rt.NumField() {
+		field := rt.Field(i)
+		column, _, _ := strings.Cut(field.Tag.Get("json"), ",")
+		if column == "_key" || column == "-" {
+			continue
+		}
+		has := slices.Contains(columns, column)
+		old, renamed := earlier[column]
+		hasOld := renamed && slices.Contains(columns, old)
+		switch {
+		case has && hasOld:
+			out = append(out, column+" (also as "+old+")")
+		case !has && !hasOld:
+			out = append(out, column)
+		}
+	}
+	return out
 }
 
 // gameTables is every table the schema describes for game.

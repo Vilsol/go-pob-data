@@ -582,6 +582,11 @@ func buildTree2(d *gameData2, graph *extractor.PassiveSkillGraph) (*Tree2, error
 				if ignoreFilter2.MatchString(p.Name) && !slices.Contains(dntKept2, p.Name) {
 					continue
 				}
+				// PoB-PoE2's 1_0 tree is GGG's export (passivetree_ggg.lua:246-250), which leaves out the
+				// quest reward choices.
+				if p.QuestMultiChoice {
+					continue
+				}
 				name := escapeGGGString(p.Name)
 				node.Name = &name
 				node.StringID = p.ID
