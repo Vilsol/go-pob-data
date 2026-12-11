@@ -38,7 +38,7 @@ func (g Game) TableDir() string {
 	return "Data/"
 }
 
-// PoE2 versions start at 0 and have always used the new hash and .datc64, so only PoE1 reads the minor.
+// PoE2 versions have always used the new hash and .datc64, so only PoE1 reads the minor.
 
 func IsNewHash(game Game, gameVersion string) bool {
 	if game == PoE2 {
@@ -59,10 +59,19 @@ func GetFileExtension(game Game, gameVersion string) string {
 	return "dat64"
 }
 
-// GameOf is the game a published version belongs to: PoE2's versions start at 0.
-func GameOf(gameVersion string) Game {
-	if strings.HasPrefix(gameVersion, "0.") {
-		return PoE2
+// gameByMajor is the game of each major version published here. The two clients' numberings do not
+// overlap there, and a major missing from it is refused rather than guessed.
+var gameByMajor = map[string]Game{
+	"0": PoE2,
+	"1": PoE2,
+	"3": PoE1,
+}
+
+// GameOf is the game a published version, or a full patch version, belongs to.
+func GameOf(gameVersion string) (Game, error) {
+	major, _, _ := strings.Cut(gameVersion, ".")
+	if game, ok := gameByMajor[major]; ok {
+		return game, nil
 	}
-	return PoE1
+	return "", fmt.Errorf("unknown game version %q: no game has major version %q", gameVersion, major)
 }

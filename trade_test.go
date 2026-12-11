@@ -127,7 +127,7 @@ func TestTradeStatsPublished(t *testing.T) {
 	for _, path := range paths {
 		version := strings.Split(filepath.ToSlash(path), "/")[1]
 		t.Run(version, func(t *testing.T) {
-			game := extractor.GameOf(version)
+			game := gameOf(t, version)
 			games[game] = true
 			if want := filepath.Join("data", version, loader.FilePath(tradeStatsFile(game)+".json")); path != want {
 				t.Fatalf("%s is not where %s's list is published (%s)", path, game, want)

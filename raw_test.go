@@ -139,7 +139,7 @@ func TestTupleMatchesJSON(t *testing.T) {
 	}
 	for _, path := range append(rawAssets, translationAssets...) {
 		name, variant, _ := strings.Cut(strings.TrimSuffix(filepath.Base(path), ".msgpack.br"), ".")
-		want, ok := variants[extractor.GameOf(strings.Split(filepath.ToSlash(path), "/")[1])][name]
+		want, ok := variants[gameOf(t, strings.Split(filepath.ToSlash(path), "/")[1])][name]
 		if strings.Contains(path, "stat_translations") {
 			want, ok = translationVariant, slices.Contains(st.Files, name) || slices.Contains(st.PoE2Files, name)
 		}
@@ -159,7 +159,7 @@ func TestTupleMatchesJSON(t *testing.T) {
 
 	for _, dir := range dirs {
 		version := filepath.Base(filepath.Dir(dir))
-		for _, file := range tablesToExport(extractor.GameOf(version)) {
+		for _, file := range tablesToExport(gameOf(t, version)) {
 			if file.Encode == nil {
 				continue
 			}
@@ -238,7 +238,7 @@ func TestStatsCannotGrantToMinion(t *testing.T) {
 	for _, path := range jsons {
 		t.Run(path, func(t *testing.T) {
 			// raw.Stat is a PoE1 layout.
-			if extractor.GameOf(filepath.Base(filepath.Dir(filepath.Dir(path)))) == extractor.PoE2 {
+			if gameOf(t, filepath.Base(filepath.Dir(filepath.Dir(path)))) == extractor.PoE2 {
 				t.Skip("poe2")
 			}
 			var stats []raw.Stat
@@ -267,7 +267,7 @@ func TestBaseItemTypesEquipAchievements(t *testing.T) {
 	}
 	for _, path := range jsons {
 		t.Run(path, func(t *testing.T) {
-			if extractor.GameOf(filepath.Base(filepath.Dir(filepath.Dir(path)))) == extractor.PoE2 {
+			if gameOf(t, filepath.Base(filepath.Dir(filepath.Dir(path)))) == extractor.PoE2 {
 				t.Skip("poe2")
 			}
 			var items []raw.BaseItemType
@@ -333,4 +333,13 @@ func TestBaseItemTypesHash(t *testing.T) {
 			t.Error("no CurrencyWeaponQuality")
 		})
 	}
+}
+
+func gameOf(t *testing.T, version string) extractor.Game {
+	t.Helper()
+	game, err := extractor.GameOf(version)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return game
 }

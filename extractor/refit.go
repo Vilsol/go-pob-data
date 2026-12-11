@@ -59,7 +59,11 @@ func LoadRefitTables(dataDir string, gameVersion string, only ...string) (map[st
 	if err != nil {
 		return nil, err
 	}
-	tables := schema.gameTables(GameOf(gameVersion))
+	game, err := GameOf(gameVersion)
+	if err != nil {
+		return nil, err
+	}
+	tables := schema.gameTables(game)
 
 	paths, err := filepath.Glob(filepath.Join(dataDir, gameVersion, "raw", "*.json.gz"))
 	if err != nil {

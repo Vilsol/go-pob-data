@@ -15,6 +15,7 @@ import (
 	"github.com/pkg/errors"
 	"github.com/tinylib/msgp/msgp"
 
+	"github.com/Vilsol/go-pob-data/extractor"
 	"github.com/Vilsol/go-pob-data/loader"
 )
 
@@ -261,7 +262,9 @@ func TestMinMatchesList(t *testing.T) {
 		asset, variant, _ := strings.Cut(strings.TrimSuffix(file, ".msgpack.br"), ".")
 
 		// PoE2's lists and .min assets are poe2's, and its tests check them.
-		if strings.HasPrefix(version, "0.") {
+		if game, err := extractor.GameOf(version); err != nil {
+			t.Fatal(err)
+		} else if game == extractor.PoE2 {
 			continue
 		}
 		l, ok := For(version)

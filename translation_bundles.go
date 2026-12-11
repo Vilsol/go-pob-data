@@ -33,7 +33,10 @@ func writeTranslations(versionDir string, translations map[string]map[string]*ra
 		}
 	}
 
-	keep := perFileTranslations(versionDir, translations[st.PerFileLanguage])
+	keep, err := perFileTranslations(versionDir, translations[st.PerFileLanguage])
+	if err != nil {
+		return err
+	}
 	for _, name := range keep {
 		path := filepath.Join(versionDir, "stat_translations", st.PerFileLanguage, filepath.FromSlash(name))
 		if err := writeTranslationAsset(loader.AssetPath(path, loader.TranslationBundleVariant()), translations[st.PerFileLanguage][name]); err != nil {
@@ -46,14 +49,18 @@ func writeTranslations(versionDir string, translations map[string]map[string]*ra
 
 // perFileTranslations are the names of en that go-pob reads one at a time: st.PerFileRoots and what they
 // include.
-func perFileTranslations(versionDir string, en map[string]*raw.TranslationFile) []string {
-	return st.PerFileNames(st.PerFileRoots[string(extractor.GameOf(filepath.Base(versionDir)))], func(name string) ([]string, bool) {
+func perFileTranslations(versionDir string, en map[string]*raw.TranslationFile) ([]string, error) {
+	game, err := extractor.GameOf(filepath.Base(versionDir))
+	if err != nil {
+		return nil, err
+	}
+	return st.PerFileNames(st.PerFileRoots[string(game)], func(name string) ([]string, bool) {
 		file, ok := en[name]
 		if !ok {
 			return nil, false
 		}
 		return file.Includes, true
-	})
+	}), nil
 }
 
 // keptTranslationAssets are the per-file assets of names versionDir keeps, relative to versionDir: the

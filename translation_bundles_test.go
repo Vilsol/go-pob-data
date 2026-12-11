@@ -79,7 +79,10 @@ func TestTranslationBundlesCurrent(t *testing.T) {
 				t.Fatal(err)
 			}
 
-			names := perFileTranslations(versionDir, bundled["en"])
+			names, err := perFileTranslations(versionDir, bundled["en"])
+			if err != nil {
+				t.Fatal(err)
+			}
 			if !slices.Contains(names, "stat_descriptions") {
 				t.Errorf("en/stat_descriptions is not published per file")
 			}
@@ -132,7 +135,11 @@ func TestReleasedPerFileTranslations(t *testing.T) {
 			continue
 		}
 
-		for _, name := range perFileTranslations(versionDir, bundled["en"]) {
+		names, err := perFileTranslations(versionDir, bundled["en"])
+		if err != nil {
+			t.Fatal(err)
+		}
+		for _, name := range names {
 			asset := filepath.Join(dir, "en", filepath.FromSlash(name))
 			paths := []string{loader.AssetPath(asset, released)}
 			if name == "stat_descriptions" && releasedMin[version] != "" {

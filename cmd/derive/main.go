@@ -18,6 +18,7 @@ import (
 	"github.com/pkg/errors"
 
 	"github.com/Vilsol/go-pob-data/derived"
+	"github.com/Vilsol/go-pob-data/extractor"
 	"github.com/Vilsol/go-pob-data/poe2/pobdata"
 )
 
@@ -33,8 +34,16 @@ func main() {
 			os.Exit(1)
 		}
 		for _, dir := range dirs {
-			// 0.x is PoE2, whose tables the poe package does not read.
-			if dir.IsDir() && strings.HasPrefix(dir.Name(), "3.") {
+			if !dir.IsDir() {
+				continue
+			}
+			game, err := extractor.GameOf(dir.Name())
+			if err != nil {
+				slog.Error("failed reading a version's game", slog.Any("error", err))
+				os.Exit(1)
+			}
+			// PoE2's tables the poe package does not read.
+			if game == extractor.PoE1 {
 				versions = append(versions, dir.Name())
 			}
 		}

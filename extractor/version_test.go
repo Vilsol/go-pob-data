@@ -28,6 +28,9 @@ func TestGameGates(t *testing.T) {
 		{PoE2, "0.5", "datc64", "Data/Balance/", "https://patch-poe2.poecdn.com/0.5/", true},
 		{PoE2, "0.1", "datc64", "Data/Balance/", "https://patch-poe2.poecdn.com/0.1/", true},
 		{PoE2, "0.5.5.4.2", "datc64", "Data/Balance/", "https://patch-poe2.poecdn.com/0.5.5.4.2/", true},
+		{PoE2, "1.0", "datc64", "Data/Balance/", "https://patch-poe2.poecdn.com/1.0/", true},
+		{PoE2, "1.0.0.2", "datc64", "Data/Balance/", "https://patch-poe2.poecdn.com/1.0.0.2/", true},
+		{PoE1, "3.30", "datc64", "Data/", "https://patch.poecdn.com/3.30/", true},
 	}
 	for _, c := range cases {
 		t.Run(string(c.game)+"/"+c.version, func(t *testing.T) {
@@ -35,8 +38,19 @@ func TestGameGates(t *testing.T) {
 			testza.AssertEqual(t, c.extension, GetFileExtension(c.game, c.version))
 			testza.AssertEqual(t, c.tableDir, c.game.TableDir())
 			testza.AssertEqual(t, c.cdn, NewWebFS(c.game, c.version).BasePath)
-			testza.AssertEqual(t, c.game, GameOf(c.version))
+			game, err := GameOf(c.version)
+			testza.AssertNoError(t, err)
+			testza.AssertEqual(t, c.game, game)
 		})
+	}
+}
+
+// A major version no game has is refused, not taken for PoE1.
+func TestGameOfUnknown(t *testing.T) {
+	for _, v := range []string{"2.0", "4.0", "", "latest", "10.0"} {
+		game, err := GameOf(v)
+		testza.AssertNotNil(t, err, v)
+		testza.AssertEqual(t, Game(""), game, v)
 	}
 }
 
