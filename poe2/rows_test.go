@@ -139,7 +139,9 @@ func checkAll(t *testing.T, v string) {
 
 func TestRows(t *testing.T) {
 	testdata.ServeCommittedData(t)
-	checkAll(t, version)
+	for _, v := range []string{version, "1.0"} {
+		t.Run(v, func(t *testing.T) { checkAll(t, v) })
+	}
 }
 
 func TestRowsLive(t *testing.T) {

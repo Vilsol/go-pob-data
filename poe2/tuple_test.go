@@ -87,6 +87,12 @@ func TestTupleCoversAllStructs(t *testing.T) {
 
 // Every table's tuple asset decodes to the rows its json decodes to.
 func TestTupleMatchesJSON(t *testing.T) {
+	for _, v := range []string{version, "1.0"} {
+		t.Run(v, func(t *testing.T) { checkTuplesMatchJSON(t, v) })
+	}
+}
+
+func checkTuplesMatchJSON(t *testing.T, version string) {
 	for _, name := range slices.Sorted(func(yield func(string) bool) {
 		for name := range Tables {
 			if !yield(name) {

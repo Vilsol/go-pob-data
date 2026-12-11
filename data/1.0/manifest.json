@@ -1,0 +1,1732 @@
+{
+	"fileBundles": {
+		".it": "files.it-2605fa30.msgpack.br",
+		".ot": "files.ot-b311615d.msgpack.br",
+		".txt": "files.txt-9bed092e.msgpack.br"
+	},
+	"translationBundles": {
+		"t-c976d1d7": {
+			"cn": "stat_translations/cn.t-c976d1d7-0ba3ad05.msgpack.br",
+			"de": "stat_translations/de.t-c976d1d7-82cbe029.msgpack.br",
+			"en": "stat_translations/en.t-c976d1d7-9d6c699e.msgpack.br",
+			"es": "stat_translations/es.t-c976d1d7-f915b42e.msgpack.br",
+			"fr": "stat_translations/fr.t-c976d1d7-4e5421cd.msgpack.br",
+			"jp": "stat_translations/jp.t-c976d1d7-88804660.msgpack.br",
+			"kr": "stat_translations/kr.t-c976d1d7-4fcd6d25.msgpack.br",
+			"po": "stat_translations/po.t-c976d1d7-34e5cced.msgpack.br",
+			"ru": "stat_translations/ru.t-c976d1d7-34425c04.msgpack.br",
+			"th": "stat_translations/th.t-c976d1d7-98986fc5.msgpack.br",
+			"tr": "stat_translations/tr.t-c976d1d7-a0538207.msgpack.br",
+			"tw": "stat_translations/tw.t-c976d1d7-1ad58705.msgpack.br"
+		}
+	},
+	"assets": {
+		"files.it-2605fa30.msgpack.br": {
+			"records": 92,
+			"sha256": "e3b362c6597755bbbdb71bee1940e12835e023e0abd2b44abb7dd3a6e03291f4"
+		},
+		"files.ot-b311615d.msgpack.br": {
+			"records": 600,
+			"sha256": "1e9d5675affc6aa35594affb796fafb31dd71e17d800e78b3e5b04edaf79b1a9"
+		},
+		"files.txt-9bed092e.msgpack.br": {
+			"records": 1,
+			"sha256": "749003082dfccf2e5db6c3452151be5f008fbc8ab27449b5f0f4ff015f6ae28e"
+		},
+		"raw/ActiveSkillType.json.gz": {
+			"sha256": "c01cdb2498f7c9f14b5c0a8b5ea347473e8715c89fcde0378c44f9345848f5c8"
+		},
+		"raw/ActiveSkillType.t-5a112530.msgpack.br": {
+			"records": 320,
+			"sha256": "e4c2282878e2f9b565140eed4564a2a7e2d441ef9a4e11fedf3d2eb41142dd86"
+		},
+		"raw/ActiveSkillWeaponRequirement.json.gz": {
+			"sha256": "816cb93874ea2370e812f99ae86ab26774ed9662b10726eb1a0867188d041a1f"
+		},
+		"raw/ActiveSkillWeaponRequirement.t-e8a0e4fd.msgpack.br": {
+			"records": 64,
+			"sha256": "849c4487889d6463b1cdf6db422bb554d3559a5de0c9a09cb3d32bedab8eab5b"
+		},
+		"raw/ActiveSkills.json.gz": {
+			"sha256": "d0cce3d9b2f31161447a056a6b625cd2329e6d10986ecbf9b8fd03ca793aac0d"
+		},
+		"raw/ActiveSkills.t-cfa48ecd.msgpack.br": {
+			"records": 1430,
+			"sha256": "e2301f0b74960e980fffbb66f9c8f1e83ba01d874d786d802b2b968e4b7318dd"
+		},
+		"raw/AlternatePassiveAdditions.json.gz": {
+			"sha256": "5811b52653c411a65e91d4b86ad3c2f9ebbba32dbb948aa2a714f9d6a5f080e1"
+		},
+		"raw/AlternatePassiveAdditions.t-b0dbcc8e.msgpack.br": {
+			"records": 95,
+			"sha256": "284536a980c50e45e0b861895f450a4744a3e0e4241d78c2cb0ccdca9f0479c1"
+		},
+		"raw/AlternatePassiveSkills.json.gz": {
+			"sha256": "accd41e424b5053be6f07a55b3600bd92d954c190faea6e7e03c984469679cfe"
+		},
+		"raw/AlternatePassiveSkills.t-58b94f2d.msgpack.br": {
+			"records": 231,
+			"sha256": "445da7ec34f798d128ef6e09fa70899d496abda76860239d563b1dc467550fdd"
+		},
+		"raw/AlternateTreeArt.json.gz": {
+			"sha256": "c83bae0aa9572cf8a945cad137322e319c318cee9ef260699c8e687d5e201ae9"
+		},
+		"raw/AlternateTreeVersions.json.gz": {
+			"sha256": "453ab28b3983d579961acfadd01ad75d5e19fc1c3476fa8a532dad1b1b632f68"
+		},
+		"raw/ArmourTypes.json.gz": {
+			"sha256": "0f7e0f11eab09ebd91d1533f8396c20e920bdde0166b87c93a700db700c54f8e"
+		},
+		"raw/ArmourTypes.t-93c168b9.msgpack.br": {
+			"records": 1284,
+			"sha256": "f4f30c24823ede5e4d69179b577d4e16aac47b5358840daf211fcc0f0d548c32"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/DruidBaseIllustration.png": {
+			"sha256": "f5886a039fbb449682c3d9c3ce80ec6ea916a744bab958c33939557292b0d4ae"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/DuelistBaseIllustration.png": {
+			"sha256": "a0435626e8ad705db249aef2bcf439f52ec2f836013a8c62dced0f6efd78ab96"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/HuntressBaseIllustration.png": {
+			"sha256": "69bc57ab2b6aacfadd54936016483551ac3980a0b1d7b2680dc66a90e3d523e3"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/MarauderBaseIllustration.png": {
+			"sha256": "d56406133a03721a07c15e8b6147d64d46d9d6c520a7acbfdd6499fb75ac0aad"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/MercenaryBaseIllustration.png": {
+			"sha256": "ce48f51be7c416f3acd6a23463da4d3effe5e2144ff66b882ca77f866c04db4e"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/MonkBaseIllustration.png": {
+			"sha256": "2cc62df97668ec36cf177ade72a89b288d571fe7346066303ecc6da49a7b0486"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/RangerBaseIllustration.png": {
+			"sha256": "8ea44627a02901c9ee8967200dc41ea3b15bb941d73db85bb866d19118094855"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/ShadowBaseIllustration.png": {
+			"sha256": "fc46670dbf58304929d7a195bb4dc2ac710c0972df8091ef2036610c83f3818e"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/SorceressBaseIllustration.png": {
+			"sha256": "1bf11ef2fb25486e9cc59da8bacd86adb5e8b0fabe067e8596f395e2993c3f38"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/TemplarBaseIllustration.png": {
+			"sha256": "d56406133a03721a07c15e8b6147d64d46d9d6c520a7acbfdd6499fb75ac0aad"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/WarriorBaseIllustration.png": {
+			"sha256": "3e61ad9107f0f6bbd2744d8959d841daabae9e5eb64dc8a5fcd859b03f5067b7"
+		},
+		"raw/Art/2DArt/BaseClassIllustrations/WitchBaseIllustration.png": {
+			"sha256": "70d05cf27ca855a6d1c54263baa084504ace9313beb1c61e852a0203219f8757"
+		},
+		"raw/Ascendancy.json.gz": {
+			"sha256": "9e7c186271fd1e158d5b92bed87113d6d9a7332d939033df3828c5b22b8ce7c7"
+		},
+		"raw/AscendancyPassiveSkillOverrides.json.gz": {
+			"sha256": "2055817bc710de660ac487a844651c5140a580397cb7df2b0a7309e1dc3cb728"
+		},
+		"raw/AtlasNode.json.gz": {
+			"sha256": "812c550f7595c4c949d2255217a343864bdd878b09d124235d7db07758620bc7"
+		},
+		"raw/AtlasNodeDefinition.json.gz": {
+			"sha256": "812c550f7595c4c949d2255217a343864bdd878b09d124235d7db07758620bc7"
+		},
+		"raw/AttributeRequirements.json.gz": {
+			"sha256": "56a69f4200d016d5b569d31bc872fd2da7fdb5a02b999634fa13dca2d9b3c74b"
+		},
+		"raw/AttributeRequirements.t-2f564ddc.msgpack.br": {
+			"records": 1788,
+			"sha256": "4f13f91a7202e4f386b67203b8d1ca496399e7cf99cf624555d2d1d96634d523"
+		},
+		"raw/BaseItemTypes.json.gz": {
+			"sha256": "f03415fd80457877f1c5cb4caf402501b27c7542dc5ee0daeb45768caf2d73c7"
+		},
+		"raw/BaseItemTypes.t-ced6f422.msgpack.br": {
+			"records": 5921,
+			"sha256": "c30c1fb8b7a8ed6e8785c9a17062a5042f2e91fce9210906741c2b22afe0544b"
+		},
+		"raw/BlightCraftingItems.json.gz": {
+			"sha256": "d30ff0bf95c3352def47d9cd34b7a265b475806588c3f8e4f39d9a3eb079fc11"
+		},
+		"raw/BlightCraftingRecipes.json.gz": {
+			"sha256": "fdaf876d0fea6dc48368bd3062aced33c3986562f47b5c541a82a3c17adf1181"
+		},
+		"raw/BlightCraftingResults.json.gz": {
+			"sha256": "725b9f4018b4c17a445bc27919d264bce4368346c5d0e088fab0b9e3563727ae"
+		},
+		"raw/BuffDefinitions.json.gz": {
+			"sha256": "841a3f9bf3d29302910ed7bad891b7d86004280e87e47ee42ed982b6ad99be83"
+		},
+		"raw/BuffDefinitions.t-4ca59f55.msgpack.br": {
+			"records": 3665,
+			"sha256": "d3ea11083d7678fe55b28af8f8c8b765fd444775a98c3d9ca59325ad17220a09"
+		},
+		"raw/BuffTemplates.json.gz": {
+			"sha256": "34fe6c470c48f12faf4bda2ff6c8abd6b060ab218e7cd1cd2ae00687f7f9075f"
+		},
+		"raw/BuildPlannerInventories.json.gz": {
+			"sha256": "b3002c582ae2253b07ec78ef8ebd8ffe119ccdfcf4a5451f8163a1b3f45f2a2a"
+		},
+		"raw/CharacterMeleeSkills.json.gz": {
+			"sha256": "0bbe6b1636072c70d8c5a202dcce39b29609764676cc4a01d4252379a5fa9236"
+		},
+		"raw/CharacterMeleeSkills.t-38c4d716.msgpack.br": {
+			"records": 44,
+			"sha256": "cc38330e4ebb84aa1eae2d828312abfb3d2d8345f13d0ee1067c9f6d3c6c5c46"
+		},
+		"raw/Characters.json.gz": {
+			"sha256": "d7184055be995bcf4c76fb3cc8516e0878e7bc689231eb1803bc27561b71acef"
+		},
+		"raw/ClassPassiveSkillOverrides.json.gz": {
+			"sha256": "a7e00810e1a73359c5996aeb1c4450bd29297bea7bc4ecfac6c12a0277c6c3e0"
+		},
+		"raw/ClientStrings.json.gz": {
+			"sha256": "169bef566746185ad71bf9bafa017eff965a142c93ac15c34c6c6fad5949df97"
+		},
+		"raw/ClientStrings.t-23a755da.msgpack.br": {
+			"records": 9932,
+			"sha256": "2246ff16c279849a547fe40fefba1172b3c9cead95252322441dcc057a7f65be"
+		},
+		"raw/ComponentCharges.json.gz": {
+			"sha256": "6d7731675dfc5650984f891675e10d57e810bb232f612fc711005270ac65db4e"
+		},
+		"raw/ComponentCharges.t-b8084b8d.msgpack.br": {
+			"records": 32,
+			"sha256": "5c3f3ef08e695e3ad622424049517a3be8b2a328ecdc9fe6f2c4e4f6257e5899"
+		},
+		"raw/CostTypes.json.gz": {
+			"sha256": "c387c6de6bbcd090e212d1dd888210ae789f4eecf0c9fb374c28689c7eaaebb2"
+		},
+		"raw/CostTypes.t-bbb3356f.msgpack.br": {
+			"records": 18,
+			"sha256": "6d3169db3a7b661aa46640a0e49b1d93de676bb0fc570d3f1d702b75eca48b64"
+		},
+		"raw/CraftingBenchOptions.json.gz": {
+			"sha256": "1d9a99b82504fd2db9a75e634b5438156898e55523a08a20802fe0119d0a6a0c"
+		},
+		"raw/CraftingItemClassCategories.json.gz": {
+			"sha256": "7b2e82ee6df4bc08bcced7a5e0ba5b618d91613c5fe00456ffd357978495ce16"
+		},
+		"raw/CurrencyExchange.json.gz": {
+			"sha256": "fdc1b83918f6088d11327def5bb8be80138e9c56ae5a880e25337c9a152c3fcc"
+		},
+		"raw/DefaultMonsterStats.json.gz": {
+			"sha256": "43cf2ec4c31f089a7706e7df2ea25004ee1148e1f893a61e91e9258c6aa6e6e4"
+		},
+		"raw/EffectivenessCostConstants.json.gz": {
+			"sha256": "c78ac74ac807eb8902b8aaac234365dad16ce5aa86a80d957a90e6117d464e88"
+		},
+		"raw/EffectivenessCostConstants.t-08f80fb5.msgpack.br": {
+			"records": 3,
+			"sha256": "23029017efbfb0902c59c8c3d8298c330a07ce27b7eb6efb120354bc0e87b81e"
+		},
+		"raw/EndgameMaps.json.gz": {
+			"sha256": "2cf9be8ac255dc3292271ed2364bffde4cc9189076ab66e8c97676ad4ce1c5d8"
+		},
+		"raw/EndgameMaps.t-38b3ad2c.msgpack.br": {
+			"records": 238,
+			"sha256": "7dbe3a551a78cf65d3b3b85591f046920cb6658cd050969ca84ea1a15844685a"
+		},
+		"raw/EssenceMods.json.gz": {
+			"sha256": "47f1d9f5d352d346dca25724dcca79c0f072cd6f13aa9af1edb169b517e587ba"
+		},
+		"raw/EssenceTargetItemCategories.json.gz": {
+			"sha256": "9ca73229d9ad6c6f04b4f4949dbd9872cd7cda722baf68afddb45f9e560e0e0b"
+		},
+		"raw/Essences.json.gz": {
+			"sha256": "f4dfca906d6eadb8bd3fdcdb6e5de210421140362bea9172119be4e66bd88073"
+		},
+		"raw/Expedition2VerisiumCrafts.json.gz": {
+			"sha256": "3f842dce43d6e56e8402925ae11fa2761412641a31b538986f040e24b2aaa055"
+		},
+		"raw/Flasks.json.gz": {
+			"sha256": "76c6929e23aa740275b49fbe24081a3a926b44945155dc571408d72b026646f1"
+		},
+		"raw/Flasks.t-ab992a77.msgpack.br": {
+			"records": 32,
+			"sha256": "4e90af3d2b23a2c06c4339ba4a7a305c3980a3868fae93d0fc5f4d95f8a63492"
+		},
+		"raw/FlatPhysicalDamageValues.json.gz": {
+			"sha256": "1f708b3b2852db4d0f9c57e1d1083610607ec695b3ba5f24175c195e053079f3"
+		},
+		"raw/FlavourText.json.gz": {
+			"sha256": "fcf31b99df9029193d611b2ac65312aa75949210c5fcdc836dd64e9458d19915"
+		},
+		"raw/FlavourText.t-23a755da.msgpack.br": {
+			"records": 3682,
+			"sha256": "11a1502bdc646cde3d09cf37e9e1798fade374a0a1d90e587f6e626d13d47ab3"
+		},
+		"raw/GameConstants.json.gz": {
+			"sha256": "cbd694ac70f491fab68d1a470bb0ae35b62fd2a7e11adf694849ce711040f815"
+		},
+		"raw/GameConstants.t-1e295f6e.msgpack.br": {
+			"records": 257,
+			"sha256": "48b1833c275200f644d93e7aee2a71afd505c8f4ec3c3c5bb93bfa512ef1e3c4"
+		},
+		"raw/GemEffects.json.gz": {
+			"sha256": "1409d5eb13c31fe82e92c2f58000319694fd947d90a2d31bcf2a2299188783d3"
+		},
+		"raw/GemEffects.t-4727ce11.msgpack.br": {
+			"records": 1494,
+			"sha256": "d5a6dfb52615d55e2a8c64c70b25caf4f6da8d5c6ee37339088a40998a3fcc5e"
+		},
+		"raw/GemTags.json.gz": {
+			"sha256": "dc0a906a44f5533213e9db13580b19568f440a39bbd6b34304f62e3f5f237f32"
+		},
+		"raw/GemTags.t-bcf7eef7.msgpack.br": {
+			"records": 72,
+			"sha256": "93091825fa3ba16dd3aa8391ded81092998dce707dc9f965cf80723c9f0fd9d7"
+		},
+		"raw/GoldRespecPrices.json.gz": {
+			"sha256": "255b0f660eb8db89b352106101161cd50cc0f430eb89f4584018e6ba41d33142"
+		},
+		"raw/GrantedEffectLabels.json.gz": {
+			"sha256": "b35e51c1ab8b4b1fffacdf719e7672c29f9e809493f49b23844aece61645d901"
+		},
+		"raw/GrantedEffectLabels.t-23a755da.msgpack.br": {
+			"records": 249,
+			"sha256": "d14b562450a79e34554bbf56e97b733d6b78f674051a23dbeed3a06801ce96e5"
+		},
+		"raw/GrantedEffectQualityStats.json.gz": {
+			"sha256": "7e8962fcb2545008bf4de0c7302e08326842d62d7e4a2e42bd7b4491713c166c"
+		},
+		"raw/GrantedEffectQualityStats.t-0de162d3.msgpack.br": {
+			"records": 607,
+			"sha256": "23bdb18033e68c335ceeeea96b4c053b242038a7583a791d21c63d32984b875a"
+		},
+		"raw/GrantedEffectStatSets.json.gz": {
+			"sha256": "c304ad09cf2a6432d132c23da1653dda893775cb4383b91fe4db47565f50df9b"
+		},
+		"raw/GrantedEffectStatSets.t-275a99f7.msgpack.br": {
+			"records": 9970,
+			"sha256": "99f798a66af2848607c04c7920957418f7884569b2f7d68907fb682aad7c23db"
+		},
+		"raw/GrantedEffectStatSetsPerLevel.json.gz": {
+			"sha256": "2249598487ed19a394dc102093e0412b7d05ea88be5c245a81ae76da254b5bd6"
+		},
+		"raw/GrantedEffectStatSetsPerLevel.t-95f3a486.msgpack.br": {
+			"records": 60229,
+			"sha256": "6d7b79966c11fd651ee332025a33ccbb68a60b32aef1aaa1c3e40d55e5805b6c"
+		},
+		"raw/GrantedEffects.json.gz": {
+			"sha256": "50ee6b7323a884500bb14a2b41e9d80ce35e97ed382b2ff1ab2544d0e3cff09b"
+		},
+		"raw/GrantedEffects.t-ac910686.msgpack.br": {
+			"records": 9963,
+			"sha256": "6b9e8996860d253f479178a80375cb4249a2677dc78867644099c9cd398dc740"
+		},
+		"raw/GrantedEffectsPerLevel.json.gz": {
+			"sha256": "fde256738fabd55d619a8c2421c406a675d0d5735372ef5add773963e8fa97d9"
+		},
+		"raw/GrantedEffectsPerLevel.t-d9f2816a.msgpack.br": {
+			"records": 50012,
+			"sha256": "d0eefb8cce62e98c4e9943eb4235efcdebac9f8a8a086cf2bf46440980c30a19"
+		},
+		"raw/Inventories.json.gz": {
+			"sha256": "3dcef403deda424ea94d6d6a5d46851c115a31c44b431f5319c8a55779c08522"
+		},
+		"raw/ItemClassCategories.json.gz": {
+			"sha256": "99a931699f160f401d32aa6442cdbb974944c346a5589418a97300312e4322ed"
+		},
+		"raw/ItemClassCategories.t-23a755da.msgpack.br": {
+			"records": 78,
+			"sha256": "5ca01225ffa5479a17f3bb5d0a6b81667b839e476e81b549bb9466bf55cb80f8"
+		},
+		"raw/ItemClasses.json.gz": {
+			"sha256": "35a30e90f46cf27377f5e2bb2dd2ecceec957efb23e08fd7e1c2d8affe3b8267"
+		},
+		"raw/ItemClasses.t-ab6cc64a.msgpack.br": {
+			"records": 124,
+			"sha256": "4d2dfb1427c718ff2031715f5296e91138c495caaef7994ee83198d1c3a6ad13"
+		},
+		"raw/ItemExperiencePerLevel.json.gz": {
+			"sha256": "f3f790de355211d5b9dbe4a74f6e9012447434f7424bcf4fd7f2d1d2acd07fe7"
+		},
+		"raw/ItemExperiencePerLevel.t-fed689d2.msgpack.br": {
+			"records": 375,
+			"sha256": "ec5a7b162133c55fc211ee26f12d6c883b6041a5d538dddb816ff60a774faad8"
+		},
+		"raw/ItemExperienceTypes.json.gz": {
+			"sha256": "beca7fd331fa19fb3bfd011467e5ae99452145cf99a0a5f34f49ef8b1a361cf7"
+		},
+		"raw/ItemExperienceTypes.t-5d22b60c.msgpack.br": {
+			"records": 48,
+			"sha256": "3ea33d5daca2b68bc4cef35fec9c70af9e646288c411501934c2dced815307aa"
+		},
+		"raw/ItemInherentSkills.json.gz": {
+			"sha256": "a6d85d320429b136d6aa483cb4108f83a6cedc6bc8e96dfd7ae6f8cbc5b104c7"
+		},
+		"raw/ItemInherentSkills.t-b041ca53.msgpack.br": {
+			"records": 58,
+			"sha256": "d6ab3a17a77fc64c277e1747b8f4bd393f54488af493001a44e781f86b130f69"
+		},
+		"raw/ItemSpirit.json.gz": {
+			"sha256": "9df23d8717f44dc2c8340ca7581121caa6d384df290d36386bb358695af71dc8"
+		},
+		"raw/ItemSpirit.t-db8377e3.msgpack.br": {
+			"records": 16,
+			"sha256": "2bec982a2d4a7f95c12374346c769bc7a90e97243be83d071ffd5e71e86c2c0c"
+		},
+		"raw/ItemVisualIdentity.json.gz": {
+			"sha256": "3989816001cca5c527277c3e7cc0b4b2e0a95aa638d673fe40d71cb7bf124797"
+		},
+		"raw/KeywordPopupItemReference.json.gz": {
+			"sha256": "309042db5c74b36ba736000140eba841b735186c4e322c0ee2cc78726ef5606b"
+		},
+		"raw/LiquidEmotionOutcomes.json.gz": {
+			"sha256": "d7599699d826806c84184526f9c681bdcae15fc750393779d6bfb13ecf10b5e8"
+		},
+		"raw/MinionGemLevelScaling.json.gz": {
+			"sha256": "5bc144712e6ce0bfa1865371fc5c7755cccc95f59d8c0de249217f7527c63574"
+		},
+		"raw/ModFamily.json.gz": {
+			"sha256": "da99200f64e9ee2f81b86c75e9cda683ef4c4b0c437f3545749ba418de73dcda"
+		},
+		"raw/ModGrantedSkills.json.gz": {
+			"sha256": "4a5ebffd6f9bad07a96e625e5325a0df760f86a2b71336a1b4d3f5b7a746187a"
+		},
+		"raw/ModType.json.gz": {
+			"sha256": "ab1182719b8649c995c5b19fb28a6d181b67845eb71662a7d7c13c0a0ce714f6"
+		},
+		"raw/Mods.json.gz": {
+			"sha256": "d0c704484851c4308b16d19c7a93ff66c357d6079b513a6046b2f02f93e60ab3"
+		},
+		"raw/Mods.t-17c971a7.msgpack.br": {
+			"records": 18697,
+			"sha256": "71ae528216676202888c84d3fc2d0263869f6859c8f6135802ad483afe00c829"
+		},
+		"raw/MonsterCategories.json.gz": {
+			"sha256": "cfb1306a27b2b40d74e8a2aa5d789cc79d6f4f462c1d0b2e7992305978548c6b"
+		},
+		"raw/MonsterCategories.t-2d439c57.msgpack.br": {
+			"records": 6,
+			"sha256": "27226eb6a2ebb2af706ed15c6267678ab5f799aa22773927c6da08d53e8f9742"
+		},
+		"raw/MonsterMapBossDifficulty.json.gz": {
+			"sha256": "c60a84b78117b63a67ef50b87692e5706dec66992674a0b25e18ab104824ed96"
+		},
+		"raw/MonsterMapDifficulty.json.gz": {
+			"sha256": "09b5b4a8c71f350630fdfc522176075ac92d37dd4102e1e591a316fc05ade070"
+		},
+		"raw/MonsterPackEntries.json.gz": {
+			"sha256": "00af98b3485e4865b14366777b9f7acc9fe1f517026213766b4d4032e9c4554e"
+		},
+		"raw/MonsterPackEntries.t-5e2caa41.msgpack.br": {
+			"records": 2604,
+			"sha256": "e2d84fb4b52884046aa186cc183e7df1e028d4e309b7847b558247226c77bd5f"
+		},
+		"raw/MonsterPacks.json.gz": {
+			"sha256": "f9711705d4b7bfef15d1725e1ecbd27d653b380b70a0ec0bb11e8fa39ee9b73a"
+		},
+		"raw/MonsterPacks.t-579f5e16.msgpack.br": {
+			"records": 1461,
+			"sha256": "4c17375ba6c9a4c3a907ec23c761335e0611b7feb26b8579a31c7424e6787056"
+		},
+		"raw/MonsterResistances.json.gz": {
+			"sha256": "2e53dcfe0e9640148baa6103bae65ef59061b85ff9a08f831edbd07ffc20c8fc"
+		},
+		"raw/MonsterResistances.t-5cee3b69.msgpack.br": {
+			"records": 24,
+			"sha256": "678b21a152df96964597b9ac67a5f90dd31a8a32f23b458b7167ed944a444fc7"
+		},
+		"raw/MonsterTypes.json.gz": {
+			"sha256": "f0b6e72745930276fb7d1b7db07bc1e612e0278c75843b701ec9f83dfdcb2f02"
+		},
+		"raw/MonsterTypes.t-7f940fae.msgpack.br": {
+			"records": 1875,
+			"sha256": "e2131d75a31df5d5ac8dd98a8a041c19053350d7095e414eb67d119b107fd47c"
+		},
+		"raw/MonsterVarieties.json.gz": {
+			"sha256": "225742724b3c4dcf8cb0fc90cbfb073f35fd785b79c98f4da226040f11076395"
+		},
+		"raw/MonsterVarieties.t-67a90fd9.msgpack.br": {
+			"records": 3454,
+			"sha256": "e50f72a2c6241134afc7cb7c60fc183c4a7eb25819bb7f64afb820a997d2126e"
+		},
+		"raw/Origin.json.gz": {
+			"sha256": "3cf0dc0511857b40e52e7a65863a6e613c8c0e9c0cd667472512ecc99f9c72b8"
+		},
+		"raw/PantheonPanelLayout.json.gz": {
+			"sha256": "925a3b3aa449b3724ad92b78c1341ed56923bbcce153d06577edd424a002e42e"
+		},
+		"raw/PassiveJewelArt.json.gz": {
+			"sha256": "314f7b592dd074876095be6d22349820aa290ee3c12a527c15b9630ec2736591"
+		},
+		"raw/PassiveJewelSlots.json.gz": {
+			"sha256": "80948bd1535e20e38b0d7a0f097596356c7e3063ec30958effa80455228ac558"
+		},
+		"raw/PassiveJewelUniqueArt.json.gz": {
+			"sha256": "9eb0d3ea2a00fd464c13d7c849576d45054522a7d2d7aeac5c7e0da5459cb45b"
+		},
+		"raw/PassiveOverrideLimits.json.gz": {
+			"sha256": "a450e0198e4d6b7feb1eecb41e8d3993589477878a3bd195079033f0a23560f5"
+		},
+		"raw/PassiveSkillMasteryGroups.json.gz": {
+			"sha256": "be63ac75234767ab51ca0c78b818971a60a12794e5c55a8ea22d956b6912a50a"
+		},
+		"raw/PassiveSkillOverrideTypes.json.gz": {
+			"sha256": "1b2bc9984363500fd67e8fe900112f79f2b20b0a6ea9eaf6d0979a834a71d009"
+		},
+		"raw/PassiveSkillOverrides.json.gz": {
+			"sha256": "812c550f7595c4c949d2255217a343864bdd878b09d124235d7db07758620bc7"
+		},
+		"raw/PassiveSkillTreeConnectionArt.json.gz": {
+			"sha256": "0ea43bae45c9a8a6275cca722aa74cdfd281fca91a5fe380450c22f50c3e7cae"
+		},
+		"raw/PassiveSkillTreeMasteryArt.json.gz": {
+			"sha256": "edaa30f48e4ceec8d69f3fccdb89d544d714c22b4b2943366d2d85d9d3bdea14"
+		},
+		"raw/PassiveSkillTreeNodeFrameArt.json.gz": {
+			"sha256": "5fab8172849e82f8b7ab7486edd3fdb2cddc68161f7402939e6dca67fecf7265"
+		},
+		"raw/PassiveSkillTreeUIArt.json.gz": {
+			"sha256": "dbc93e2bd5a485fcbee928c3f69b0c2b8eeaac04d015454da11459439d0e1986"
+		},
+		"raw/PassiveSkillTrees.json.gz": {
+			"sha256": "bb4dd83a86cbbb63e8dd63be663b6fd406973e7bd7e3a84bd8d04796401d12cf"
+		},
+		"raw/PassiveSkills.json.gz": {
+			"sha256": "25ad65f4552f91e7920c137ef17241f06bd78bbd7f1fbb0dd19d845a1b099006"
+		},
+		"raw/PassiveTreeExpansionJewelSizes.json.gz": {
+			"sha256": "73f00c1ca4c86c9f65ce94b0f4abcf8ab96916f1035be9a16259f9bf12ebfe4e"
+		},
+		"raw/PassiveTreeExpansionJewels.json.gz": {
+			"sha256": "812c550f7595c4c949d2255217a343864bdd878b09d124235d7db07758620bc7"
+		},
+		"raw/PassiveTreeExpansionSkills.json.gz": {
+			"sha256": "812c550f7595c4c949d2255217a343864bdd878b09d124235d7db07758620bc7"
+		},
+		"raw/PassiveTreeExpansionSpecialSkills.json.gz": {
+			"sha256": "812c550f7595c4c949d2255217a343864bdd878b09d124235d7db07758620bc7"
+		},
+		"raw/PlayerMinionIntrinsicStats.json.gz": {
+			"sha256": "5d56bf384ce99255073856ba349b5f54972c51b7a2a61a56206b6f6b14ed2e8c"
+		},
+		"raw/PlayerMinionIntrinsicStats.t-147db2c7.msgpack.br": {
+			"records": 5,
+			"sha256": "4ac8bb5d7afb6acf4ee5c793a21d0f5cafa538d8e79fcd9d826d0804f481da99"
+		},
+		"raw/Quest.json.gz": {
+			"sha256": "0984e5f8ee195757a4f1d1294a9f5a99eb41c9037ad73a26792ad9b9dab3f2f4"
+		},
+		"raw/QuestFlags.json.gz": {
+			"sha256": "cda4c997d1cd78232b3a046a65be1863116eb5ebee06e03b6687034c779e75c4"
+		},
+		"raw/QuestStaticRewards.json.gz": {
+			"sha256": "ad699ed724393422c7ffe2685368987c714c94a281ca48280d9c98fdb5e493a7"
+		},
+		"raw/QuestStaticRewards.t-ae90c46b.msgpack.br": {
+			"records": 123,
+			"sha256": "93df4f2cf8de811de860740dca078074dfe26404954e81c814b42a9a00a5a96c"
+		},
+		"raw/ShieldTypes.json.gz": {
+			"sha256": "d24e004dd13411d8ba7bed7f0011cb499c623931a418a6177bff571eea527b7f"
+		},
+		"raw/ShieldTypes.t-d117d11c.msgpack.br": {
+			"records": 203,
+			"sha256": "8e3ca1298a78cf8a2346e18252228edd86e72df8805989db978a2629aba27982"
+		},
+		"raw/SkillGemSupports.json.gz": {
+			"sha256": "3b63bb63aff65c3b261344b29c732e2c11a79203d815768d0cfb1ea50334db76"
+		},
+		"raw/SkillGemSupports.t-ad2069f0.msgpack.br": {
+			"records": 579,
+			"sha256": "948d245000232f6c3db9e236c89cb8efd16231cc4902954cb88c47d0c768ba31"
+		},
+		"raw/SkillGems.json.gz": {
+			"sha256": "ae68bbc69bcccc5f46321d5cd9b294b283f4e8b74019160bab9799e0ebe8c3d5"
+		},
+		"raw/SkillGems.t-8c95aad4.msgpack.br": {
+			"records": 1492,
+			"sha256": "6759992f99b09eb3f63fb015e37f62bfda309afff5ffa72c5f55b33e47f8c746"
+		},
+		"raw/SkillTotemVariations.json.gz": {
+			"sha256": "589fd1481f6dafa5ecbdbf25d5c5ff8eb0d9976f3eda6603830ae082608686dd"
+		},
+		"raw/SoulCoreLimits.json.gz": {
+			"sha256": "979082482ba9a9d48d8a69618f341165ff19ad63a17a6aaef79125ab3d57ca4f"
+		},
+		"raw/SoulCoreLimits.t-82535505.msgpack.br": {
+			"records": 4,
+			"sha256": "0f0bc1f8dc84bfa67d1ef559501a967c0a32a25e4c6e8a82c701e35669c59980"
+		},
+		"raw/SoulCoreStatCategories.json.gz": {
+			"sha256": "40252b4e79157d6fbfdc800f360e0b2f56d756c199011991d5def1576e09004e"
+		},
+		"raw/SoulCoreStatCategories.t-bd174f60.msgpack.br": {
+			"records": 37,
+			"sha256": "39bed4c93a513257ffc4577a62165c2a21c90ad54bcf02b1c30971d1fcf627f1"
+		},
+		"raw/SoulCoreStats.json.gz": {
+			"sha256": "b9d47a8c6e407d52d4365f47336aa31cd9c54b001bd63f7c31522b49213b3275"
+		},
+		"raw/SoulCoreStats.t-65ff1914.msgpack.br": {
+			"records": 539,
+			"sha256": "cfbe08f4539e5fd24fb2cd06abad1ca7b81a9498fba7cd59e690d5d0fa0d249a"
+		},
+		"raw/SoulCoreTypes.json.gz": {
+			"sha256": "41d47702760b067f6d835367e6ad2e01ec031afc9b53f9615c7677dc51debb90"
+		},
+		"raw/SoulCoreTypes.t-8adc998b.msgpack.br": {
+			"records": 5,
+			"sha256": "37f5372f3fa9045570ccd8181f96a3dec578e24da9ddf859498e68f36b6cc928"
+		},
+		"raw/SoulCores.json.gz": {
+			"sha256": "c26e4d5b96e0a9d93e8f76602136b12942b9541e22415b8bebf0aa108c36cbc3"
+		},
+		"raw/SoulCores.t-4c6ecd89.msgpack.br": {
+			"records": 318,
+			"sha256": "85baee8ae1ca65683016c334fc046e88383745d50f920e3d50103759da39db30"
+		},
+		"raw/SpectreOverrides.json.gz": {
+			"sha256": "cd030e537aa9b7862cb2b76b200e3deff5bc26fe78b5fb1bee79ba8ba24991d1"
+		},
+		"raw/Stats.json.gz": {
+			"sha256": "d03ebc1eaba56450b30d614b74655c3377bb3c2335b287d68852cb4538aea4ba"
+		},
+		"raw/Stats.t-89e71a74.msgpack.br": {
+			"records": 30149,
+			"sha256": "ea1e45ecc0ecd58ba57825db42679812b0d7abbdd81a0251274c1f7fa25d6efa"
+		},
+		"raw/SupportGemFamily.json.gz": {
+			"sha256": "ef5c401a19e2031f8ae75c31da3b2a38d888ef8782f189dcb8dad681b3d839dd"
+		},
+		"raw/SupportGemFamily.t-23a755da.msgpack.br": {
+			"records": 451,
+			"sha256": "b8148143bf2e768c3e9b3e968bf4fc852bb75d8e3890b7b8b06df06897c77c12"
+		},
+		"raw/SupportGems.json.gz": {
+			"sha256": "b647b04c47e3e9dd6f0be5fd5435992e1e49a88e25071b38a47af9e6c15fa48a"
+		},
+		"raw/SupportGems.t-56c4825c.msgpack.br": {
+			"records": 734,
+			"sha256": "be9b1232d3bf0437c1c5fe1b3a0188ded901111cca7de672491ffa96a165595a"
+		},
+		"raw/Tags.json.gz": {
+			"sha256": "1d0a4c9f58c51499c5270ab03c5474cc9cc96e0aca8aba3beae3e8d61c91008d"
+		},
+		"raw/Tags.t-5d22b60c.msgpack.br": {
+			"records": 1364,
+			"sha256": "8b314589dca2aa6a3a66d9d8eed047cc0fd3afc5242918579f2bde68d9892e49"
+		},
+		"raw/UniqueGoldPrices.json.gz": {
+			"sha256": "a3023f78874f7a35aaf129e546ccb0785bbf2214c7b033b953fe4b1673fbbab9"
+		},
+		"raw/UniqueOrigins.json.gz": {
+			"sha256": "a114320c5134ac9f22cca8317c46c99b321a72615d3378ea48c9c05844ec3f16"
+		},
+		"raw/UniqueStashLayout.json.gz": {
+			"sha256": "3ebd9346543d6a070ae1b2177ab2c8137243de95370cabd7b66e1ca16fd4aac9"
+		},
+		"raw/UniqueStashTypes.json.gz": {
+			"sha256": "3a10abddf190a577a14c2767e10269ee0f83a5982157099a64e2c2cbbad8b269"
+		},
+		"raw/UtilityFlaskBuffs.json.gz": {
+			"sha256": "dc3445da6397e52526dd63be68b853e7937ca96d6203b2d7b8bf8a7e528e102d"
+		},
+		"raw/UtilityFlaskBuffs.t-6aa96fd9.msgpack.br": {
+			"records": 13,
+			"sha256": "a4adc93bef69b206d12359f285918480ae710cac37179c464c3dfe1b3eae0a3a"
+		},
+		"raw/VirtualStatContextFlags.json.gz": {
+			"sha256": "1e9d87f9155c0a908aa43deae0c8b2f662688d0054a2d357283071bee057e029"
+		},
+		"raw/WeaponTypes.json.gz": {
+			"sha256": "5248b093cd9d92f41d109a16d405409c7925470b7a61878554de538f7c2052bb"
+		},
+		"raw/WeaponTypes.t-71e3d5f1.msgpack.br": {
+			"records": 456,
+			"sha256": "706bf5592b7f2e238606415fc1d7b2350a917f5b8836fcd652e3aadf9e9e9b4e"
+		},
+		"raw/WieldableClasses.json.gz": {
+			"sha256": "cb35e7e55ea498e115b1a9af3e7772a3c52dd5bef8939adf7e4164f49d47eadb"
+		},
+		"raw/WieldableClasses.t-e475b301.msgpack.br": {
+			"records": 31,
+			"sha256": "cfcf98fe26fc16be8379da95756d8da8655ecc19a36d26e6f428c0b9a2aba9a9"
+		},
+		"raw/Words.json.gz": {
+			"sha256": "b6b02fdbca39f94c163961fabd36aed1508544135101bb18f7d63da5cd433596"
+		},
+		"raw/WorldAreas.json.gz": {
+			"sha256": "93d082933f34ca25607fc8b2c633147ad8ed2686cb0e33234646d34c286246e3"
+		},
+		"raw/WorldAreas.t-dd76183e.msgpack.br": {
+			"records": 558,
+			"sha256": "35dbb0d9e5c709d184e13816a6dd7a1324374122fdd34e127718fc1ea7d31d0e"
+		},
+		"schema.min.json": {
+			"sha256": "a4334d8d445648b01f6c9368dfae141521e5f64de2da8b0826a7410d069e763f"
+		},
+		"stat_translations/cn.t-c976d1d7-0ba3ad05.msgpack.br": {
+			"records": 849,
+			"sha256": "5297736f6513b6f5cce8c2f9ebcf84e34327171eb01f532c3023e81691fae891"
+		},
+		"stat_translations/de.t-c976d1d7-82cbe029.msgpack.br": {
+			"records": 849,
+			"sha256": "dd2826ef702657f12d1e472c25e58c3448f0cdd95d6d03c3d3933abe0b553e02"
+		},
+		"stat_translations/en.t-c976d1d7-9d6c699e.msgpack.br": {
+			"records": 849,
+			"sha256": "e83a6f9b3ace0e3e25b417ab8ca127b5484d1bc7447bd394d982821a5174f88d"
+		},
+		"stat_translations/en/passive_skill_stat_descriptions.t-c976d1d7.msgpack.br": {
+			"sha256": "24dc550e1861fb8660690cf71dbc27152916e2995abe8d2df75bcf35a25ecf00"
+		},
+		"stat_translations/en/stat_descriptions.t-c976d1d7.msgpack.br": {
+			"sha256": "b139e89ea8be369c246e7b928af3dd69a534a9a4a0ec18cc367dd666a257ed0d"
+		},
+		"stat_translations/es.t-c976d1d7-f915b42e.msgpack.br": {
+			"records": 849,
+			"sha256": "718bbae63b50baa3c9974cc4797a9fd9909ba58f8369556c12ac7cca82c5bd6c"
+		},
+		"stat_translations/fr.t-c976d1d7-4e5421cd.msgpack.br": {
+			"records": 849,
+			"sha256": "5fc9876f77caa6030f5112edd3ed0bec980e518ca1d69a70920c84b9d8299517"
+		},
+		"stat_translations/jp.t-c976d1d7-88804660.msgpack.br": {
+			"records": 849,
+			"sha256": "9035eb67702f202d7aa0167d71efdc31b379f2c5929f37bae55d44069210fd1d"
+		},
+		"stat_translations/kr.t-c976d1d7-4fcd6d25.msgpack.br": {
+			"records": 849,
+			"sha256": "60a30d132b6303043b5c3349a57b657f567e6c06f5560a46dc8b37f29e85f961"
+		},
+		"stat_translations/po.t-c976d1d7-34e5cced.msgpack.br": {
+			"records": 849,
+			"sha256": "b9be4a829cd2e0f0be6543e207c74b669a4cf2eaf8321efafb39d1ee0040a8d5"
+		},
+		"stat_translations/ru.t-c976d1d7-34425c04.msgpack.br": {
+			"records": 849,
+			"sha256": "59538bbdabae2e6aa775decd52a7200067b8895d85bbaa464b7c4ea0b60a30ec"
+		},
+		"stat_translations/th.t-c976d1d7-98986fc5.msgpack.br": {
+			"records": 849,
+			"sha256": "a1b64702d0169ebfdda7e76ad17ee73cb47611b824e1a7adf52439284aa6c5c9"
+		},
+		"stat_translations/tr.t-c976d1d7-a0538207.msgpack.br": {
+			"records": 849,
+			"sha256": "e50f9f0fc77282835ca2a5a00597ce8b2c4a5de49870db9be50a3ccb773a8e1f"
+		},
+		"stat_translations/tw.t-c976d1d7-1ad58705.msgpack.br": {
+			"records": 849,
+			"sha256": "8ddde53a7268945a6a3acac8eca249301a247e68165893eb2e6d50a7affa11ad"
+		},
+		"tree/assets/ascendancy-background-3.webp": {
+			"sha256": "5d5ff9ffcbe95a9cb59a2f36cde7aa955cd60c95b6674e544ff751441c6a1e30"
+		},
+		"tree/assets/frame-3.png": {
+			"sha256": "450eb382ea63764fa3ae044b9a310b52d9417e79a8bcdb9b0766d5a70bcc9d8c"
+		},
+		"tree/assets/group-background-3.png": {
+			"sha256": "14a3be57cf912a99b728464bcefe57ccf4f6750d0e08c900cf33cd3fc81c8eca"
+		},
+		"tree/assets/jewel-3.png": {
+			"sha256": "0ebc29dbb98154273dad7a4e0fabaf64fb47df5e720e3cf50df587e44604f8f7"
+		},
+		"tree/assets/legion-3.png": {
+			"sha256": "b0bed96c367b9c773dd42e170b943981b20eff8fd4753482b09ca5f7d6553473"
+		},
+		"tree/assets/line-3.png": {
+			"sha256": "da529cd6653499f960010559ea7be31c25c7f3e3b517439963477cdcf475015a"
+		},
+		"tree/assets/mastery-active-effect-3.webp": {
+			"sha256": "4768b49ecbd0b8df82d2af14459de2dd8bb37c2e8abcfd1c589d8856a23ff253"
+		},
+		"tree/assets/skills-3.webp": {
+			"sha256": "0605e372a73dff7f012fda9760a2ba7f2bfe030220990fabf97590d246ee1134"
+		},
+		"tree/data.json.br": {
+			"sha256": "48a35f9c42992fde23ff096ed242239425b567900374c9933e2102496e81759a"
+		},
+		"tree/data.json.gz": {
+			"sha256": "f621062abaef009b7c9e315217de46c4d7490adf7d7ae4240ddecb404c55293b"
+		}
+	},
+	"tables": [
+		"ActiveSkillType",
+		"ActiveSkillWeaponRequirement",
+		"ActiveSkills",
+		"AlternatePassiveAdditions",
+		"AlternatePassiveSkills",
+		"AlternateTreeArt",
+		"AlternateTreeVersions",
+		"ArmourTypes",
+		"Ascendancy",
+		"AscendancyPassiveSkillOverrides",
+		"AtlasNode",
+		"AtlasNodeDefinition",
+		"AttributeRequirements",
+		"BaseItemTypes",
+		"BlightCraftingItems",
+		"BlightCraftingRecipes",
+		"BlightCraftingResults",
+		"BuffDefinitions",
+		"BuffTemplates",
+		"BuildPlannerInventories",
+		"CharacterMeleeSkills",
+		"Characters",
+		"ClassPassiveSkillOverrides",
+		"ClientStrings",
+		"ComponentCharges",
+		"CostTypes",
+		"CraftingBenchOptions",
+		"CraftingItemClassCategories",
+		"CurrencyExchange",
+		"DefaultMonsterStats",
+		"EffectivenessCostConstants",
+		"EndgameMaps",
+		"EssenceMods",
+		"EssenceTargetItemCategories",
+		"Essences",
+		"Expedition2VerisiumCrafts",
+		"Flasks",
+		"FlatPhysicalDamageValues",
+		"FlavourText",
+		"GameConstants",
+		"GemEffects",
+		"GemTags",
+		"GoldRespecPrices",
+		"GrantedEffectLabels",
+		"GrantedEffectQualityStats",
+		"GrantedEffectStatSets",
+		"GrantedEffectStatSetsPerLevel",
+		"GrantedEffects",
+		"GrantedEffectsPerLevel",
+		"Inventories",
+		"ItemClassCategories",
+		"ItemClasses",
+		"ItemExperiencePerLevel",
+		"ItemExperienceTypes",
+		"ItemInherentSkills",
+		"ItemSpirit",
+		"ItemVisualIdentity",
+		"KeywordPopupItemReference",
+		"LiquidEmotionOutcomes",
+		"MinionGemLevelScaling",
+		"ModFamily",
+		"ModGrantedSkills",
+		"ModType",
+		"Mods",
+		"MonsterCategories",
+		"MonsterMapBossDifficulty",
+		"MonsterMapDifficulty",
+		"MonsterPackEntries",
+		"MonsterPacks",
+		"MonsterResistances",
+		"MonsterTypes",
+		"MonsterVarieties",
+		"Origin",
+		"PantheonPanelLayout",
+		"PassiveJewelArt",
+		"PassiveJewelSlots",
+		"PassiveJewelUniqueArt",
+		"PassiveOverrideLimits",
+		"PassiveSkillMasteryGroups",
+		"PassiveSkillOverrideTypes",
+		"PassiveSkillOverrides",
+		"PassiveSkillTreeConnectionArt",
+		"PassiveSkillTreeMasteryArt",
+		"PassiveSkillTreeNodeFrameArt",
+		"PassiveSkillTreeUIArt",
+		"PassiveSkillTrees",
+		"PassiveSkills",
+		"PassiveTreeExpansionJewelSizes",
+		"PassiveTreeExpansionJewels",
+		"PassiveTreeExpansionSkills",
+		"PassiveTreeExpansionSpecialSkills",
+		"PlayerMinionIntrinsicStats",
+		"Quest",
+		"QuestFlags",
+		"QuestStaticRewards",
+		"ShieldTypes",
+		"SkillGemSupports",
+		"SkillGems",
+		"SkillTotemVariations",
+		"SoulCoreLimits",
+		"SoulCoreStatCategories",
+		"SoulCoreStats",
+		"SoulCoreTypes",
+		"SoulCores",
+		"SpectreOverrides",
+		"Stats",
+		"SupportGemFamily",
+		"SupportGems",
+		"Tags",
+		"UniqueGoldPrices",
+		"UniqueOrigins",
+		"UniqueStashLayout",
+		"UniqueStashTypes",
+		"UtilityFlaskBuffs",
+		"VirtualStatContextFlags",
+		"WeaponTypes",
+		"WieldableClasses",
+		"Words",
+		"WorldAreas"
+	],
+	"statTranslations": [
+		"active_skill_gem_stat_descriptions",
+		"advanced_mod_stat_descriptions",
+		"atlas_stat_descriptions",
+		"atlas_variant_stat_descriptions",
+		"character_panel_gamepad_stat_descriptions",
+		"character_panel_stat_descriptions",
+		"chest_stat_descriptions",
+		"endgame_map_stat_descriptions",
+		"expedition_relic_special_stat_descriptions",
+		"expedition_relic_stat_descriptions",
+		"gem_stat_descriptions",
+		"heist_equipment_stat_descriptions",
+		"leaguestone_stat_descriptions",
+		"map_stat_descriptions",
+		"map_temple_room_stat_descriptions",
+		"meta_gem_stat_descriptions",
+		"monster_stat_descriptions",
+		"passive_skill_aura_stat_descriptions",
+		"passive_skill_stat_descriptions",
+		"passive_skill_variant_stat_descriptions",
+		"primordial_altar_stat_descriptions",
+		"sanctum_relic_stat_descriptions",
+		"sentinel_stat_descriptions",
+		"skill_stat_descriptions",
+		"specific_skill_stat_descriptions/abyssal_living_bomb",
+		"specific_skill_stat_descriptions/abyssal_pact",
+		"specific_skill_stat_descriptions/acidic_concoction",
+		"specific_skill_stat_descriptions/add_buff_to_target",
+		"specific_skill_stat_descriptions/alchemists_boon",
+		"specific_skill_stat_descriptions/align_fate",
+		"specific_skill_stat_descriptions/ancestral_cry/statset_0",
+		"specific_skill_stat_descriptions/ancestral_cry/statset_1",
+		"specific_skill_stat_descriptions/ancestral_cry_projectile",
+		"specific_skill_stat_descriptions/ancestral_cry_shockwave",
+		"specific_skill_stat_descriptions/ancestral_warrior_totem",
+		"specific_skill_stat_descriptions/anchor_drop",
+		"specific_skill_stat_descriptions/ancient_gifts",
+		"specific_skill_stat_descriptions/animus_exchange",
+		"specific_skill_stat_descriptions/annihilation",
+		"specific_skill_stat_descriptions/apocalypse",
+		"specific_skill_stat_descriptions/apocalypse_cold",
+		"specific_skill_stat_descriptions/apocalypse_fire",
+		"specific_skill_stat_descriptions/apocalypse_lightning",
+		"specific_skill_stat_descriptions/apply_rimeshield",
+		"specific_skill_stat_descriptions/apply_tangmazu_swarm_aura",
+		"specific_skill_stat_descriptions/arcane_parry",
+		"specific_skill_stat_descriptions/arcane_parry_explosion",
+		"specific_skill_stat_descriptions/archmage",
+		"specific_skill_stat_descriptions/archon_of_chayula_tornado",
+		"specific_skill_stat_descriptions/arctic_howl",
+		"specific_skill_stat_descriptions/arctic_tomb",
+		"specific_skill_stat_descriptions/armour_breaker",
+		"specific_skill_stat_descriptions/armour_explosion",
+		"specific_skill_stat_descriptions/armour_implosion",
+		"specific_skill_stat_descriptions/armour_piercing_rounds",
+		"specific_skill_stat_descriptions/arohongui_blood_moon",
+		"specific_skill_stat_descriptions/artillery_ballista_projectile",
+		"specific_skill_stat_descriptions/assassins_mark",
+		"specific_skill_stat_descriptions/attrition",
+		"specific_skill_stat_descriptions/atziri_herald",
+		"specific_skill_stat_descriptions/azmerian_swarm/statset_0",
+		"specific_skill_stat_descriptions/ball_lightning/statset_0",
+		"specific_skill_stat_descriptions/ball_lightning/statset_1",
+		"specific_skill_stat_descriptions/ball_lightning/statset_2",
+		"specific_skill_stat_descriptions/ballistic_flesh_chunks",
+		"specific_skill_stat_descriptions/barkskin",
+		"specific_skill_stat_descriptions/bastion_of_light",
+		"specific_skill_stat_descriptions/batwing_brume",
+		"specific_skill_stat_descriptions/bear_fury_of_the_mountain",
+		"specific_skill_stat_descriptions/bear_rampage",
+		"specific_skill_stat_descriptions/beetle_swarm",
+		"specific_skill_stat_descriptions/berserk",
+		"specific_skill_stat_descriptions/bind_spectre",
+		"specific_skill_stat_descriptions/bitter_dead/statset_0",
+		"specific_skill_stat_descriptions/bitter_dead/statset_1",
+		"specific_skill_stat_descriptions/bitter_dead/statset_2",
+		"specific_skill_stat_descriptions/bitter_dead/statset_3",
+		"specific_skill_stat_descriptions/black_powder_blitz",
+		"specific_skill_stat_descriptions/blade_conduit",
+		"specific_skill_stat_descriptions/blade_plunge/statset_0",
+		"specific_skill_stat_descriptions/blade_plunge/statset_1",
+		"specific_skill_stat_descriptions/blade_plunge/statset_2",
+		"specific_skill_stat_descriptions/blade_plunge/statset_3",
+		"specific_skill_stat_descriptions/blade_plunge/statset_4",
+		"specific_skill_stat_descriptions/blade_vortex/statset_0",
+		"specific_skill_stat_descriptions/blade_vortex/statset_1",
+		"specific_skill_stat_descriptions/blade_vortex/statset_2",
+		"specific_skill_stat_descriptions/blazing_vortex/statset_0",
+		"specific_skill_stat_descriptions/blazing_vortex/statset_1",
+		"specific_skill_stat_descriptions/bleeding_concoction",
+		"specific_skill_stat_descriptions/blessing_of_lunaris",
+		"specific_skill_stat_descriptions/blight",
+		"specific_skill_stat_descriptions/blood_boil",
+		"specific_skill_stat_descriptions/blood_harvest_reservation",
+		"specific_skill_stat_descriptions/blood_hunt",
+		"specific_skill_stat_descriptions/blood_sacrifice",
+		"specific_skill_stat_descriptions/bloodhounds_mark",
+		"specific_skill_stat_descriptions/bloodhounds_mark_explosion",
+		"specific_skill_stat_descriptions/bloodrage_onuse",
+		"specific_skill_stat_descriptions/bloodstalker",
+		"specific_skill_stat_descriptions/bombadier_destructive_link",
+		"specific_skill_stat_descriptions/bone_blast",
+		"specific_skill_stat_descriptions/bone_cage",
+		"specific_skill_stat_descriptions/bone_offering",
+		"specific_skill_stat_descriptions/boneshatter",
+		"specific_skill_stat_descriptions/bonespear_field/statset_0",
+		"specific_skill_stat_descriptions/bonespear_field/statset_1",
+		"specific_skill_stat_descriptions/bonestorm/statset_0",
+		"specific_skill_stat_descriptions/bonestorm/statset_1",
+		"specific_skill_stat_descriptions/briarpatch",
+		"specific_skill_stat_descriptions/brinerot_conduit_arcing_lightning",
+		"specific_skill_stat_descriptions/brinerot_conduit_living_lightning",
+		"specific_skill_stat_descriptions/brinerot_conduit_living_lightning_zap_attack",
+		"specific_skill_stat_descriptions/brute_warcry",
+		"specific_skill_stat_descriptions/bunkerbuster",
+		"specific_skill_stat_descriptions/burning_runes",
+		"specific_skill_stat_descriptions/byrnabas",
+		"specific_skill_stat_descriptions/byrnabas_tornado",
+		"specific_skill_stat_descriptions/candlemakers_incinerate_player/statset_0",
+		"specific_skill_stat_descriptions/cast_fire_spell_on_hit",
+		"specific_skill_stat_descriptions/cast_lightning_spell_on_hit",
+		"specific_skill_stat_descriptions/channel_shield_charge",
+		"specific_skill_stat_descriptions/channelled_bloodied_blade/statset_0",
+		"specific_skill_stat_descriptions/channelled_bloodied_blade/statset_1",
+		"specific_skill_stat_descriptions/channelled_bloodied_blade/statset_2",
+		"specific_skill_stat_descriptions/channelled_sand_scour/statset_0",
+		"specific_skill_stat_descriptions/channelled_sand_scour/statset_1",
+		"specific_skill_stat_descriptions/channelled_sand_scour/statset_2",
+		"specific_skill_stat_descriptions/channelled_sand_scour/statset_3",
+		"specific_skill_stat_descriptions/chaos_surge",
+		"specific_skill_stat_descriptions/charge_detonator_pulse",
+		"specific_skill_stat_descriptions/charge_regulation",
+		"specific_skill_stat_descriptions/charged_slash/statset_0",
+		"specific_skill_stat_descriptions/charged_slash/statset_1",
+		"specific_skill_stat_descriptions/charged_slash/statset_2",
+		"specific_skill_stat_descriptions/charged_staff",
+		"specific_skill_stat_descriptions/charged_staff_shockwave",
+		"specific_skill_stat_descriptions/chargedflame",
+		"specific_skill_stat_descriptions/chayulas_grasp/statset_0",
+		"specific_skill_stat_descriptions/chayulas_grasp/statset_1",
+		"specific_skill_stat_descriptions/cloak_of_darkness",
+		"specific_skill_stat_descriptions/clone_siege_of_sands_dash",
+		"specific_skill_stat_descriptions/clone_siege_of_time_dash",
+		"specific_skill_stat_descriptions/cloud_of_vipers",
+		"specific_skill_stat_descriptions/cluster_grenade",
+		"specific_skill_stat_descriptions/cluster_trap",
+		"specific_skill_stat_descriptions/cobra_lash",
+		"specific_skill_stat_descriptions/combat_frenzy",
+		"specific_skill_stat_descriptions/comet",
+		"specific_skill_stat_descriptions/concussive_runes",
+		"specific_skill_stat_descriptions/concussive_trap/statset_0",
+		"specific_skill_stat_descriptions/concussive_trap/statset_1",
+		"specific_skill_stat_descriptions/concussive_trap/statset_2",
+		"specific_skill_stat_descriptions/conductive_runes/statset_0",
+		"specific_skill_stat_descriptions/conductive_runes/statset_1",
+		"specific_skill_stat_descriptions/conductivity",
+		"specific_skill_stat_descriptions/consecrate",
+		"specific_skill_stat_descriptions/contagion",
+		"specific_skill_stat_descriptions/contingency_plan",
+		"specific_skill_stat_descriptions/convalescence_active",
+		"specific_skill_stat_descriptions/corpse_beetle_explode",
+		"specific_skill_stat_descriptions/corpse_beetles",
+		"specific_skill_stat_descriptions/corpse_cloud/statset_0",
+		"specific_skill_stat_descriptions/corpse_cloud/statset_1",
+		"specific_skill_stat_descriptions/covenant_of_beidat",
+		"specific_skill_stat_descriptions/covenant_of_ghorr",
+		"specific_skill_stat_descriptions/covenant_of_ktash",
+		"specific_skill_stat_descriptions/crackling_palm/statset_0",
+		"specific_skill_stat_descriptions/crackling_palm/statset_1",
+		"specific_skill_stat_descriptions/create_illusion",
+		"specific_skill_stat_descriptions/create_mirage",
+		"specific_skill_stat_descriptions/create_mirage_deadeye",
+		"specific_skill_stat_descriptions/create_shadow_illusion",
+		"specific_skill_stat_descriptions/create_void_illusion",
+		"specific_skill_stat_descriptions/crushing_earth",
+		"specific_skill_stat_descriptions/crushing_fear/statset_0",
+		"specific_skill_stat_descriptions/crushing_fear/statset_1",
+		"specific_skill_stat_descriptions/cultural_banner_ezomyte",
+		"specific_skill_stat_descriptions/cultural_banner_kalguur",
+		"specific_skill_stat_descriptions/cultural_banner_kalguur_rune/statset_0",
+		"specific_skill_stat_descriptions/cultural_banner_kalguur_rune/statset_1",
+		"specific_skill_stat_descriptions/cultural_banner_karui",
+		"specific_skill_stat_descriptions/cultural_banner_maraketh",
+		"specific_skill_stat_descriptions/cultural_banner_vaal",
+		"specific_skill_stat_descriptions/curtain_call",
+		"specific_skill_stat_descriptions/cyclone/statset_0",
+		"specific_skill_stat_descriptions/cyclone/statset_1",
+		"specific_skill_stat_descriptions/cyclone/statset_2",
+		"specific_skill_stat_descriptions/dancing_mirages",
+		"specific_skill_stat_descriptions/dangerous_resolve",
+		"specific_skill_stat_descriptions/dark_effigy_projectile",
+		"specific_skill_stat_descriptions/dark_tempest/statset_0",
+		"specific_skill_stat_descriptions/dark_tempest/statset_1",
+		"specific_skill_stat_descriptions/dark_tempest/statset_2",
+		"specific_skill_stat_descriptions/dash_parry/statset_0",
+		"specific_skill_stat_descriptions/dash_parry/statset_1",
+		"specific_skill_stat_descriptions/death_blast/statset_0",
+		"specific_skill_stat_descriptions/death_blast/statset_1",
+		"specific_skill_stat_descriptions/death_from_above",
+		"specific_skill_stat_descriptions/death_storm",
+		"specific_skill_stat_descriptions/defiance_banner",
+		"specific_skill_stat_descriptions/demon_form",
+		"specific_skill_stat_descriptions/despair",
+		"specific_skill_stat_descriptions/detonate_dead",
+		"specific_skill_stat_descriptions/detonate_living/statset_0",
+		"specific_skill_stat_descriptions/detonate_living/statset_1",
+		"specific_skill_stat_descriptions/detonating_arrow",
+		"specific_skill_stat_descriptions/discipline",
+		"specific_skill_stat_descriptions/disengage",
+		"specific_skill_stat_descriptions/djinn_bubble",
+		"specific_skill_stat_descriptions/djinn_explosive_teleport",
+		"specific_skill_stat_descriptions/djinn_fire_rune/statset_0",
+		"specific_skill_stat_descriptions/djinn_fire_rune/statset_1",
+		"specific_skill_stat_descriptions/djinn_fire_rune/statset_2",
+		"specific_skill_stat_descriptions/djinn_force_recharge",
+		"specific_skill_stat_descriptions/djinn_ground_burst",
+		"specific_skill_stat_descriptions/djinn_hand_slam",
+		"specific_skill_stat_descriptions/djinn_knife_throw/statset_0",
+		"specific_skill_stat_descriptions/djinn_knife_throw/statset_1",
+		"specific_skill_stat_descriptions/djinn_living_bomb",
+		"specific_skill_stat_descriptions/djinn_mass_fusillade",
+		"specific_skill_stat_descriptions/djinn_meteor/statset_0",
+		"specific_skill_stat_descriptions/djinn_meteor/statset_1",
+		"specific_skill_stat_descriptions/djinn_oasis",
+		"specific_skill_stat_descriptions/djinn_triggered_wave",
+		"specific_skill_stat_descriptions/dominate",
+		"specific_skill_stat_descriptions/doom_blast",
+		"specific_skill_stat_descriptions/dread_banner",
+		"specific_skill_stat_descriptions/duplicity",
+		"specific_skill_stat_descriptions/earthquake/statset_0",
+		"specific_skill_stat_descriptions/earthquake/statset_1",
+		"specific_skill_stat_descriptions/earthrend",
+		"specific_skill_stat_descriptions/earthshatter/statset_0",
+		"specific_skill_stat_descriptions/earthshatter/statset_1",
+		"specific_skill_stat_descriptions/echoing_strikes",
+		"specific_skill_stat_descriptions/electrocuting_arrow",
+		"specific_skill_stat_descriptions/electrocution_trap",
+		"specific_skill_stat_descriptions/elemental_conflux",
+		"specific_skill_stat_descriptions/elemental_expression/statset_0",
+		"specific_skill_stat_descriptions/elemental_expression/statset_1",
+		"specific_skill_stat_descriptions/elemental_expression/statset_2",
+		"specific_skill_stat_descriptions/elemental_expression/statset_3",
+		"specific_skill_stat_descriptions/elemental_siphon",
+		"specific_skill_stat_descriptions/elemental_storm",
+		"specific_skill_stat_descriptions/elemental_sundering/statset_0",
+		"specific_skill_stat_descriptions/elemental_sundering/statset_1",
+		"specific_skill_stat_descriptions/elemental_sundering/statset_2",
+		"specific_skill_stat_descriptions/elemental_sundering/statset_3",
+		"specific_skill_stat_descriptions/elemental_surge",
+		"specific_skill_stat_descriptions/elemental_weakness",
+		"specific_skill_stat_descriptions/ember_fusillade/statset_0",
+		"specific_skill_stat_descriptions/ember_fusillade/statset_1",
+		"specific_skill_stat_descriptions/ember_fusillade/statset_2",
+		"specific_skill_stat_descriptions/emergency_reload",
+		"specific_skill_stat_descriptions/empower_barrage",
+		"specific_skill_stat_descriptions/empowered_medallion",
+		"specific_skill_stat_descriptions/encase_in_jade",
+		"specific_skill_stat_descriptions/enervating_nova",
+		"specific_skill_stat_descriptions/enfeeble",
+		"specific_skill_stat_descriptions/engage",
+		"specific_skill_stat_descriptions/engulfed_in_darkness",
+		"specific_skill_stat_descriptions/entangle/statset_0",
+		"specific_skill_stat_descriptions/entangle/statset_1",
+		"specific_skill_stat_descriptions/escape_shot",
+		"specific_skill_stat_descriptions/essence_drain",
+		"specific_skill_stat_descriptions/eternal_rage",
+		"specific_skill_stat_descriptions/eternal_screams",
+		"specific_skill_stat_descriptions/ethereal_knives/statset_0",
+		"specific_skill_stat_descriptions/ethereal_knives/statset_1",
+		"specific_skill_stat_descriptions/eviscerate",
+		"specific_skill_stat_descriptions/exploding_poison_toad",
+		"specific_skill_stat_descriptions/explosive_concoction",
+		"specific_skill_stat_descriptions/explosive_grenade",
+		"specific_skill_stat_descriptions/explosive_shot",
+		"specific_skill_stat_descriptions/explosive_spear/statset_0",
+		"specific_skill_stat_descriptions/explosive_spear/statset_1",
+		"specific_skill_stat_descriptions/explosive_spear/statset_2",
+		"specific_skill_stat_descriptions/explosive_transmutation/statset_0",
+		"specific_skill_stat_descriptions/explosive_transmutation/statset_1",
+		"specific_skill_stat_descriptions/explosive_transmutation/statset_2",
+		"specific_skill_stat_descriptions/explosive_transmutation/statset_3",
+		"specific_skill_stat_descriptions/explosive_transmutation/statset_4",
+		"specific_skill_stat_descriptions/exsanguinate",
+		"specific_skill_stat_descriptions/eye_of_winter_new",
+		"specific_skill_stat_descriptions/falling_thunder",
+		"specific_skill_stat_descriptions/fangs_of_agnar/statset_0",
+		"specific_skill_stat_descriptions/fangs_of_agnar/statset_1",
+		"specific_skill_stat_descriptions/fangs_of_agnar/statset_2",
+		"specific_skill_stat_descriptions/fangs_of_frost",
+		"specific_skill_stat_descriptions/feast_of_flesh",
+		"specific_skill_stat_descriptions/ferocious_roar",
+		"specific_skill_stat_descriptions/fire_trap",
+		"specific_skill_stat_descriptions/fireball",
+		"specific_skill_stat_descriptions/firebolt",
+		"specific_skill_stat_descriptions/firestorm/statset_0",
+		"specific_skill_stat_descriptions/firestorm/statset_1",
+		"specific_skill_stat_descriptions/firestorm/statset_2",
+		"specific_skill_stat_descriptions/flame_effigy_projectile",
+		"specific_skill_stat_descriptions/flame_wall",
+		"specific_skill_stat_descriptions/flamewalker",
+		"specific_skill_stat_descriptions/flammability",
+		"specific_skill_stat_descriptions/flash_grenade",
+		"specific_skill_stat_descriptions/forge_hammer/statset_0",
+		"specific_skill_stat_descriptions/forge_hammer/statset_1",
+		"specific_skill_stat_descriptions/forge_hammer/statset_2",
+		"specific_skill_stat_descriptions/forge_of_the_redblade",
+		"specific_skill_stat_descriptions/forge_of_the_redblade_eruption",
+		"specific_skill_stat_descriptions/forge_of_the_redblade_flare",
+		"specific_skill_stat_descriptions/fortifying_cry",
+		"specific_skill_stat_descriptions/fortifying_cry_shockwave",
+		"specific_skill_stat_descriptions/fragmentation_rounds/statset_0",
+		"specific_skill_stat_descriptions/fragmentation_rounds/statset_1",
+		"specific_skill_stat_descriptions/fragments_of_the_past/statset_0",
+		"specific_skill_stat_descriptions/fragments_of_the_past/statset_1",
+		"specific_skill_stat_descriptions/freezing_mark",
+		"specific_skill_stat_descriptions/freezing_salvo",
+		"specific_skill_stat_descriptions/freezing_trap",
+		"specific_skill_stat_descriptions/freezing_word",
+		"specific_skill_stat_descriptions/frost_bolt",
+		"specific_skill_stat_descriptions/frost_bomb",
+		"specific_skill_stat_descriptions/frost_darts/statset_0",
+		"specific_skill_stat_descriptions/frost_darts/statset_1",
+		"specific_skill_stat_descriptions/frost_darts/statset_2",
+		"specific_skill_stat_descriptions/frost_wall_new/statset_0",
+		"specific_skill_stat_descriptions/frost_wall_new/statset_1",
+		"specific_skill_stat_descriptions/frostflame_nova",
+		"specific_skill_stat_descriptions/frozen_locus/statset_0",
+		"specific_skill_stat_descriptions/frozen_locus/statset_1",
+		"specific_skill_stat_descriptions/fulminating_concoction",
+		"specific_skill_stat_descriptions/fulmination",
+		"specific_skill_stat_descriptions/fungal_terrain/statset_0",
+		"specific_skill_stat_descriptions/fungal_terrain/statset_1",
+		"specific_skill_stat_descriptions/furious_slam",
+		"specific_skill_stat_descriptions/future_past",
+		"specific_skill_stat_descriptions/galvanic_field",
+		"specific_skill_stat_descriptions/galvanic_rounds",
+		"specific_skill_stat_descriptions/gas_arrow/statset_0",
+		"specific_skill_stat_descriptions/gas_arrow/statset_1",
+		"specific_skill_stat_descriptions/gas_arrow/statset_2",
+		"specific_skill_stat_descriptions/gathering_storm/statset_0",
+		"specific_skill_stat_descriptions/gathering_storm/statset_1",
+		"specific_skill_stat_descriptions/gathering_storm/statset_2",
+		"specific_skill_stat_descriptions/gathering_storm/statset_3",
+		"specific_skill_stat_descriptions/gelid_palm/statset_0",
+		"specific_skill_stat_descriptions/gelid_palm/statset_1",
+		"specific_skill_stat_descriptions/geometry_spell",
+		"specific_skill_stat_descriptions/geyser",
+		"specific_skill_stat_descriptions/ghost_dance",
+		"specific_skill_stat_descriptions/glacial_bolt",
+		"specific_skill_stat_descriptions/glacial_cascade_attack",
+		"specific_skill_stat_descriptions/glacial_lance/statset_0",
+		"specific_skill_stat_descriptions/glacial_lance/statset_1",
+		"specific_skill_stat_descriptions/gladiators_prowess/statset_0",
+		"specific_skill_stat_descriptions/gladiators_prowess/statset_1",
+		"specific_skill_stat_descriptions/gladiators_prowess/statset_2",
+		"specific_skill_stat_descriptions/grave_command",
+		"specific_skill_stat_descriptions/graven_stakes",
+		"specific_skill_stat_descriptions/grim_bargain",
+		"specific_skill_stat_descriptions/grim_feast",
+		"specific_skill_stat_descriptions/grim_pillars/statset_0",
+		"specific_skill_stat_descriptions/grim_pillars/statset_1",
+		"specific_skill_stat_descriptions/guillotine_drop",
+		"specific_skill_stat_descriptions/haemorrhage/statset_0",
+		"specific_skill_stat_descriptions/haemorrhage/statset_1",
+		"specific_skill_stat_descriptions/haemorrhage/statset_2",
+		"specific_skill_stat_descriptions/hailstorm_rounds",
+		"specific_skill_stat_descriptions/hailstorm_rounds_ammo",
+		"specific_skill_stat_descriptions/hammer_of_ngamahu/statset_0",
+		"specific_skill_stat_descriptions/hammer_of_ngamahu/statset_1",
+		"specific_skill_stat_descriptions/hammer_of_ngamahu/statset_2",
+		"specific_skill_stat_descriptions/hammer_of_the_gods",
+		"specific_skill_stat_descriptions/hand_of_chayula",
+		"specific_skill_stat_descriptions/harbinger_of_madness",
+		"specific_skill_stat_descriptions/heart_of_ice",
+		"specific_skill_stat_descriptions/herald_of_ash",
+		"specific_skill_stat_descriptions/herald_of_blood",
+		"specific_skill_stat_descriptions/herald_of_chayula",
+		"specific_skill_stat_descriptions/herald_of_chayula_active",
+		"specific_skill_stat_descriptions/herald_of_ice",
+		"specific_skill_stat_descriptions/herald_of_plague",
+		"specific_skill_stat_descriptions/herald_of_thunder/statset_0",
+		"specific_skill_stat_descriptions/herald_of_thunder/statset_1",
+		"specific_skill_stat_descriptions/hexblast",
+		"specific_skill_stat_descriptions/high_velocity_rounds",
+		"specific_skill_stat_descriptions/his_foul_emergence",
+		"specific_skill_stat_descriptions/his_winnowing_flame",
+		"specific_skill_stat_descriptions/hollow_focus",
+		"specific_skill_stat_descriptions/hollow_form",
+		"specific_skill_stat_descriptions/hollow_resonance",
+		"specific_skill_stat_descriptions/hollow_shell",
+		"specific_skill_stat_descriptions/holyflame_link",
+		"specific_skill_stat_descriptions/honourbound_blade_empowerment",
+		"specific_skill_stat_descriptions/honourbound_blade_shockwave",
+		"specific_skill_stat_descriptions/hurricane",
+		"specific_skill_stat_descriptions/hypothermia",
+		"specific_skill_stat_descriptions/ice_bomb",
+		"specific_skill_stat_descriptions/ice_fragments",
+		"specific_skill_stat_descriptions/ice_nova/statset_0",
+		"specific_skill_stat_descriptions/ice_nova/statset_1",
+		"specific_skill_stat_descriptions/ice_nova/statset_2",
+		"specific_skill_stat_descriptions/ice_shards",
+		"specific_skill_stat_descriptions/ice_shot",
+		"specific_skill_stat_descriptions/ice_tipped_arrows",
+		"specific_skill_stat_descriptions/icestorm",
+		"specific_skill_stat_descriptions/idle_hands",
+		"specific_skill_stat_descriptions/imbued_attacks",
+		"specific_skill_stat_descriptions/impurity",
+		"specific_skill_stat_descriptions/incendiary_shot",
+		"specific_skill_stat_descriptions/incinerate_player/statset_0",
+		"specific_skill_stat_descriptions/incinerate_player/statset_1",
+		"specific_skill_stat_descriptions/inevitable_agony",
+		"specific_skill_stat_descriptions/infernal_cry",
+		"specific_skill_stat_descriptions/infernal_cry_corpse_explosion",
+		"specific_skill_stat_descriptions/infernal_hound_explode",
+		"specific_skill_stat_descriptions/infernal_step",
+		"specific_skill_stat_descriptions/intimidate",
+		"specific_skill_stat_descriptions/into_the_breach",
+		"specific_skill_stat_descriptions/into_the_shadows",
+		"specific_skill_stat_descriptions/jagged_edge",
+		"specific_skill_stat_descriptions/killing_palm",
+		"specific_skill_stat_descriptions/kinetic_overload",
+		"specific_skill_stat_descriptions/knockback_wave",
+		"specific_skill_stat_descriptions/leap_slam",
+		"specific_skill_stat_descriptions/leech_bearer",
+		"specific_skill_stat_descriptions/leech_bearer_active",
+		"specific_skill_stat_descriptions/leylines",
+		"specific_skill_stat_descriptions/life_remnants",
+		"specific_skill_stat_descriptions/lightless_stalker",
+		"specific_skill_stat_descriptions/lightless_stalker_eye_summon",
+		"specific_skill_stat_descriptions/lightning_arrow/statset_0",
+		"specific_skill_stat_descriptions/lightning_arrow/statset_1",
+		"specific_skill_stat_descriptions/lightning_bolt",
+		"specific_skill_stat_descriptions/lightning_conduit",
+		"specific_skill_stat_descriptions/lightning_rod",
+		"specific_skill_stat_descriptions/lightning_spear/statset_0",
+		"specific_skill_stat_descriptions/lightning_spear/statset_1",
+		"specific_skill_stat_descriptions/lightning_warp",
+		"specific_skill_stat_descriptions/living_bomb_player",
+		"specific_skill_stat_descriptions/magma_barrier",
+		"specific_skill_stat_descriptions/magma_barrier_explosion",
+		"specific_skill_stat_descriptions/magnetic_salvo/statset_0",
+		"specific_skill_stat_descriptions/magnetic_salvo/statset_1",
+		"specific_skill_stat_descriptions/malice",
+		"specific_skill_stat_descriptions/maligaros_perfection/statset_0",
+		"specific_skill_stat_descriptions/maligaros_perfection/statset_1",
+		"specific_skill_stat_descriptions/mana_drain",
+		"specific_skill_stat_descriptions/mana_remnants",
+		"specific_skill_stat_descriptions/mana_tempest",
+		"specific_skill_stat_descriptions/manifest_rune",
+		"specific_skill_stat_descriptions/mantra_of_destruction",
+		"specific_skill_stat_descriptions/meta_arcane_archery",
+		"specific_skill_stat_descriptions/meta_deadeye_marks",
+		"specific_skill_stat_descriptions/meta_ranged_attack_on_freeze",
+		"specific_skill_stat_descriptions/meta_ranged_attack_on_ignite",
+		"specific_skill_stat_descriptions/meta_ranged_attack_on_shock",
+		"specific_skill_stat_descriptions/midnight_star/statset_0",
+		"specific_skill_stat_descriptions/midnight_star/statset_1",
+		"specific_skill_stat_descriptions/mirage_archer",
+		"specific_skill_stat_descriptions/mirage_deadeye",
+		"specific_skill_stat_descriptions/mirror_of_refraction",
+		"specific_skill_stat_descriptions/mist_raven_dive_bomb",
+		"specific_skill_stat_descriptions/molten_blast/statset_0",
+		"specific_skill_stat_descriptions/molten_blast/statset_1",
+		"specific_skill_stat_descriptions/molten_crash/statset_0",
+		"specific_skill_stat_descriptions/molten_crash/statset_1",
+		"specific_skill_stat_descriptions/molten_forge/statset_0",
+		"specific_skill_stat_descriptions/molten_forge/statset_1",
+		"specific_skill_stat_descriptions/molten_forge_fall",
+		"specific_skill_stat_descriptions/moment_of_vulnerability",
+		"specific_skill_stat_descriptions/mounted_charge/statset_0",
+		"specific_skill_stat_descriptions/mounted_charge/statset_1",
+		"specific_skill_stat_descriptions/mounted_charge/statset_2",
+		"specific_skill_stat_descriptions/new_new_arctic_armour",
+		"specific_skill_stat_descriptions/new_sunder/statset_0",
+		"specific_skill_stat_descriptions/new_sunder/statset_1",
+		"specific_skill_stat_descriptions/nightfall_embrace_the_fall",
+		"specific_skill_stat_descriptions/nightfall_soaring_midnight",
+		"specific_skill_stat_descriptions/nightmare",
+		"specific_skill_stat_descriptions/null_trap",
+		"specific_skill_stat_descriptions/oaksworn_flame",
+		"specific_skill_stat_descriptions/oil_barrage/statset_0",
+		"specific_skill_stat_descriptions/oil_barrage/statset_1",
+		"specific_skill_stat_descriptions/oil_barrage/statset_2",
+		"specific_skill_stat_descriptions/oil_grenade/statset_0",
+		"specific_skill_stat_descriptions/oil_grenade/statset_1",
+		"specific_skill_stat_descriptions/orb_of_storms",
+		"specific_skill_stat_descriptions/overwhelming_presence",
+		"specific_skill_stat_descriptions/packleader_great_hunt",
+		"specific_skill_stat_descriptions/pain_offering",
+		"specific_skill_stat_descriptions/parry",
+		"specific_skill_stat_descriptions/parry_sword",
+		"specific_skill_stat_descriptions/parts_scavenger",
+		"specific_skill_stat_descriptions/perfect_crime",
+		"specific_skill_stat_descriptions/perfect_draw/statset_0",
+		"specific_skill_stat_descriptions/perfect_draw/statset_1",
+		"specific_skill_stat_descriptions/perfect_squall/statset_0",
+		"specific_skill_stat_descriptions/perfect_squall/statset_1",
+		"specific_skill_stat_descriptions/perfect_squall/statset_2",
+		"specific_skill_stat_descriptions/perforate/statset_0",
+		"specific_skill_stat_descriptions/perforate/statset_1",
+		"specific_skill_stat_descriptions/perforate/statset_2",
+		"specific_skill_stat_descriptions/perforate/statset_3",
+		"specific_skill_stat_descriptions/perforate/statset_4",
+		"specific_skill_stat_descriptions/perforate/statset_5",
+		"specific_skill_stat_descriptions/permafrost_bolts",
+		"specific_skill_stat_descriptions/pestilent_volley/statset_0",
+		"specific_skill_stat_descriptions/pestilent_volley/statset_1",
+		"specific_skill_stat_descriptions/pestilent_volley/statset_2",
+		"specific_skill_stat_descriptions/pestilent_volley/statset_3",
+		"specific_skill_stat_descriptions/phantasmal_arrow",
+		"specific_skill_stat_descriptions/pinnacle_of_power",
+		"specific_skill_stat_descriptions/plague_bearer_nova",
+		"specific_skill_stat_descriptions/plague_burst",
+		"specific_skill_stat_descriptions/plasma_blast",
+		"specific_skill_stat_descriptions/player_melee_1hsword/statset_0",
+		"specific_skill_stat_descriptions/player_melee_1hsword/statset_1",
+		"specific_skill_stat_descriptions/player_melee_1hsword/statset_2",
+		"specific_skill_stat_descriptions/player_melee_1hsword/statset_3",
+		"specific_skill_stat_descriptions/player_melee_2hsword/statset_0",
+		"specific_skill_stat_descriptions/player_melee_2hsword/statset_1",
+		"specific_skill_stat_descriptions/player_melee_2hsword/statset_2",
+		"specific_skill_stat_descriptions/player_melee_2hsword/statset_3",
+		"specific_skill_stat_descriptions/player_melee_grenade_launcher",
+		"specific_skill_stat_descriptions/player_melee_sword_shield/statset_0",
+		"specific_skill_stat_descriptions/player_melee_sword_shield/statset_1",
+		"specific_skill_stat_descriptions/player_melee_sword_shield/statset_2",
+		"specific_skill_stat_descriptions/player_melee_sword_shield/statset_3",
+		"specific_skill_stat_descriptions/player_melee_sword_sword/statset_0",
+		"specific_skill_stat_descriptions/player_melee_sword_sword/statset_1",
+		"specific_skill_stat_descriptions/player_melee_sword_sword/statset_2",
+		"specific_skill_stat_descriptions/player_melee_sword_sword/statset_3",
+		"specific_skill_stat_descriptions/player_ranged_spear",
+		"specific_skill_stat_descriptions/player_readied_slash/statset_0",
+		"specific_skill_stat_descriptions/player_readied_slash/statset_1",
+		"specific_skill_stat_descriptions/player_readied_slash/statset_2",
+		"specific_skill_stat_descriptions/poison_burst_arrow",
+		"specific_skill_stat_descriptions/poison_coating",
+		"specific_skill_stat_descriptions/poison_spore_support",
+		"specific_skill_stat_descriptions/poison_trap",
+		"specific_skill_stat_descriptions/power_leylines",
+		"specific_skill_stat_descriptions/power_siphon",
+		"specific_skill_stat_descriptions/primal_strikes",
+		"specific_skill_stat_descriptions/profane_ritual",
+		"specific_skill_stat_descriptions/purity_of_fire",
+		"specific_skill_stat_descriptions/purity_of_ice",
+		"specific_skill_stat_descriptions/purity_of_lightning",
+		"specific_skill_stat_descriptions/pyromantic_pact",
+		"specific_skill_stat_descriptions/queens_procession_reservation",
+		"specific_skill_stat_descriptions/radiance",
+		"specific_skill_stat_descriptions/raging_spirits",
+		"specific_skill_stat_descriptions/rain_of_arrows_new",
+		"specific_skill_stat_descriptions/rain_of_blades",
+		"specific_skill_stat_descriptions/rain_of_blades_triggered_blade",
+		"specific_skill_stat_descriptions/rain_of_steel",
+		"specific_skill_stat_descriptions/raise_husk",
+		"specific_skill_stat_descriptions/raise_zombie",
+		"specific_skill_stat_descriptions/rake",
+		"specific_skill_stat_descriptions/rapid_assault",
+		"specific_skill_stat_descriptions/rapid_shot",
+		"specific_skill_stat_descriptions/ravenous_swarm",
+		"specific_skill_stat_descriptions/reap",
+		"specific_skill_stat_descriptions/redblade_forge_eruption/statset_0",
+		"specific_skill_stat_descriptions/redblade_forge_flare/statset_0",
+		"specific_skill_stat_descriptions/redirection",
+		"specific_skill_stat_descriptions/refutation",
+		"specific_skill_stat_descriptions/release_darts",
+		"specific_skill_stat_descriptions/remnants_of_kalguur",
+		"specific_skill_stat_descriptions/rend",
+		"specific_skill_stat_descriptions/rending_dash",
+		"specific_skill_stat_descriptions/repulsion",
+		"specific_skill_stat_descriptions/repulsion_shockwave",
+		"specific_skill_stat_descriptions/requiem",
+		"specific_skill_stat_descriptions/requiem_ammo",
+		"specific_skill_stat_descriptions/resonating_shield",
+		"specific_skill_stat_descriptions/righteous_descent/statset_0",
+		"specific_skill_stat_descriptions/righteous_descent/statset_1",
+		"specific_skill_stat_descriptions/ripwire_arrow",
+		"specific_skill_stat_descriptions/ritual_sacrifice",
+		"specific_skill_stat_descriptions/rolling_magma",
+		"specific_skill_stat_descriptions/rolling_slam",
+		"specific_skill_stat_descriptions/runic_reprieve",
+		"specific_skill_stat_descriptions/runic_tempering",
+		"specific_skill_stat_descriptions/sacrifice",
+		"specific_skill_stat_descriptions/sandblast/statset_0",
+		"specific_skill_stat_descriptions/sandblast/statset_1",
+		"specific_skill_stat_descriptions/sanguine_revelry",
+		"specific_skill_stat_descriptions/savage_fury",
+		"specific_skill_stat_descriptions/scattering_calamity/statset_0",
+		"specific_skill_stat_descriptions/scattering_calamity/statset_1",
+		"specific_skill_stat_descriptions/scavenged_plating",
+		"specific_skill_stat_descriptions/seething_metal",
+		"specific_skill_stat_descriptions/seething_metal_projectile",
+		"specific_skill_stat_descriptions/seismic_cry",
+		"specific_skill_stat_descriptions/self_sacrifice",
+		"specific_skill_stat_descriptions/serpent_bearer",
+		"specific_skill_stat_descriptions/serpent_bearer_nova",
+		"specific_skill_stat_descriptions/shard_of_winter",
+		"specific_skill_stat_descriptions/shard_scavenger",
+		"specific_skill_stat_descriptions/shattering_concoction",
+		"specific_skill_stat_descriptions/shattering_palm",
+		"specific_skill_stat_descriptions/shattering_spite",
+		"specific_skill_stat_descriptions/shield_block",
+		"specific_skill_stat_descriptions/shield_throw",
+		"specific_skill_stat_descriptions/shield_wall",
+		"specific_skill_stat_descriptions/shock_and_awe",
+		"specific_skill_stat_descriptions/shock_grenade",
+		"specific_skill_stat_descriptions/shockburst_shards",
+		"specific_skill_stat_descriptions/shockchain_arrow/statset_0",
+		"specific_skill_stat_descriptions/shockchain_arrow/statset_1",
+		"specific_skill_stat_descriptions/shrapnel_trap",
+		"specific_skill_stat_descriptions/shred",
+		"specific_skill_stat_descriptions/shroud",
+		"specific_skill_stat_descriptions/siege_cascade",
+		"specific_skill_stat_descriptions/siege_of_sands",
+		"specific_skill_stat_descriptions/siege_of_time",
+		"specific_skill_stat_descriptions/siege_of_time_freeze",
+		"specific_skill_stat_descriptions/sigil_of_life",
+		"specific_skill_stat_descriptions/sigil_of_power",
+		"specific_skill_stat_descriptions/siphoning_strike",
+		"specific_skill_stat_descriptions/sirens_scales",
+		"specific_skill_stat_descriptions/skewer",
+		"specific_skill_stat_descriptions/skyfall",
+		"specific_skill_stat_descriptions/slicing_winds",
+		"specific_skill_stat_descriptions/slicing_winds_shockwave",
+		"specific_skill_stat_descriptions/smash_to_smithereens",
+		"specific_skill_stat_descriptions/snap",
+		"specific_skill_stat_descriptions/snipe/statset_0",
+		"specific_skill_stat_descriptions/snipe/statset_1",
+		"specific_skill_stat_descriptions/snipe/statset_2",
+		"specific_skill_stat_descriptions/snipe/statset_3",
+		"specific_skill_stat_descriptions/sniper_gas_shot/statset_0",
+		"specific_skill_stat_descriptions/sniper_gas_shot/statset_1",
+		"specific_skill_stat_descriptions/sniper_gas_shot/statset_2",
+		"specific_skill_stat_descriptions/snipers_mark",
+		"specific_skill_stat_descriptions/solar_orb/statset_0",
+		"specific_skill_stat_descriptions/solar_orb/statset_1",
+		"specific_skill_stat_descriptions/solerais_spite_orb",
+		"specific_skill_stat_descriptions/sorcery_ward",
+		"specific_skill_stat_descriptions/soul_offering",
+		"specific_skill_stat_descriptions/soulrend",
+		"specific_skill_stat_descriptions/spark/statset_0",
+		"specific_skill_stat_descriptions/spark/statset_1",
+		"specific_skill_stat_descriptions/spear_discharge",
+		"specific_skill_stat_descriptions/spear_of_solaris/statset_0",
+		"specific_skill_stat_descriptions/spear_of_solaris/statset_1",
+		"specific_skill_stat_descriptions/spear_of_solaris/statset_2",
+		"specific_skill_stat_descriptions/spear_wind_vortex",
+		"specific_skill_stat_descriptions/spearfield/statset_0",
+		"specific_skill_stat_descriptions/spearfield/statset_1",
+		"specific_skill_stat_descriptions/spiral_volley",
+		"specific_skill_stat_descriptions/spirit_of_the_fox",
+		"specific_skill_stat_descriptions/spirits_of_solerai",
+		"specific_skill_stat_descriptions/spirits_of_solerai_spell",
+		"specific_skill_stat_descriptions/squire_companion",
+		"specific_skill_stat_descriptions/staggering_palm",
+		"specific_skill_stat_descriptions/stampede/statset_0",
+		"specific_skill_stat_descriptions/stampede/statset_1",
+		"specific_skill_stat_descriptions/stampede/statset_2",
+		"specific_skill_stat_descriptions/starborn_onslaught/statset_0",
+		"specific_skill_stat_descriptions/starborn_onslaught/statset_1",
+		"specific_skill_stat_descriptions/stomping_ground_shockwave",
+		"specific_skill_stat_descriptions/stone_ward",
+		"specific_skill_stat_descriptions/stone_ward_active",
+		"specific_skill_stat_descriptions/storm_lance/statset_0",
+		"specific_skill_stat_descriptions/storm_lance/statset_1",
+		"specific_skill_stat_descriptions/storm_lance/statset_2",
+		"specific_skill_stat_descriptions/storm_lance/statset_3",
+		"specific_skill_stat_descriptions/storm_wave",
+		"specific_skill_stat_descriptions/stormblast_bolts/statset_0",
+		"specific_skill_stat_descriptions/stormblast_bolts/statset_1",
+		"specific_skill_stat_descriptions/stormcaller_arrow",
+		"specific_skill_stat_descriptions/stormhunt",
+		"specific_skill_stat_descriptions/stormshroud",
+		"specific_skill_stat_descriptions/sulphite_grenade",
+		"specific_skill_stat_descriptions/summon_demon_magus",
+		"specific_skill_stat_descriptions/summon_fire_djinn",
+		"specific_skill_stat_descriptions/summon_infernal_hound",
+		"specific_skill_stat_descriptions/summon_meta_totem_spell",
+		"specific_skill_stat_descriptions/summon_mist_raven",
+		"specific_skill_stat_descriptions/summon_rhoa_mount",
+		"specific_skill_stat_descriptions/summon_spiraling_conspiracy",
+		"specific_skill_stat_descriptions/summon_spirit_of_ngamahu",
+		"specific_skill_stat_descriptions/summon_spirit_of_ngamahu_spell",
+		"specific_skill_stat_descriptions/summon_water_djinn",
+		"specific_skill_stat_descriptions/supercharged_slam/statset_0",
+		"specific_skill_stat_descriptions/supercharged_slam/statset_1",
+		"specific_skill_stat_descriptions/suspend_in_time",
+		"specific_skill_stat_descriptions/tame_beast",
+		"specific_skill_stat_descriptions/tangmazu_mad_flight",
+		"specific_skill_stat_descriptions/tasalios_charge/statset_0",
+		"specific_skill_stat_descriptions/tasalios_charge/statset_1",
+		"specific_skill_stat_descriptions/tasalios_charge/statset_2",
+		"specific_skill_stat_descriptions/tear_through_reality/statset_0",
+		"specific_skill_stat_descriptions/tear_through_reality/statset_1",
+		"specific_skill_stat_descriptions/temper_weapon_combustion",
+		"specific_skill_stat_descriptions/tempest_bell/statset_0",
+		"specific_skill_stat_descriptions/tempest_bell/statset_1",
+		"specific_skill_stat_descriptions/tempest_bell/statset_2",
+		"specific_skill_stat_descriptions/tempest_of_the_mutewind",
+		"specific_skill_stat_descriptions/tempest_of_the_mutewind_snowball",
+		"specific_skill_stat_descriptions/temporal_chains",
+		"specific_skill_stat_descriptions/temporal_rift",
+		"specific_skill_stat_descriptions/the_flawed_edict",
+		"specific_skill_stat_descriptions/the_stars_answer",
+		"specific_skill_stat_descriptions/the_stars_answer_comet",
+		"specific_skill_stat_descriptions/thrashing_vines",
+		"specific_skill_stat_descriptions/thunderous_leap",
+		"specific_skill_stat_descriptions/thunderstorm",
+		"specific_skill_stat_descriptions/time_freeze",
+		"specific_skill_stat_descriptions/time_of_need",
+		"specific_skill_stat_descriptions/tornado",
+		"specific_skill_stat_descriptions/tornado_shot/statset_0",
+		"specific_skill_stat_descriptions/tornado_shot/statset_1",
+		"specific_skill_stat_descriptions/totem_shockwave_quake",
+		"specific_skill_stat_descriptions/toxic_domain",
+		"specific_skill_stat_descriptions/toxic_domain_pustule",
+		"specific_skill_stat_descriptions/toxic_grenade/statset_0",
+		"specific_skill_stat_descriptions/toxic_grenade/statset_1",
+		"specific_skill_stat_descriptions/toxic_grenade/statset_2",
+		"specific_skill_stat_descriptions/toxic_growth/statset_0",
+		"specific_skill_stat_descriptions/toxic_growth/statset_1",
+		"specific_skill_stat_descriptions/transience",
+		"specific_skill_stat_descriptions/transmutation_reservation",
+		"specific_skill_stat_descriptions/trap_lightning_beam",
+		"specific_skill_stat_descriptions/trap_throw",
+		"specific_skill_stat_descriptions/triggered_arctic_tomb",
+		"specific_skill_stat_descriptions/triggered_battershout_explosion",
+		"specific_skill_stat_descriptions/triggered_blade_pillar/statset_0",
+		"specific_skill_stat_descriptions/triggered_blade_pillar/statset_1",
+		"specific_skill_stat_descriptions/triggered_blood_moon_crystal",
+		"specific_skill_stat_descriptions/triggered_blood_nova/statset_0",
+		"specific_skill_stat_descriptions/triggered_blood_nova/statset_1",
+		"specific_skill_stat_descriptions/triggered_bone_shrapnel",
+		"specific_skill_stat_descriptions/triggered_bone_spire",
+		"specific_skill_stat_descriptions/triggered_briar_patch",
+		"specific_skill_stat_descriptions/triggered_caltrops",
+		"specific_skill_stat_descriptions/triggered_caltrops_on_dodge",
+		"specific_skill_stat_descriptions/triggered_chaos_frog_explosion",
+		"specific_skill_stat_descriptions/triggered_charged_mark",
+		"specific_skill_stat_descriptions/triggered_corrupting_cry",
+		"specific_skill_stat_descriptions/triggered_creeping_chill",
+		"specific_skill_stat_descriptions/triggered_curse_zone_hazard_explosion",
+		"specific_skill_stat_descriptions/triggered_deadly_current",
+		"specific_skill_stat_descriptions/triggered_decaying_hex",
+		"specific_skill_stat_descriptions/triggered_detonate_dead_on_landing",
+		"specific_skill_stat_descriptions/triggered_elemental_discharge",
+		"specific_skill_stat_descriptions/triggered_empowered_fire_explosion",
+		"specific_skill_stat_descriptions/triggered_empowered_moonbeam",
+		"specific_skill_stat_descriptions/triggered_empowered_spark/statset_0",
+		"specific_skill_stat_descriptions/triggered_empowered_spark/statset_1",
+		"specific_skill_stat_descriptions/triggered_explosive_growth",
+		"specific_skill_stat_descriptions/triggered_fan_the_flames",
+		"specific_skill_stat_descriptions/triggered_fiery_death",
+		"specific_skill_stat_descriptions/triggered_fissure_on_landing",
+		"specific_skill_stat_descriptions/triggered_fist_of_kalguur",
+		"specific_skill_stat_descriptions/triggered_fractured_self",
+		"specific_skill_stat_descriptions/triggered_freezing_word_explosion",
+		"specific_skill_stat_descriptions/triggered_frozen_vortex",
+		"specific_skill_stat_descriptions/triggered_grounding_shocks",
+		"specific_skill_stat_descriptions/triggered_haemocrystals",
+		"specific_skill_stat_descriptions/triggered_hatching_elementals",
+		"specific_skill_stat_descriptions/triggered_impaling_blade",
+		"specific_skill_stat_descriptions/triggered_intimidate_shockwave",
+		"specific_skill_stat_descriptions/triggered_lightning_burst",
+		"specific_skill_stat_descriptions/triggered_lightning_detonate_dead",
+		"specific_skill_stat_descriptions/triggered_living_lightning",
+		"specific_skill_stat_descriptions/triggered_mana_flare",
+		"specific_skill_stat_descriptions/triggered_miniature_bell",
+		"specific_skill_stat_descriptions/triggered_molten_shower",
+		"specific_skill_stat_descriptions/triggered_morrigans_insight",
+		"specific_skill_stat_descriptions/triggered_mountains_wake",
+		"specific_skill_stat_descriptions/triggered_pillar_of_flame",
+		"specific_skill_stat_descriptions/triggered_sand_disk",
+		"specific_skill_stat_descriptions/triggered_seviras_wrath_beam",
+		"specific_skill_stat_descriptions/triggered_shocking_rift",
+		"specific_skill_stat_descriptions/triggered_slow_reprieve",
+		"specific_skill_stat_descriptions/triggered_spiked_gauntlets",
+		"specific_skill_stat_descriptions/triggered_splinter_explosion",
+		"specific_skill_stat_descriptions/triggered_thunderous_impact",
+		"specific_skill_stat_descriptions/triggered_titanic_arrows",
+		"specific_skill_stat_descriptions/triggered_viper_strike_nova",
+		"specific_skill_stat_descriptions/triggered_volatile_shades_explosion",
+		"specific_skill_stat_descriptions/triggered_volcanic_eruption",
+		"specific_skill_stat_descriptions/triggered_wasting_hex",
+		"specific_skill_stat_descriptions/triggered_wind_dancer",
+		"specific_skill_stat_descriptions/triggered_winnowing_flame_pillars",
+		"specific_skill_stat_descriptions/triskelion_cascade",
+		"specific_skill_stat_descriptions/twister",
+		"specific_skill_stat_descriptions/unbound_avatar",
+		"specific_skill_stat_descriptions/unearth",
+		"specific_skill_stat_descriptions/unleash",
+		"specific_skill_stat_descriptions/valakos_charge",
+		"specific_skill_stat_descriptions/vaulting_impact/statset_0",
+		"specific_skill_stat_descriptions/vaulting_impact/statset_1",
+		"specific_skill_stat_descriptions/verisium_manifestation",
+		"specific_skill_stat_descriptions/vile_disruption",
+		"specific_skill_stat_descriptions/vine_arrow/statset_0",
+		"specific_skill_stat_descriptions/vine_arrow/statset_1",
+		"specific_skill_stat_descriptions/vipers_bite",
+		"specific_skill_stat_descriptions/viridis_wrath",
+		"specific_skill_stat_descriptions/virtuous_barrier",
+		"specific_skill_stat_descriptions/vivid_stampede",
+		"specific_skill_stat_descriptions/volatile_dead/statset_0",
+		"specific_skill_stat_descriptions/volatile_dead/statset_1",
+		"specific_skill_stat_descriptions/volatile_dead/statset_2",
+		"specific_skill_stat_descriptions/volcanic_fissure",
+		"specific_skill_stat_descriptions/volcano/statset_0",
+		"specific_skill_stat_descriptions/volcano/statset_1",
+		"specific_skill_stat_descriptions/volcano/statset_2",
+		"specific_skill_stat_descriptions/voltaic_barrier",
+		"specific_skill_stat_descriptions/voltaic_barrier_triggered_chain_lightning",
+		"specific_skill_stat_descriptions/voltaic_mark",
+		"specific_skill_stat_descriptions/vulnerability",
+		"specific_skill_stat_descriptions/walking_calamity",
+		"specific_skill_stat_descriptions/walking_calamity_meteor",
+		"specific_skill_stat_descriptions/war_banner",
+		"specific_skill_stat_descriptions/wardbound_minions",
+		"specific_skill_stat_descriptions/warding_steel_nova",
+		"specific_skill_stat_descriptions/warmth",
+		"specific_skill_stat_descriptions/wave_of_frost",
+		"specific_skill_stat_descriptions/weaponmaster_triggered_blade_pillar/statset_0",
+		"specific_skill_stat_descriptions/weaponmaster_triggered_blade_pillar/statset_1",
+		"specific_skill_stat_descriptions/whirling_slash",
+		"specific_skill_stat_descriptions/whirlwind_lance",
+		"specific_skill_stat_descriptions/whispers_of_the_damned",
+		"specific_skill_stat_descriptions/wind_blade_attack",
+		"specific_skill_stat_descriptions/wind_blast",
+		"specific_skill_stat_descriptions/wind_dancer",
+		"specific_skill_stat_descriptions/wind_serpents_fury/statset_0",
+		"specific_skill_stat_descriptions/wind_serpents_fury/statset_1",
+		"specific_skill_stat_descriptions/wind_serpents_fury/statset_2",
+		"specific_skill_stat_descriptions/wing_blast/statset_0",
+		"specific_skill_stat_descriptions/wing_blast/statset_1",
+		"specific_skill_stat_descriptions/witch_hunter_mark",
+		"specific_skill_stat_descriptions/withering_presence",
+		"specific_skill_stat_descriptions/wolf_cross_slash",
+		"specific_skill_stat_descriptions/wolf_cross_slash_mark",
+		"specific_skill_stat_descriptions/wolf_lunar_blessing",
+		"specific_skill_stat_descriptions/wolf_lunar_blessing_beam_attack",
+		"specific_skill_stat_descriptions/wolf_pounce/statset_0",
+		"specific_skill_stat_descriptions/wolf_pounce/statset_1",
+		"specific_skill_stat_descriptions/worldcutter/statset_0",
+		"specific_skill_stat_descriptions/worldcutter/statset_1",
+		"specific_skill_stat_descriptions/worldcutter/statset_2",
+		"specific_skill_stat_descriptions/wyvern_devour",
+		"specific_skill_stat_descriptions/wyvern_flame_breath",
+		"stat_descriptions",
+		"tablet_stat_descriptions",
+		"utility_flask_buff_stat_descriptions"
+	],
+	"languages": [
+		"cn",
+		"de",
+		"en",
+		"es",
+		"fr",
+		"jp",
+		"kr",
+		"po",
+		"ru",
+		"th",
+		"tr",
+		"tw"
+	],
+	"files": []
+}

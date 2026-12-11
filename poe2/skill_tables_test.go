@@ -283,7 +283,12 @@ func TestSkillLevelsMatchPoB(t *testing.T) {
 
 func TestSkillForeignKeys(t *testing.T) {
 	testdata.ServeCommittedData(t)
+	for _, v := range []string{version, "1.0"} {
+		t.Run(v, func(t *testing.T) { checkSkillForeignKeys(t, v) })
+	}
+}
 
+func checkSkillForeignKeys(t *testing.T, version string) {
 	s, err := LoadSkillTables(context.Background(), version, nopCache{})
 	if err != nil {
 		t.Fatal(err)

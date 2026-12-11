@@ -87,8 +87,10 @@ func TestLoad(t *testing.T) {
 		t.Errorf("%d rows, the first %+v", len(rows), rows[:min(2, len(rows))])
 	}
 
-	_, err = Load[ModScalability](context.Background(), "0.5", noCache{})
-	if !errors.Is(err, loader.ErrAssetNotFound) {
-		t.Errorf("0.5 loads with %v, want ErrAssetNotFound", err)
+	for _, version := range []string{"0.5", "1.0"} {
+		_, err = Load[ModScalability](context.Background(), version, noCache{})
+		if !errors.Is(err, loader.ErrAssetNotFound) {
+			t.Errorf("%s loads with %v, want ErrAssetNotFound", version, err)
+		}
 	}
 }

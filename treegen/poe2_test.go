@@ -340,7 +340,12 @@ func TestLineCutterKeepsItsMaskRegion(t *testing.T) {
 // row and right column, which every nested arc of the curves textures crosses, only its own arc
 // may be solid.
 func TestLineSpritesHoldOneArc(t *testing.T) {
-	const version = "0.5"
+	for _, version := range []string{"0.5", "1.0"} {
+		t.Run(version, func(t *testing.T) { checkLineSprites(t, version) })
+	}
+}
+
+func checkLineSprites(t *testing.T, version string) {
 	var tree struct {
 		Sprites map[string]map[string]struct {
 			Coords   map[string]Coord `json:"coords"`

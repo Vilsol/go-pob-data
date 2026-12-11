@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"os"
 	"path/filepath"
+	"slices"
 	"testing"
 )
 
@@ -43,5 +44,30 @@ func TestGenerateMetaSkipsUnlisted(t *testing.T) {
 		if _, err := os.Stat(filepath.Join("data", v, "manifest.json")); err != nil {
 			t.Fatalf("%s has no manifest: %v", v, err)
 		}
+	}
+}
+
+// the committed meta.json lists exactly the committed versions without the unlisted marker
+func TestCommittedMetaSkipsUnlisted(t *testing.T) {
+	b, err := os.ReadFile("data/meta.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	var meta Metadata
+	if err := json.Unmarshal(b, &meta); err != nil {
+		t.Fatal(err)
+	}
+	dirs, err := os.ReadDir("data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	var want []string
+	for _, dir := range dirs {
+		if _, err := os.Stat(filepath.Join("data", dir.Name(), unlistedMarker)); dir.IsDir() && err != nil {
+			want = append(want, dir.Name())
+		}
+	}
+	if !slices.Equal(meta.Versions, want) {
+		t.Fatalf("meta.json lists %v, want %v", meta.Versions, want)
 	}
 }
