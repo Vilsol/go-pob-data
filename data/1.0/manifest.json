@@ -55,6 +55,10 @@
 		"raw/ActiveSkillType.json.gz": {
 			"sha256": "c01cdb2498f7c9f14b5c0a8b5ea347473e8715c89fcde0378c44f9345848f5c8"
 		},
+		"raw/ActiveSkillType.min-7598a16c.msgpack.br": {
+			"records": 320,
+			"sha256": "5c1e24851f463321d212233f37cd1df6203aa9d21d4aaac328c3bc1765eb530e"
+		},
 		"raw/ActiveSkillType.t-5a112530.msgpack.br": {
 			"records": 320,
 			"sha256": "e4c2282878e2f9b565140eed4564a2a7e2d441ef9a4e11fedf3d2eb41142dd86"
@@ -62,12 +66,20 @@
 		"raw/ActiveSkillWeaponRequirement.json.gz": {
 			"sha256": "816cb93874ea2370e812f99ae86ab26774ed9662b10726eb1a0867188d041a1f"
 		},
+		"raw/ActiveSkillWeaponRequirement.min-088b5fb2.msgpack.br": {
+			"records": 64,
+			"sha256": "5543738bb0a9a2285ef1198d0910a9e299d98e051b085db6d92264406d897eb7"
+		},
 		"raw/ActiveSkillWeaponRequirement.t-e8a0e4fd.msgpack.br": {
 			"records": 64,
 			"sha256": "849c4487889d6463b1cdf6db422bb554d3559a5de0c9a09cb3d32bedab8eab5b"
 		},
 		"raw/ActiveSkills.json.gz": {
 			"sha256": "d0cce3d9b2f31161447a056a6b625cd2329e6d10986ecbf9b8fd03ca793aac0d"
+		},
+		"raw/ActiveSkills.min-089454de.msgpack.br": {
+			"records": 1430,
+			"sha256": "d3ae651bff7d72e5d9c9b8a08eccd5b90af429809d8ba8d7597d98a4a362797b"
 		},
 		"raw/ActiveSkills.t-cfa48ecd.msgpack.br": {
 			"records": 1430,
@@ -158,6 +170,10 @@
 		"raw/BaseItemTypes.json.gz": {
 			"sha256": "f03415fd80457877f1c5cb4caf402501b27c7542dc5ee0daeb45768caf2d73c7"
 		},
+		"raw/BaseItemTypes.min-3a27f40e.msgpack.br": {
+			"records": 5921,
+			"sha256": "299045c9fb7a0b87774550b3c39829de15a22c2ecffddd333f613c9951a76d7b"
+		},
 		"raw/BaseItemTypes.t-ced6f422.msgpack.br": {
 			"records": 5921,
 			"sha256": "c30c1fb8b7a8ed6e8785c9a17062a5042f2e91fce9210906741c2b22afe0544b"
@@ -187,6 +203,10 @@
 		"raw/CharacterMeleeSkills.json.gz": {
 			"sha256": "0bbe6b1636072c70d8c5a202dcce39b29609764676cc4a01d4252379a5fa9236"
 		},
+		"raw/CharacterMeleeSkills.min-2ccc5e85.msgpack.br": {
+			"records": 44,
+			"sha256": "c91b0749480fee7bb7cad8ca29528dd49c09b41df4bd967d43f8f3a3d198ae44"
+		},
 		"raw/CharacterMeleeSkills.t-38c4d716.msgpack.br": {
 			"records": 44,
 			"sha256": "cc38330e4ebb84aa1eae2d828312abfb3d2d8345f13d0ee1067c9f6d3c6c5c46"
@@ -214,6 +234,10 @@
 		"raw/CostTypes.json.gz": {
 			"sha256": "c387c6de6bbcd090e212d1dd888210ae789f4eecf0c9fb374c28689c7eaaebb2"
 		},
+		"raw/CostTypes.min-f6f9c67e.msgpack.br": {
+			"records": 18,
+			"sha256": "899742fd601ce1f0743fec3bcfff9599778f1984d72094adf12409a1844d41d2"
+		},
 		"raw/CostTypes.t-bbb3356f.msgpack.br": {
 			"records": 18,
 			"sha256": "6d3169db3a7b661aa46640a0e49b1d93de676bb0fc570d3f1d702b75eca48b64"
@@ -233,12 +257,20 @@
 		"raw/EffectivenessCostConstants.json.gz": {
 			"sha256": "c78ac74ac807eb8902b8aaac234365dad16ce5aa86a80d957a90e6117d464e88"
 		},
+		"raw/EffectivenessCostConstants.min-33a77413.msgpack.br": {
+			"records": 3,
+			"sha256": "819ec982c22f76630e385beb88eea3ddad770632b0aefd670bbe175bfe218220"
+		},
 		"raw/EffectivenessCostConstants.t-08f80fb5.msgpack.br": {
 			"records": 3,
 			"sha256": "23029017efbfb0902c59c8c3d8298c330a07ce27b7eb6efb120354bc0e87b81e"
 		},
 		"raw/EndgameMaps.json.gz": {
 			"sha256": "2cf9be8ac255dc3292271ed2364bffde4cc9189076ab66e8c97676ad4ce1c5d8"
+		},
+		"raw/EndgameMaps.min-17855ccd.msgpack.br": {
+			"records": 238,
+			"sha256": "8319f73aae96a8ea14fed19c3bb9bf2286cbdf92c028e6827fa8596bf44e7f76"
 		},
 		"raw/EndgameMaps.t-38b3ad2c.msgpack.br": {
 			"records": 238,
@@ -269,6 +301,10 @@
 		"raw/FlavourText.json.gz": {
 			"sha256": "fcf31b99df9029193d611b2ac65312aa75949210c5fcdc836dd64e9458d19915"
 		},
+		"raw/FlavourText.min-339372ce.msgpack.br": {
+			"records": 3682,
+			"sha256": "871933df182c0497bf7100c2f417643b536833c297041a258cd8a145fd870152"
+		},
 		"raw/FlavourText.t-23a755da.msgpack.br": {
 			"records": 3682,
 			"sha256": "11a1502bdc646cde3d09cf37e9e1798fade374a0a1d90e587f6e626d13d47ab3"
@@ -283,12 +319,20 @@
 		"raw/GemEffects.json.gz": {
 			"sha256": "1409d5eb13c31fe82e92c2f58000319694fd947d90a2d31bcf2a2299188783d3"
 		},
+		"raw/GemEffects.min-749d684f.msgpack.br": {
+			"records": 1494,
+			"sha256": "b78294574e0778cd512da6e16efb80b5955ea7fab71fde34cf0944c0a4e5fa2c"
+		},
 		"raw/GemEffects.t-4727ce11.msgpack.br": {
 			"records": 1494,
 			"sha256": "d5a6dfb52615d55e2a8c64c70b25caf4f6da8d5c6ee37339088a40998a3fcc5e"
 		},
 		"raw/GemTags.json.gz": {
 			"sha256": "dc0a906a44f5533213e9db13580b19568f440a39bbd6b34304f62e3f5f237f32"
+		},
+		"raw/GemTags.min-cfda008c.msgpack.br": {
+			"records": 72,
+			"sha256": "245c8f13de3a18ffea87b5c74196cbe1e5d07409493e120e4972ded07789014a"
 		},
 		"raw/GemTags.t-bcf7eef7.msgpack.br": {
 			"records": 72,
@@ -300,12 +344,20 @@
 		"raw/GrantedEffectLabels.json.gz": {
 			"sha256": "b35e51c1ab8b4b1fffacdf719e7672c29f9e809493f49b23844aece61645d901"
 		},
+		"raw/GrantedEffectLabels.min-339372ce.msgpack.br": {
+			"records": 249,
+			"sha256": "fedd3899e1b918888d27aae462f823c0403809b0b851326330aab2a9ba5e9d52"
+		},
 		"raw/GrantedEffectLabels.t-23a755da.msgpack.br": {
 			"records": 249,
 			"sha256": "d14b562450a79e34554bbf56e97b733d6b78f674051a23dbeed3a06801ce96e5"
 		},
 		"raw/GrantedEffectQualityStats.json.gz": {
 			"sha256": "7e8962fcb2545008bf4de0c7302e08326842d62d7e4a2e42bd7b4491713c166c"
+		},
+		"raw/GrantedEffectQualityStats.min-40976e6b.msgpack.br": {
+			"records": 607,
+			"sha256": "601470dd09ad37c70e45043f6f2c6434ea5d9c4e567c910aa1a652b5cc4f23c0"
 		},
 		"raw/GrantedEffectQualityStats.t-0de162d3.msgpack.br": {
 			"records": 607,
@@ -314,12 +366,20 @@
 		"raw/GrantedEffectStatSets.json.gz": {
 			"sha256": "c304ad09cf2a6432d132c23da1653dda893775cb4383b91fe4db47565f50df9b"
 		},
+		"raw/GrantedEffectStatSets.min-7923cc1b.msgpack.br": {
+			"records": 9970,
+			"sha256": "99f798a66af2848607c04c7920957418f7884569b2f7d68907fb682aad7c23db"
+		},
 		"raw/GrantedEffectStatSets.t-275a99f7.msgpack.br": {
 			"records": 9970,
 			"sha256": "99f798a66af2848607c04c7920957418f7884569b2f7d68907fb682aad7c23db"
 		},
 		"raw/GrantedEffectStatSetsPerLevel.json.gz": {
 			"sha256": "2249598487ed19a394dc102093e0412b7d05ea88be5c245a81ae76da254b5bd6"
+		},
+		"raw/GrantedEffectStatSetsPerLevel.min-b892b636.msgpack.br": {
+			"records": 60229,
+			"sha256": "78f8a946019c9f1719bad3197d5ef816e4efb61bbf81166bacc31768c031723d"
 		},
 		"raw/GrantedEffectStatSetsPerLevel.t-95f3a486.msgpack.br": {
 			"records": 60229,
@@ -328,12 +388,20 @@
 		"raw/GrantedEffects.json.gz": {
 			"sha256": "50ee6b7323a884500bb14a2b41e9d80ce35e97ed382b2ff1ab2544d0e3cff09b"
 		},
+		"raw/GrantedEffects.min-33a5dca4.msgpack.br": {
+			"records": 9963,
+			"sha256": "5067eabf9f9e30f48c813d3d1e565c4e325b8fb7aee73ada610bccb27c54cea1"
+		},
 		"raw/GrantedEffects.t-ac910686.msgpack.br": {
 			"records": 9963,
 			"sha256": "6b9e8996860d253f479178a80375cb4249a2677dc78867644099c9cd398dc740"
 		},
 		"raw/GrantedEffectsPerLevel.json.gz": {
 			"sha256": "fde256738fabd55d619a8c2421c406a675d0d5735372ef5add773963e8fa97d9"
+		},
+		"raw/GrantedEffectsPerLevel.min-2b0bb77d.msgpack.br": {
+			"records": 50012,
+			"sha256": "8405bdc48e95d0b43d4f00c8ca8d74ad3d13d3a0aa75c0c37d913358934c0f52"
 		},
 		"raw/GrantedEffectsPerLevel.t-d9f2816a.msgpack.br": {
 			"records": 50012,
@@ -345,6 +413,10 @@
 		"raw/ItemClassCategories.json.gz": {
 			"sha256": "99a931699f160f401d32aa6442cdbb974944c346a5589418a97300312e4322ed"
 		},
+		"raw/ItemClassCategories.min-2c036afe.msgpack.br": {
+			"records": 78,
+			"sha256": "3515e8dcdc2af295cb8879d963138b8c53d5f4fe8d5b71ac9bd297217611056f"
+		},
 		"raw/ItemClassCategories.t-23a755da.msgpack.br": {
 			"records": 78,
 			"sha256": "5ca01225ffa5479a17f3bb5d0a6b81667b839e476e81b549bb9466bf55cb80f8"
@@ -352,12 +424,20 @@
 		"raw/ItemClasses.json.gz": {
 			"sha256": "35a30e90f46cf27377f5e2bb2dd2ecceec957efb23e08fd7e1c2d8affe3b8267"
 		},
+		"raw/ItemClasses.min-e05bcfae.msgpack.br": {
+			"records": 124,
+			"sha256": "2bbd67793d5ef77770d6265967c91f3007027fa1be24a42a338482e31a7453b3"
+		},
 		"raw/ItemClasses.t-ab6cc64a.msgpack.br": {
 			"records": 124,
 			"sha256": "4d2dfb1427c718ff2031715f5296e91138c495caaef7994ee83198d1c3a6ad13"
 		},
 		"raw/ItemExperiencePerLevel.json.gz": {
 			"sha256": "f3f790de355211d5b9dbe4a74f6e9012447434f7424bcf4fd7f2d1d2acd07fe7"
+		},
+		"raw/ItemExperiencePerLevel.min-f7e6fbba.msgpack.br": {
+			"records": 375,
+			"sha256": "6947be4955744ad72547204fab798250234f93b7859deffcf07de8a41a7acaa9"
 		},
 		"raw/ItemExperiencePerLevel.t-fed689d2.msgpack.br": {
 			"records": 375,
@@ -408,12 +488,20 @@
 		"raw/Mods.json.gz": {
 			"sha256": "d0c704484851c4308b16d19c7a93ff66c357d6079b513a6046b2f02f93e60ab3"
 		},
+		"raw/Mods.min-6223d643.msgpack.br": {
+			"records": 18697,
+			"sha256": "1943521b00d9023d8d0bf816fb8145f7a340809989a3f78f3f7662b85b3e421b"
+		},
 		"raw/Mods.t-17c971a7.msgpack.br": {
 			"records": 18697,
 			"sha256": "71ae528216676202888c84d3fc2d0263869f6859c8f6135802ad483afe00c829"
 		},
 		"raw/MonsterCategories.json.gz": {
 			"sha256": "cfb1306a27b2b40d74e8a2aa5d789cc79d6f4f462c1d0b2e7992305978548c6b"
+		},
+		"raw/MonsterCategories.min-51456b66.msgpack.br": {
+			"records": 6,
+			"sha256": "88809e9c9f3625a8a86eac7bfd4fc42f3d963447c9d392fab9ecc8359d2eb27f"
 		},
 		"raw/MonsterCategories.t-2d439c57.msgpack.br": {
 			"records": 6,
@@ -428,12 +516,20 @@
 		"raw/MonsterPackEntries.json.gz": {
 			"sha256": "00af98b3485e4865b14366777b9f7acc9fe1f517026213766b4d4032e9c4554e"
 		},
+		"raw/MonsterPackEntries.min-cbd16e09.msgpack.br": {
+			"records": 2604,
+			"sha256": "8dccdd77c158981919a0ca6401893defa6b4e6cc3c8be013bca0e2c7d3bbdffc"
+		},
 		"raw/MonsterPackEntries.t-5e2caa41.msgpack.br": {
 			"records": 2604,
 			"sha256": "e2d84fb4b52884046aa186cc183e7df1e028d4e309b7847b558247226c77bd5f"
 		},
 		"raw/MonsterPacks.json.gz": {
 			"sha256": "f9711705d4b7bfef15d1725e1ecbd27d653b380b70a0ec0bb11e8fa39ee9b73a"
+		},
+		"raw/MonsterPacks.min-4fb6528d.msgpack.br": {
+			"records": 1461,
+			"sha256": "247b51992548a31a145dc818a399b1513bab7b53f9936a047f674781877ae931"
 		},
 		"raw/MonsterPacks.t-579f5e16.msgpack.br": {
 			"records": 1461,
@@ -442,6 +538,10 @@
 		"raw/MonsterResistances.json.gz": {
 			"sha256": "2e53dcfe0e9640148baa6103bae65ef59061b85ff9a08f831edbd07ffc20c8fc"
 		},
+		"raw/MonsterResistances.min-c4a9cbff.msgpack.br": {
+			"records": 24,
+			"sha256": "385c7e00facad548d3432db062802e39d66c3f60fbf1d17830bcc23730fd51e2"
+		},
 		"raw/MonsterResistances.t-5cee3b69.msgpack.br": {
 			"records": 24,
 			"sha256": "678b21a152df96964597b9ac67a5f90dd31a8a32f23b458b7167ed944a444fc7"
@@ -449,12 +549,20 @@
 		"raw/MonsterTypes.json.gz": {
 			"sha256": "f0b6e72745930276fb7d1b7db07bc1e612e0278c75843b701ec9f83dfdcb2f02"
 		},
+		"raw/MonsterTypes.min-c80eb1ee.msgpack.br": {
+			"records": 1875,
+			"sha256": "79b67628b3581c5baaa059c36f6226bb9fc74b4a25616a31e0e6b418d12d3516"
+		},
 		"raw/MonsterTypes.t-7f940fae.msgpack.br": {
 			"records": 1875,
 			"sha256": "e2131d75a31df5d5ac8dd98a8a041c19053350d7095e414eb67d119b107fd47c"
 		},
 		"raw/MonsterVarieties.json.gz": {
 			"sha256": "225742724b3c4dcf8cb0fc90cbfb073f35fd785b79c98f4da226040f11076395"
+		},
+		"raw/MonsterVarieties.min-82ba94fe.msgpack.br": {
+			"records": 3454,
+			"sha256": "1f80ea6d056da287491086919b75c6d3d92768e0ad163d40d4c759cf095bc274"
 		},
 		"raw/MonsterVarieties.t-67a90fd9.msgpack.br": {
 			"records": 3454,
@@ -554,6 +662,10 @@
 		"raw/SkillGems.json.gz": {
 			"sha256": "ae68bbc69bcccc5f46321d5cd9b294b283f4e8b74019160bab9799e0ebe8c3d5"
 		},
+		"raw/SkillGems.min-4e2a7c87.msgpack.br": {
+			"records": 1492,
+			"sha256": "99d8799aa6e8a68bdb2f2d6f5a12f6bcac67a6692b09ca140db465d89b8d77b4"
+		},
 		"raw/SkillGems.t-8c95aad4.msgpack.br": {
 			"records": 1492,
 			"sha256": "6759992f99b09eb3f63fb015e37f62bfda309afff5ffa72c5f55b33e47f8c746"
@@ -602,12 +714,20 @@
 		"raw/Stats.json.gz": {
 			"sha256": "d03ebc1eaba56450b30d614b74655c3377bb3c2335b287d68852cb4538aea4ba"
 		},
+		"raw/Stats.min-e41f39db.msgpack.br": {
+			"records": 30149,
+			"sha256": "6c970d9d2831ff3f013db357990f0f5ed3061c1c71922d63c275315bbfd8ea77"
+		},
 		"raw/Stats.t-89e71a74.msgpack.br": {
 			"records": 30149,
 			"sha256": "ea1e45ecc0ecd58ba57825db42679812b0d7abbdd81a0251274c1f7fa25d6efa"
 		},
 		"raw/SupportGemFamily.json.gz": {
 			"sha256": "ef5c401a19e2031f8ae75c31da3b2a38d888ef8782f189dcb8dad681b3d839dd"
+		},
+		"raw/SupportGemFamily.min-6056ab58.msgpack.br": {
+			"records": 451,
+			"sha256": "c197b29731725de997cfb5c06ee950b00e07a05b19e122250a1ff7273d43c1db"
 		},
 		"raw/SupportGemFamily.t-23a755da.msgpack.br": {
 			"records": 451,
@@ -616,12 +736,20 @@
 		"raw/SupportGems.json.gz": {
 			"sha256": "b647b04c47e3e9dd6f0be5fd5435992e1e49a88e25071b38a47af9e6c15fa48a"
 		},
+		"raw/SupportGems.min-a1117ce2.msgpack.br": {
+			"records": 734,
+			"sha256": "130de1a5f952ee283d3de88610a8f37f6fbef535b415eba2a8681d98db59392e"
+		},
 		"raw/SupportGems.t-56c4825c.msgpack.br": {
 			"records": 734,
 			"sha256": "be9b1232d3bf0437c1c5fe1b3a0188ded901111cca7de672491ffa96a165595a"
 		},
 		"raw/Tags.json.gz": {
 			"sha256": "1d0a4c9f58c51499c5270ab03c5474cc9cc96e0aca8aba3beae3e8d61c91008d"
+		},
+		"raw/Tags.min-1e308ab8.msgpack.br": {
+			"records": 1364,
+			"sha256": "8feb67bba3d255d22cc43cb1386ee9c9d18cdab5d97766afb2c56ec0b8a13e9d"
 		},
 		"raw/Tags.t-5d22b60c.msgpack.br": {
 			"records": 1364,
@@ -659,6 +787,10 @@
 		"raw/WieldableClasses.json.gz": {
 			"sha256": "cb35e7e55ea498e115b1a9af3e7772a3c52dd5bef8939adf7e4164f49d47eadb"
 		},
+		"raw/WieldableClasses.min-e56dd454.msgpack.br": {
+			"records": 31,
+			"sha256": "71adfd43ed217b1eab44c4a0d79cd34706708d06d180d32819b695486f35007a"
+		},
 		"raw/WieldableClasses.t-e475b301.msgpack.br": {
 			"records": 31,
 			"sha256": "cfcf98fe26fc16be8379da95756d8da8655ecc19a36d26e6f428c0b9a2aba9a9"
@@ -668,6 +800,10 @@
 		},
 		"raw/WorldAreas.json.gz": {
 			"sha256": "93d082933f34ca25607fc8b2c633147ad8ed2686cb0e33234646d34c286246e3"
+		},
+		"raw/WorldAreas.min-6b3cf142.msgpack.br": {
+			"records": 558,
+			"sha256": "97a8f090867c8f9c2d8c261717990ff379946505d498caf1ac5f6c35b4a0837d"
 		},
 		"raw/WorldAreas.t-dd76183e.msgpack.br": {
 			"records": 558,
