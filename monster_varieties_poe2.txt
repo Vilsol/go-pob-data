@@ -16,7 +16,6 @@ Metadata/Monsters/BloodChieftain/MonkeyChiefJungle
 Metadata/Monsters/BloodClan/BloodClanBird
 Metadata/Monsters/BloodClan/BloodClanBirdFisherman
 Metadata/Monsters/BloodClan/BloodClanCaster
-Metadata/Monsters/BloodClan/BloodClanDagger
 Metadata/Monsters/BloodClan/BloodClanHarpooner
 Metadata/Monsters/BloodClan/BloodClanKina
 Metadata/Monsters/BloodClan/BloodClanTrapper
@@ -146,7 +145,6 @@ Metadata/Monsters/Ghouls/GhoulCommander
 Metadata/Monsters/GiantStarfish/GiantStarfish_
 Metadata/Monsters/Goblins/Beast/ArenaBeastBossMinion1_
 Metadata/Monsters/Goblins/Beast/ArenaBeastBossMinion2
-Metadata/Monsters/Goblins/Beast/FireBeastBoss/FireBeastBossMinion1
 Metadata/Monsters/Goblins/Beast/FireBeastBoss/FireBeastBossMinion2
 Metadata/Monsters/Goblins/GoblinDrummer/GoblinDrummer
 Metadata/Monsters/Goblins/GoblinMiner/GoblinMinerMining
@@ -245,7 +243,6 @@ Metadata/Monsters/LeagueExpeditionNew/Expedition2/ArachnidFaction/ShakariExpedit
 Metadata/Monsters/LeagueExpeditionNew/Expedition2/ArachnidFaction/TumourSpiderExpedition
 Metadata/Monsters/LeagueExpeditionNew/Expedition2/CrustaceanFaction/AnglerFishParasiteExpedition
 Metadata/Monsters/LeagueExpeditionNew/Expedition2/CrustaceanFaction/ShellMonsterExpedition
-Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/Cocoon3Expedition
 Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueBringerExpedition
 Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph1Expedition
 Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph2Expedition_
@@ -294,17 +291,12 @@ Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleFodder3_
 Metadata/Monsters/LeagueIncursionNew/CommanderNew/VaalGuardClawsIncursion
 Metadata/Monsters/LeagueIncursionNew/CommanderNew/VaalGuardSpearIncursion
 Metadata/Monsters/LeagueIncursionNew/CommanderOld/UndeadVaalGuardSpearIncursion
-Metadata/Monsters/LeagueIncursionNew/Constructs/VaalBowlingPinIncursion
 Metadata/Monsters/LeagueIncursionNew/Constructs/VaalConstructPyramidIncursion
 Metadata/Monsters/LeagueIncursionNew/Constructs/VaalConstructSkitterbotIncursion
 Metadata/Monsters/LeagueIncursionNew/Doctor/DoctorIncursionTier1_
-Metadata/Monsters/LeagueIncursionNew/Garrison/VaalOverseerLivingIncursion
 Metadata/Monsters/LeagueIncursionNew/Garrison/VaalOverseerLivingIncursionRare
 Metadata/Monsters/LeagueIncursionNew/MiniBosses/IncursionChainedBeastBoss/ChainedBeastBossMinion_
 Metadata/Monsters/LeagueIncursionNew/MiniBosses/SoulCoreQuadrillaBoss/SoulCoreQuadrillaMinion
-Metadata/Monsters/LeagueIncursionNew/Smithy/ProcessionAxeThrowerIncursion
-Metadata/Monsters/LeagueIncursionNew/Smithy/ProcessionBannerIncursion
-Metadata/Monsters/LeagueIncursionNew/Smithy/ProcessionCasterIncursion
 Metadata/Monsters/LeagueIncursionNew/Smithy/ProcessionSwordShieldIncursion
 Metadata/Monsters/LeagueIncursionNew/Smithy/VaalForgemanIncursion
 Metadata/Monsters/LeagueIncursionNew/Thaumaturge/GoreChargerExperiment
@@ -418,7 +410,6 @@ Metadata/Monsters/Procession/ProcessionBow
 Metadata/Monsters/Procession/ProcessionDagger
 Metadata/Monsters/Procession/ProcessionSpear_
 Metadata/Monsters/ProwlerLeviathan/ProwlerLeviathan
-Metadata/Monsters/Quadrilla/IcyQuadrillaBossMinion1
 Metadata/Monsters/Quadrilla/IcyQuadrillaBossMinion2
 Metadata/Monsters/Quadrilla/Quadrilla
 Metadata/Monsters/Quadrilla/QuadrillaBossMinion1
