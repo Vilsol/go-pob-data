@@ -17,6 +17,7 @@ import (
 // stats lists. Every other file is read from its bundle.
 var releasedFiles = map[string][]string{
 	"0.5":  {"api/trade2/data/stats.json"},
+	"1.0":  {"api/trade2/data/stats.json"},
 	"3.29": {"api/trade/data/stats.json"},
 }
 

@@ -54,7 +54,7 @@ func TestBundledTranslationMatchesPerFile(t *testing.T) {
 	cdn := testdata.ServeCommittedData(t)
 	ctx := context.Background()
 
-	for _, version := range []string{"0.5", "3.18", testdata.LatestDataVersion()} {
+	for _, version := range []string{"0.5", "1.0", "3.18", testdata.LatestDataVersion()} {
 		for _, name := range []string{"stat_descriptions", "passive_skill_stat_descriptions"} {
 			want, err := LoadTranslation(ctx, version, "en", name, FakeCache{})
 			testza.AssertNoError(t, err)

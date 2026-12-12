@@ -2343,6 +2343,97 @@ func (z *ItemMod) Msgsize() (s int) {
 }
 
 // DecodeMsg implements msgp.Decodable
+func (z *KeyedItemBase) DecodeMsg(dc *msgp.Reader) (err error) {
+	var zb0001 uint32
+	zb0001, err = dc.ReadArrayHeader()
+	if err != nil {
+		err = msgp.WrapError(err)
+		return
+	}
+	if zb0001 != 2 {
+		err = msgp.ArrayError{Wanted: 2, Got: zb0001}
+		return
+	}
+	z.ID, err = dc.ReadString()
+	if err != nil {
+		err = msgp.WrapError(err, "ID")
+		return
+	}
+	err = z.ItemBase.DecodeMsg(dc)
+	if err != nil {
+		err = msgp.WrapError(err, "ItemBase")
+		return
+	}
+	return
+}
+
+// EncodeMsg implements msgp.Encodable
+func (z *KeyedItemBase) EncodeMsg(en *msgp.Writer) (err error) {
+	// array header, size 2
+	err = en.Append(0x92)
+	if err != nil {
+		return
+	}
+	err = en.WriteString(z.ID)
+	if err != nil {
+		err = msgp.WrapError(err, "ID")
+		return
+	}
+	err = z.ItemBase.EncodeMsg(en)
+	if err != nil {
+		err = msgp.WrapError(err, "ItemBase")
+		return
+	}
+	return
+}
+
+// MarshalMsg implements msgp.Marshaler
+func (z *KeyedItemBase) MarshalMsg(b []byte) (o []byte, err error) {
+	o = msgp.Require(b, z.Msgsize())
+	// array header, size 2
+	o = append(o, 0x92)
+	o = msgp.AppendString(o, z.ID)
+	o, err = z.ItemBase.MarshalMsg(o)
+	if err != nil {
+		err = msgp.WrapError(err, "ItemBase")
+		return
+	}
+	return
+}
+
+// UnmarshalMsg implements msgp.Unmarshaler
+func (z *KeyedItemBase) UnmarshalMsg(bts []byte) (o []byte, err error) {
+	var zb0001 uint32
+	zb0001, bts, err = msgp.ReadArrayHeaderBytes(bts)
+	if err != nil {
+		err = msgp.WrapError(err)
+		return
+	}
+	if zb0001 != 2 {
+		err = msgp.ArrayError{Wanted: 2, Got: zb0001}
+		return
+	}
+	z.ID, bts, err = msgp.ReadStringBytes(bts)
+	if err != nil {
+		err = msgp.WrapError(err, "ID")
+		return
+	}
+	bts, err = z.ItemBase.UnmarshalMsg(bts)
+	if err != nil {
+		err = msgp.WrapError(err, "ItemBase")
+		return
+	}
+	o = bts
+	return
+}
+
+// Msgsize returns an upper bound estimate of the number of bytes occupied by the serialized message
+func (z *KeyedItemBase) Msgsize() (s int) {
+	s = 1 + msgp.StringPrefixSize + len(z.ID) + z.ItemBase.Msgsize()
+	return
+}
+
+// DecodeMsg implements msgp.Decodable
 func (z *ModScalability) DecodeMsg(dc *msgp.Reader) (err error) {
 	var zb0001 uint32
 	zb0001, err = dc.ReadArrayHeader()

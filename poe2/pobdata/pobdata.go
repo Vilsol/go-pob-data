@@ -5,11 +5,12 @@ package pobdata
 
 // Every row is encoded as a strict tuple, as raw's are.
 
-//msgp:tuple ItemBase BaseReq BaseArmour BaseWeapon BaseFlask BaseCharm ItemMod ExclusiveMod ModScalability ModScalabilityEntry
+//msgp:tuple ItemBase KeyedItemBase BaseReq BaseArmour BaseWeapon BaseFlask BaseCharm ItemMod ExclusiveMod ModScalability ModScalabilityEntry
 
 // The tables of this package by asset name.
 const (
 	ItemBasesTable      = "ItemBases"
+	KeyedItemBasesTable = "KeyedItemBases"
 	ItemModsTable       = "ItemMods"
 	ExclusiveModsTable  = "ExclusiveMods"
 	ModScalabilityTable = "ModScalability"
@@ -38,6 +39,13 @@ type ItemBase struct {
 	// HasCharmLimit is a present charmLimit, which belts carry as 0.
 	HasCharmLimit                  bool
 	GrantedSkillsHaveNoReservation bool
+}
+
+// KeyedItemBase is one data.itemBases entry of a version that keys its bases by base type id (1.0 and later), where
+// several bases can share a Name; its table is sorted by ID. ItemBases keeps the layout of the versions keyed by name.
+type KeyedItemBase struct {
+	ID string
+	ItemBase
 }
 
 type BaseReq struct {

@@ -85,6 +85,8 @@ func TestAssetsDecodeAndAreNamedByContent(t *testing.T) {
 		switch table {
 		case ItemBasesTable:
 			again, n = reencode[ItemBase](t, encoded)
+		case KeyedItemBasesTable:
+			again, n = reencode[KeyedItemBase](t, encoded)
 		case ItemModsTable:
 			again, n = reencode[ItemMod](t, encoded)
 		case ExclusiveModsTable:
@@ -109,7 +111,7 @@ func TestAssetsDecodeAndAreNamedByContent(t *testing.T) {
 		}
 	}
 
-	for _, table := range []string{ItemBasesTable, ItemModsTable, ExclusiveModsTable, ModScalabilityTable} {
+	for _, table := range []string{ItemBasesTable, KeyedItemBasesTable, ItemModsTable, ExclusiveModsTable, ModScalabilityTable} {
 		if !seen[table] {
 			t.Errorf("no asset of %s", table)
 		}
@@ -156,5 +158,37 @@ func TestLoadReadsPublishedAsset(t *testing.T) {
 	_, err = Load[ItemBase](context.Background(), "0.5", loader.AssetPath("pob/"+ItemBasesTable, "00000000"), noCache{})
 	if !errors.Is(err, loader.ErrAssetNotFound) {
 		t.Errorf("a missing asset loads with %v, want ErrAssetNotFound", err)
+	}
+}
+
+// 1.0's bases load keyed by base type id, in id order, and some share a name, which is why they are keyed.
+func TestKeyedItemBasesLoad(t *testing.T) {
+	testdata.ServeCommittedData(t)
+	paths, err := filepath.Glob(filepath.Join("..", "..", "data", "1.0", "pob", KeyedItemBasesTable+".*.msgpack.br"))
+	if err != nil || len(paths) != 1 {
+		t.Fatalf("want one published 1.0 %s, have %v: %v", KeyedItemBasesTable, paths, err)
+	}
+	rows, err := Load[KeyedItemBase](context.Background(), "1.0", "pob/"+filepath.Base(paths[0]), noCache{})
+	if err != nil {
+		t.Fatal(err)
+	}
+	names := map[string]int{}
+	for i, row := range rows {
+		if row.ID == "" || row.Name == "" || row.Name == row.ID {
+			t.Errorf("row %d has id %q and name %q", i, row.ID, row.Name)
+		}
+		if i > 0 && rows[i-1].ID >= row.ID {
+			t.Errorf("row %d (%s) is not after %s", i, row.ID, rows[i-1].ID)
+		}
+		names[row.Name]++
+	}
+	shared := 0
+	for _, n := range names {
+		if n > 1 {
+			shared++
+		}
+	}
+	if shared == 0 {
+		t.Errorf("no two of %d bases share a name", len(rows))
 	}
 }
