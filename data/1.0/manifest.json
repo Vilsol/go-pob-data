@@ -33,6 +33,25 @@
 			"records": 1,
 			"sha256": "749003082dfccf2e5db6c3452151be5f008fbc8ab27449b5f0f4ff015f6ae28e"
 		},
+		"files/api/trade2/data/stats.json.br": {
+			"sha256": "111f2fdacf13a62005fed4a07811b71e209aaa7c9c3fc37fcd4d7009f105e810"
+		},
+		"pob/ExclusiveMods.3c1b37f5.msgpack.br": {
+			"records": 6427,
+			"sha256": "4722a93ee35d109e22527e7858c6f9b8517252e5fe224b7e1da68fa298d17c0d"
+		},
+		"pob/ItemMods.68713b2a.msgpack.br": {
+			"records": 3769,
+			"sha256": "ef22006f0e65a5033495f0fa9b8414b6cdd28f671bc5bc73f8ca9bf86c865e34"
+		},
+		"pob/KeyedItemBases.0250c21c.msgpack.br": {
+			"records": 1886,
+			"sha256": "4ee5ae439ff3fa499025290891257beee04a4270d27f7a229c2ca98ed5b87cf9"
+		},
+		"pob/ModScalability.c8f72b95.msgpack.br": {
+			"records": 15834,
+			"sha256": "2c346ebc327aa39a61cd81755a287473d45dfb94a58fc0648b532b9a52544c8c"
+		},
 		"raw/ActiveSkillType.json.gz": {
 			"sha256": "c01cdb2498f7c9f14b5c0a8b5ea347473e8715c89fcde0378c44f9345848f5c8"
 		},
@@ -1728,5 +1747,7 @@
 		"tr",
 		"tw"
 	],
-	"files": []
+	"files": [
+		"api/trade2/data/stats.json"
+	]
 }
